@@ -18,6 +18,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **PlanetTech** : Le jeu télécharge les données des voies ferrées et des ponts de la région autour du joueur au lieu de celles de toute la planète : environ 1 Mo au lieu de 8 Mo avant qu'une planète puisse démarrer.
 - **Graphismes** : Une image plus naturelle : nouveau rendu des couleurs choisi par l'équipe, et transitions plus douces entre les zones d'ombre du soleil.
 - **Météo** : Un mur de poussière assombrit le jour peu à peu en approchant, reste sombre dans sa traînée, et son grondement monte avant qu'il arrive.
 - **Économie** : Les étapes de mission s'affichent en vert une fois faites, et une notification arrive à chaque étape plutôt qu'à chaque caisse.

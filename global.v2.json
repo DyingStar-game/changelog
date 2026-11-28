@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T16:18:45.172208+00:00",
+  "generated_at": "2026-11-28T16:51:52.219779+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -133,6 +133,11 @@
               "type": "added",
               "area": "vehicles",
               "text": "The spaceship's rear ramp opens and closes, on foot by looking at it or from the pilot's seat, and a truck fits in its hold with the ramp closed."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "The game downloads the railway and bridge data of the region around the player instead of the whole planet's: about 1 MB instead of 8 MB before a planet can start."
             },
             {
               "type": "changed",
@@ -295,6 +300,11 @@
               "type": "added",
               "area": "vehicles",
               "text": "La rampe arrière du vaisseau s'ouvre et se ferme, à pied en la visant ou depuis le siège du pilote, et un camion tient dans sa soute rampe fermée."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Le jeu télécharge les données des voies ferrées et des ponts de la région autour du joueur au lieu de celles de toute la planète : environ 1 Mo au lieu de 8 Mo avant qu'une planète puisse démarrer."
             },
             {
               "type": "changed",

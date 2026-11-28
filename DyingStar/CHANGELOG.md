@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **PlanetTech**: The game downloads the railway and bridge data of the region around the player instead of the whole planet's: about 1 MB instead of 8 MB before a planet can start.
 - **Graphics**: A more natural picture: new tone mapping chosen by the team, and softer edges between the sun's shadow areas.
 - **Weather**: A dust wall darkens the day gradually as it comes, stays dark through its dusty tail, and its roar grows before it arrives.
 - **Economy**: Mission steps are shown in green once done, and a notification comes at each step rather than at each crate.

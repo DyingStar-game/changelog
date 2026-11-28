@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-dev.202611281652] - 2026-11-28
+
 ### Added
 
 - **Social**: The chat has tabs for each channel, in its colour, with a mark when a channel has unread messages.

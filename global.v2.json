@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T16:51:52.219779+00:00",
+  "generated_at": "2026-11-28T17:14:16.137733+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,343 +103,354 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "added",
-              "area": "social",
-              "text": "The chat has tabs for each channel, in its colour, with a mark when a channel has unread messages."
-            },
-            {
-              "type": "added",
-              "area": "economy",
-              "text": "A mission can be handed in before it is finished, for its share of the pay less a penalty."
-            },
-            {
-              "type": "added",
-              "area": "weather",
-              "text": "Villages sound a siren when a dust wall or a storm is coming, and while it is there."
-            },
-            {
-              "type": "added",
-              "area": "weather",
-              "text": "Street lamps come on when a storm darkens the day."
-            },
-            {
-              "type": "added",
-              "area": "controls",
-              "text": "The spaceship has its own keys, in a Ship tab of the controls: changing one no longer changes the truck's, the walk's or the EVA's."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "The spaceship's rear ramp opens and closes, on foot by looking at it or from the pilot's seat, and a truck fits in its hold with the ramp closed."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "The game downloads the railway and bridge data of the region around the player instead of the whole planet's: about 1 MB instead of 8 MB before a planet can start."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "A more natural picture: new tone mapping chosen by the team, and softer edges between the sun's shadow areas."
-            },
-            {
-              "type": "changed",
-              "area": "weather",
-              "text": "A dust wall darkens the day gradually as it comes, stays dark through its dusty tail, and its roar grows before it arrives."
-            },
-            {
-              "type": "changed",
-              "area": "economy",
-              "text": "Mission steps are shown in green once done, and a notification comes at each step rather than at each crate."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Arriving on Tarsis 3 no longer freezes the game for several seconds while the planet is set up."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Your character appears in the world without the long freeze it caused: the services tablet is built when first opened, and the sky's shaders are prepared while the menu shows."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Arriving in a village no longer freezes the game for long moments: buildings, terrain pads, volcanoes and rocks come in without stopping it."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "The first spawn building and the first volcano you meet no longer freeze the game."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Arriving in a village lays its rocks and stones in seconds instead of minutes."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Driving across rocky ground runs faster: gravel and pebbles no longer cast shadows."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "The game uses about 500 MB less video memory in a village."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Each character met takes less video memory for their hair."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "The shine of the crushers' and refineries' metal now shows only within about 30 m of them."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "The bug report form opens again while typing in the chat."
-            },
-            {
-              "type": "fixed",
-              "area": "social",
-              "text": "The squad page no longer says you are already in a squad when you are not."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "Locating a mission now shows its place on the map, for every mission."
-            },
-            {
-              "type": "fixed",
-              "area": "economy",
-              "text": "The step to load the crates is only done once all of them are loaded."
-            },
-            {
-              "type": "fixed",
-              "area": "vehicles",
-              "text": "The truck brakes as soon as the brake is pressed."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "Canyons are no longer drawn over the mountains, the mountains show again and the map opens without freezing."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "Volcano smoke no longer shows through the dust sea."
-            },
-            {
-              "type": "fixed",
-              "area": "buildings",
-              "text": "The ground-coloured band at the foot of walls is lower and no longer shows inside homes."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "On a slow connection the game no longer freezes for minutes at start-up nor rebuilds the ground around railways and bridges: their precomputed data now arrives in full."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Rocks no longer stop a vehicle where none is drawn: they appear in time, even when driving."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Rocks collide along their shape instead of an invisible box around them."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Aboard a spaceship that rolls or loops, the sky, the time of day and the light no longer change."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "At a spaceship's controls, the star map's view cone points where the ship faces, even when it rolls."
-            },
-            {
-              "type": "fixed",
-              "area": "vehicles",
-              "text": "The garage hands out the spaceship far enough from its terminal for the ramp to open."
-            }
-          ],
-          "fr": [
-            {
-              "type": "added",
-              "area": "social",
-              "text": "Le tchat a un onglet par canal, à sa couleur, avec une pastille quand un canal a des messages non lus."
-            },
-            {
-              "type": "added",
-              "area": "economy",
-              "text": "Une mission peut être rendue avant d'être finie, contre sa part de la paie moins une pénalité."
-            },
-            {
-              "type": "added",
-              "area": "weather",
-              "text": "Les villages font sonner une sirène quand un mur de poussière ou une tempête arrive, et pendant qu'il est là."
-            },
-            {
-              "type": "added",
-              "area": "weather",
-              "text": "Les lampadaires s'allument quand une tempête assombrit le jour."
-            },
-            {
-              "type": "added",
-              "area": "controls",
-              "text": "Le vaisseau spatial a ses propres touches, dans un onglet Vaisseau des contrôles : en changer une ne change plus celles du camion, de la marche ou de l'EVA."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "La rampe arrière du vaisseau s'ouvre et se ferme, à pied en la visant ou depuis le siège du pilote, et un camion tient dans sa soute rampe fermée."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "Le jeu télécharge les données des voies ferrées et des ponts de la région autour du joueur au lieu de celles de toute la planète : environ 1 Mo au lieu de 8 Mo avant qu'une planète puisse démarrer."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "Une image plus naturelle : nouveau rendu des couleurs choisi par l'équipe, et transitions plus douces entre les zones d'ombre du soleil."
-            },
-            {
-              "type": "changed",
-              "area": "weather",
-              "text": "Un mur de poussière assombrit le jour peu à peu en approchant, reste sombre dans sa traînée, et son grondement monte avant qu'il arrive."
-            },
-            {
-              "type": "changed",
-              "area": "economy",
-              "text": "Les étapes de mission s'affichent en vert une fois faites, et une notification arrive à chaque étape plutôt qu'à chaque caisse."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Arriver sur Tarsis 3 ne fige plus le jeu plusieurs secondes pendant la mise en place de la planète."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Votre personnage apparaît dans le monde sans le long gel qu'il provoquait : la tablette des services est construite à sa première ouverture, et les shaders du ciel sont préparés pendant le menu."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Arriver dans un village ne fige plus le jeu par moments : bâtiments, plateformes de terrain, volcans et rochers arrivent sans l'arrêter."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Le premier bâtiment d'apparition et le premier volcan rencontrés ne figent plus le jeu."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "En arrivant dans un village, ses rochers et ses pierres sont posés en quelques secondes au lieu de plusieurs minutes."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Rouler sur un sol rocailleux est plus fluide : les graviers et les cailloux ne projettent plus d'ombre."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Le jeu utilise environ 500 Mo de mémoire vidéo de moins dans un village."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Chaque personnage croisé occupe moins de mémoire vidéo pour ses cheveux."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "Les reflets du métal des concasseurs et des raffineries ne s'affichent plus qu'à environ 30 m d'eux."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "Le formulaire de rapport de bug s'ouvre de nouveau pendant la saisie dans le tchat."
-            },
-            {
-              "type": "fixed",
-              "area": "social",
-              "text": "La page d'escouade ne dit plus que vous êtes déjà dans une escouade quand ce n'est pas le cas."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "Localiser une mission montre désormais son lieu sur la carte, pour toutes les missions."
-            },
-            {
-              "type": "fixed",
-              "area": "economy",
-              "text": "L'étape de chargement des caisses n'est validée qu'une fois toutes les caisses chargées."
-            },
-            {
-              "type": "fixed",
-              "area": "vehicles",
-              "text": "Le camion freine dès qu'on appuie sur le frein."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "Les canyons ne sont plus dessinés sur les montagnes, les montagnes s'affichent de nouveau et la carte s'ouvre sans geler."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "La fumée des volcans ne se voit plus à travers la mer de poussière."
-            },
-            {
-              "type": "fixed",
-              "area": "buildings",
-              "text": "La bande couleur du sol au pied des murs est plus basse et ne se voit plus dans les habitations."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Sur une connexion lente, le jeu ne gèle plus plusieurs minutes au démarrage et ne reconstruit plus le sol autour des voies ferrées et des ponts : leurs données précalculées arrivent désormais entières."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Les rochers n'arrêtent plus un véhicule là où aucun n'est affiché : ils apparaissent à temps, même en roulant."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Les rochers ont une collision qui suit leur forme au lieu d'une boîte invisible autour d'eux."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "À bord d'un vaisseau qui roule ou boucle, le ciel, l'heure du jour et la lumière ne changent plus."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "Aux commandes d'un vaisseau, le cône de vue de la carte stellaire indique la direction du vaisseau, même incliné."
-            },
-            {
-              "type": "fixed",
-              "area": "vehicles",
-              "text": "Le garage sort le vaisseau assez loin de sa borne pour que la rampe puisse s'ouvrir."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.1.0-dev.202611281652",
+          "date": "2026-11-28",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "added",
+                "area": "social",
+                "text": "The chat has tabs for each channel, in its colour, with a mark when a channel has unread messages."
+              },
+              {
+                "type": "added",
+                "area": "economy",
+                "text": "A mission can be handed in before it is finished, for its share of the pay less a penalty."
+              },
+              {
+                "type": "added",
+                "area": "weather",
+                "text": "Villages sound a siren when a dust wall or a storm is coming, and while it is there."
+              },
+              {
+                "type": "added",
+                "area": "weather",
+                "text": "Street lamps come on when a storm darkens the day."
+              },
+              {
+                "type": "added",
+                "area": "controls",
+                "text": "The spaceship has its own keys, in a Ship tab of the controls: changing one no longer changes the truck's, the walk's or the EVA's."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "The spaceship's rear ramp opens and closes, on foot by looking at it or from the pilot's seat, and a truck fits in its hold with the ramp closed."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "The game downloads the railway and bridge data of the region around the player instead of the whole planet's: about 1 MB instead of 8 MB before a planet can start."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "A more natural picture: new tone mapping chosen by the team, and softer edges between the sun's shadow areas."
+              },
+              {
+                "type": "changed",
+                "area": "weather",
+                "text": "A dust wall darkens the day gradually as it comes, stays dark through its dusty tail, and its roar grows before it arrives."
+              },
+              {
+                "type": "changed",
+                "area": "economy",
+                "text": "Mission steps are shown in green once done, and a notification comes at each step rather than at each crate."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Arriving on Tarsis 3 no longer freezes the game for several seconds while the planet is set up."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Your character appears in the world without the long freeze it caused: the services tablet is built when first opened, and the sky's shaders are prepared while the menu shows."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Arriving in a village no longer freezes the game for long moments: buildings, terrain pads, volcanoes and rocks come in without stopping it."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "The first spawn building and the first volcano you meet no longer freeze the game."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Arriving in a village lays its rocks and stones in seconds instead of minutes."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Driving across rocky ground runs faster: gravel and pebbles no longer cast shadows."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "The game uses about 500 MB less video memory in a village."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Each character met takes less video memory for their hair."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "The shine of the crushers' and refineries' metal now shows only within about 30 m of them."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "The bug report form opens again while typing in the chat."
+              },
+              {
+                "type": "fixed",
+                "area": "social",
+                "text": "The squad page no longer says you are already in a squad when you are not."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "Locating a mission now shows its place on the map, for every mission."
+              },
+              {
+                "type": "fixed",
+                "area": "economy",
+                "text": "The step to load the crates is only done once all of them are loaded."
+              },
+              {
+                "type": "fixed",
+                "area": "vehicles",
+                "text": "The truck brakes as soon as the brake is pressed."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "Canyons are no longer drawn over the mountains, the mountains show again and the map opens without freezing."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "Volcano smoke no longer shows through the dust sea."
+              },
+              {
+                "type": "fixed",
+                "area": "buildings",
+                "text": "The ground-coloured band at the foot of walls is lower and no longer shows inside homes."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "On a slow connection the game no longer freezes for minutes at start-up nor rebuilds the ground around railways and bridges: their precomputed data now arrives in full."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Rocks no longer stop a vehicle where none is drawn: they appear in time, even when driving."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Rocks collide along their shape instead of an invisible box around them."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Aboard a spaceship that rolls or loops, the sky, the time of day and the light no longer change."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "At a spaceship's controls, the star map's view cone points where the ship faces, even when it rolls."
+              },
+              {
+                "type": "fixed",
+                "area": "vehicles",
+                "text": "The garage hands out the spaceship far enough from its terminal for the ramp to open."
+              }
+            ],
+            "fr": [
+              {
+                "type": "added",
+                "area": "social",
+                "text": "Le tchat a un onglet par canal, à sa couleur, avec une pastille quand un canal a des messages non lus."
+              },
+              {
+                "type": "added",
+                "area": "economy",
+                "text": "Une mission peut être rendue avant d'être finie, contre sa part de la paie moins une pénalité."
+              },
+              {
+                "type": "added",
+                "area": "weather",
+                "text": "Les villages font sonner une sirène quand un mur de poussière ou une tempête arrive, et pendant qu'il est là."
+              },
+              {
+                "type": "added",
+                "area": "weather",
+                "text": "Les lampadaires s'allument quand une tempête assombrit le jour."
+              },
+              {
+                "type": "added",
+                "area": "controls",
+                "text": "Le vaisseau spatial a ses propres touches, dans un onglet Vaisseau des contrôles : en changer une ne change plus celles du camion, de la marche ou de l'EVA."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "La rampe arrière du vaisseau s'ouvre et se ferme, à pied en la visant ou depuis le siège du pilote, et un camion tient dans sa soute rampe fermée."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "Le jeu télécharge les données des voies ferrées et des ponts de la région autour du joueur au lieu de celles de toute la planète : environ 1 Mo au lieu de 8 Mo avant qu'une planète puisse démarrer."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "Une image plus naturelle : nouveau rendu des couleurs choisi par l'équipe, et transitions plus douces entre les zones d'ombre du soleil."
+              },
+              {
+                "type": "changed",
+                "area": "weather",
+                "text": "Un mur de poussière assombrit le jour peu à peu en approchant, reste sombre dans sa traînée, et son grondement monte avant qu'il arrive."
+              },
+              {
+                "type": "changed",
+                "area": "economy",
+                "text": "Les étapes de mission s'affichent en vert une fois faites, et une notification arrive à chaque étape plutôt qu'à chaque caisse."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Arriver sur Tarsis 3 ne fige plus le jeu plusieurs secondes pendant la mise en place de la planète."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Votre personnage apparaît dans le monde sans le long gel qu'il provoquait : la tablette des services est construite à sa première ouverture, et les shaders du ciel sont préparés pendant le menu."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Arriver dans un village ne fige plus le jeu par moments : bâtiments, plateformes de terrain, volcans et rochers arrivent sans l'arrêter."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Le premier bâtiment d'apparition et le premier volcan rencontrés ne figent plus le jeu."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "En arrivant dans un village, ses rochers et ses pierres sont posés en quelques secondes au lieu de plusieurs minutes."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Rouler sur un sol rocailleux est plus fluide : les graviers et les cailloux ne projettent plus d'ombre."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Le jeu utilise environ 500 Mo de mémoire vidéo de moins dans un village."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Chaque personnage croisé occupe moins de mémoire vidéo pour ses cheveux."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "Les reflets du métal des concasseurs et des raffineries ne s'affichent plus qu'à environ 30 m d'eux."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "Le formulaire de rapport de bug s'ouvre de nouveau pendant la saisie dans le tchat."
+              },
+              {
+                "type": "fixed",
+                "area": "social",
+                "text": "La page d'escouade ne dit plus que vous êtes déjà dans une escouade quand ce n'est pas le cas."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "Localiser une mission montre désormais son lieu sur la carte, pour toutes les missions."
+              },
+              {
+                "type": "fixed",
+                "area": "economy",
+                "text": "L'étape de chargement des caisses n'est validée qu'une fois toutes les caisses chargées."
+              },
+              {
+                "type": "fixed",
+                "area": "vehicles",
+                "text": "Le camion freine dès qu'on appuie sur le frein."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "Les canyons ne sont plus dessinés sur les montagnes, les montagnes s'affichent de nouveau et la carte s'ouvre sans geler."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "La fumée des volcans ne se voit plus à travers la mer de poussière."
+              },
+              {
+                "type": "fixed",
+                "area": "buildings",
+                "text": "La bande couleur du sol au pied des murs est plus basse et ne se voit plus dans les habitations."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Sur une connexion lente, le jeu ne gèle plus plusieurs minutes au démarrage et ne reconstruit plus le sol autour des voies ferrées et des ponts : leurs données précalculées arrivent désormais entières."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Les rochers n'arrêtent plus un véhicule là où aucun n'est affiché : ils apparaissent à temps, même en roulant."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Les rochers ont une collision qui suit leur forme au lieu d'une boîte invisible autour d'eux."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "À bord d'un vaisseau qui roule ou boucle, le ciel, l'heure du jour et la lumière ne changent plus."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "Aux commandes d'un vaisseau, le cône de vue de la carte stellaire indique la direction du vaisseau, même incliné."
+              },
+              {
+                "type": "fixed",
+                "area": "vehicles",
+                "text": "Le garage sort le vaisseau assez loin de sa borne pour que la rampe puisse s'ouvrir."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0-dev.202611270932",
           "date": "2026-11-27",

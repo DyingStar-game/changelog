@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202611281652] - 2026-11-28
+
 ### Added
 
 - **Social** : Le tchat a un onglet par canal, à sa couleur, avec une pastille quand un canal a des messages non lus.

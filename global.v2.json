@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T23:28:44.733131+00:00",
+  "generated_at": "2026-11-28T23:29:09.120994+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -105,12 +105,32 @@
         "entries": {
           "en": [
             {
+              "type": "added",
+              "area": "ui",
+              "text": "The main menu warns when the game could not start on Vulkan, explains what it changes, and gives a link to reinstall the graphics driver."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "When the game runs on Direct3D 12, the world no longer disappears in busy places (such as next to a truck), leaving only the sky and slowing the game down."
+            },
+            {
               "type": "fixed",
               "area": "planettech",
               "text": "The ground no longer stays missing after a network hiccup: a piece of terrain that failed to download is now asked for again, instead of waiting until a return to the menu."
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "Le menu principal prévient quand le jeu n'a pas pu démarrer en Vulkan, explique ce que ça change, et donne un lien pour réinstaller le pilote graphique."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Quand le jeu tourne en Direct3D 12, le monde ne disparaît plus dans les endroits chargés (par exemple près d'un camion), en ne laissant que le ciel et en ralentissant le jeu."
+            },
             {
               "type": "fixed",
               "area": "planettech",

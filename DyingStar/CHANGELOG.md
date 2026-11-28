@@ -7,8 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Interface**: The main menu warns when the game could not start on Vulkan, explains what it changes, and gives a link to reinstall the graphics driver.
+
 ### Fixed
 
+- **Graphics**: When the game runs on Direct3D 12, the world no longer disappears in busy places (such as next to a truck), leaving only the sky and slowing the game down.
 - **PlanetTech**: The ground no longer stays missing after a network hiccup: a piece of terrain that failed to download is now asked for again, instead of waiting until a return to the menu.
 
 ## [0.1.0-dev.202611281652] - 2026-11-28

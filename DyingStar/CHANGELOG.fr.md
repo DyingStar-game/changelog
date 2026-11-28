@@ -7,8 +7,13 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Added
+
+- **Interface** : Le menu principal prévient quand le jeu n'a pas pu démarrer en Vulkan, explique ce que ça change, et donne un lien pour réinstaller le pilote graphique.
+
 ### Fixed
 
+- **Graphismes** : Quand le jeu tourne en Direct3D 12, le monde ne disparaît plus dans les endroits chargés (par exemple près d'un camion), en ne laissant que le ciel et en ralentissant le jeu.
 - **PlanetTech** : Le sol ne reste plus absent après un incident réseau : un morceau de terrain dont le téléchargement a échoué est désormais redemandé, au lieu d'attendre un retour au menu.
 
 ## [0.1.0-dev.202611281652] - 2026-11-28

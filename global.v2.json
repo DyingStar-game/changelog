@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T23:33:10.013964+00:00",
+  "generated_at": "2026-11-28T23:40:00.816507+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -10792,23 +10792,34 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "added",
-              "area": "performance",
-              "text": "A VR player's hands are sent only to the players within 40 m, and less often beyond 15 m."
-            }
-          ],
-          "fr": [
-            {
-              "type": "added",
-              "area": "performance",
-              "text": "Les mains d'un joueur en VR ne sont envoyées qu'aux joueurs à moins de 40 m, et moins souvent au-delà de 15 m."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.1.0-dev.202611282333",
+          "date": "2026-11-28",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "added",
+                "area": "performance",
+                "text": "A VR player's hands are sent only to the players within 40 m, and less often beyond 15 m."
+              }
+            ],
+            "fr": [
+              {
+                "type": "added",
+                "area": "performance",
+                "text": "Les mains d'un joueur en VR ne sont envoyées qu'aux joueurs à moins de 40 m, et moins souvent au-delà de 15 m."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0-dev.202611241605",
           "date": "2026-11-24",

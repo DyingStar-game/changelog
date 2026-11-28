@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-dev.202611282333] - 2026-11-28
+
 ### Added
 
 - **Performance**: A VR player's hands are sent only to the players within 40 m, and less often beyond 15 m.

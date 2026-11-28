@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202611282333] - 2026-11-28
+
 ### Added
 
 - **Performances** : Les mains d'un joueur en VR ne sont envoyées qu'aux joueurs à moins de 40 m, et moins souvent au-delà de 15 m.

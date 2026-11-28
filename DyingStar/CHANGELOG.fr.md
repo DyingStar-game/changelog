@@ -9,10 +9,15 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **Commandes** : Réalité virtuelle : lancez le jeu avec `--xr-mode on` pour jouer avec un casque OpenXR (SteamVR, Monado, Meta...), les manettes servant de manette de jeu.
+- **Commandes** : En VR, marchez là où vous regardez ou là où pointe votre main, déplacez-vous dans la pièce, tournez par crans ou en continu, recentrez la vue ou jouez assis : les options de confort sont dans Paramètres > Général.
+- **Interface** : En VR, les menus flottent devant vous et l'invite d'interaction se place au-dessus de ce que vous visez ; un doigt appuie sur les écrans.
+- **Joueur** : En VR, les bras et les doigts de votre avatar suivent vos mains, et les joueurs proches les voient.
 - **Interface** : Le menu principal prévient quand le jeu n'a pas pu démarrer en Vulkan, explique ce que ça change, et donne un lien pour réinstaller le pilote graphique.
 
 ### Fixed
 
+- **Graphismes** : Les panaches des fumerolles sont de nouveau visibles sur les planètes.
 - **Graphismes** : Quand le jeu tourne en Direct3D 12, le monde ne disparaît plus dans les endroits chargés (par exemple près d'un camion), en ne laissant que le ciel et en ralentissant le jeu.
 - **PlanetTech** : Le sol ne reste plus absent après un incident réseau : un morceau de terrain dont le téléchargement a échoué est désormais redemandé, au lieu d'attendre un retour au menu.
 

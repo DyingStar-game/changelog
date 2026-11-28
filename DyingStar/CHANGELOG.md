@@ -9,10 +9,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Controls**: Virtual reality: start the game with `--xr-mode on` to play with an OpenXR headset (SteamVR, Monado, Meta...), the controllers acting as a gamepad.
+- **Controls**: In VR, walk where you look or where your hand points, step around the room, turn by steps or smoothly, recentre the view, or play seated: the comfort options are in Settings > General.
+- **Interface**: In VR, the menus float in front of you and the interaction prompt hangs over what you aim at; a finger presses the screens.
+- **Player**: In VR, your avatar's arms and fingers follow your hands, and the players near you see them.
 - **Interface**: The main menu warns when the game could not start on Vulkan, explains what it changes, and gives a link to reinstall the graphics driver.
 
 ### Fixed
 
+- **Graphics**: Fumarole plumes show on planets again.
 - **Graphics**: When the game runs on Direct3D 12, the world no longer disappears in busy places (such as next to a truck), leaving only the sky and slowing the game down.
 - **PlanetTech**: The ground no longer stays missing after a network hiccup: a piece of terrain that failed to download is now asked for again, instead of waiting until a return to the menu.
 

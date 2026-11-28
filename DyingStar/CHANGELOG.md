@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **PlanetTech**: The ground no longer stays missing after a network hiccup: a piece of terrain that failed to download is now asked for again, instead of waiting until a return to the menu.
+
 ## [0.1.0-dev.202611281652] - 2026-11-28
 
 ### Added

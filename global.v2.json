@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T23:27:04.816280+00:00",
+  "generated_at": "2026-11-28T23:28:44.733131+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,8 +103,20 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "The ground no longer stays missing after a network hiccup: a piece of terrain that failed to download is now asked for again, instead of waiting until a return to the menu."
+            }
+          ],
+          "fr": [
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Le sol ne reste plus absent après un incident réseau : un morceau de terrain dont le téléchargement a échoué est désormais redemandé, au lieu d'attendre un retour au menu."
+            }
+          ]
         }
       },
       "releases": [

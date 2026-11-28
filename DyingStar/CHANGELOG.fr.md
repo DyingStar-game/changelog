@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202611282333] - 2026-11-28
+
 ### Added
 
 - **Commandes** : Réalité virtuelle : lancez le jeu avec `--xr-mode on` pour jouer avec un casque OpenXR (SteamVR, Monado, Meta...), les manettes servant de manette de jeu.

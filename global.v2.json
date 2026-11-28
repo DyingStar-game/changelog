@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T23:53:21.434290+00:00",
+  "generated_at": "2026-11-28T23:55:14.465685+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,93 +103,104 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "added",
-              "area": "controls",
-              "text": "Virtual reality: start the game with `--xr-mode on` to play with an OpenXR headset (SteamVR, Monado, Meta...), the controllers acting as a gamepad."
-            },
-            {
-              "type": "added",
-              "area": "controls",
-              "text": "In VR, walk where you look or where your hand points, step around the room, turn by steps or smoothly, recentre the view, or play seated: the comfort options are in Settings > General."
-            },
-            {
-              "type": "added",
-              "area": "ui",
-              "text": "In VR, the menus float in front of you and the interaction prompt hangs over what you aim at; a finger presses the screens."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "In VR, your avatar's arms and fingers follow your hands, and the players near you see them."
-            },
-            {
-              "type": "added",
-              "area": "ui",
-              "text": "The main menu warns when the game could not start on Vulkan, explains what it changes, and gives a link to reinstall the graphics driver."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Fumarole plumes show on planets again."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "When the game runs on Direct3D 12, the world no longer disappears in busy places (such as next to a truck), leaving only the sky and slowing the game down."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "The ground no longer stays missing after a network hiccup: a piece of terrain that failed to download is now asked for again, instead of waiting until a return to the menu."
-            }
-          ],
-          "fr": [
-            {
-              "type": "added",
-              "area": "controls",
-              "text": "Réalité virtuelle : lancez le jeu avec `--xr-mode on` pour jouer avec un casque OpenXR (SteamVR, Monado, Meta...), les manettes servant de manette de jeu."
-            },
-            {
-              "type": "added",
-              "area": "controls",
-              "text": "En VR, marchez là où vous regardez ou là où pointe votre main, déplacez-vous dans la pièce, tournez par crans ou en continu, recentrez la vue ou jouez assis : les options de confort sont dans Paramètres > Général."
-            },
-            {
-              "type": "added",
-              "area": "ui",
-              "text": "En VR, les menus flottent devant vous et l'invite d'interaction se place au-dessus de ce que vous visez ; un doigt appuie sur les écrans."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "En VR, les bras et les doigts de votre avatar suivent vos mains, et les joueurs proches les voient."
-            },
-            {
-              "type": "added",
-              "area": "ui",
-              "text": "Le menu principal prévient quand le jeu n'a pas pu démarrer en Vulkan, explique ce que ça change, et donne un lien pour réinstaller le pilote graphique."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Les panaches des fumerolles sont de nouveau visibles sur les planètes."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Quand le jeu tourne en Direct3D 12, le monde ne disparaît plus dans les endroits chargés (par exemple près d'un camion), en ne laissant que le ciel et en ralentissant le jeu."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Le sol ne reste plus absent après un incident réseau : un morceau de terrain dont le téléchargement a échoué est désormais redemandé, au lieu d'attendre un retour au menu."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.1.0-dev.202611282333",
+          "date": "2026-11-28",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "added",
+                "area": "controls",
+                "text": "Virtual reality: start the game with `--xr-mode on` to play with an OpenXR headset (SteamVR, Monado, Meta...), the controllers acting as a gamepad."
+              },
+              {
+                "type": "added",
+                "area": "controls",
+                "text": "In VR, walk where you look or where your hand points, step around the room, turn by steps or smoothly, recentre the view, or play seated: the comfort options are in Settings > General."
+              },
+              {
+                "type": "added",
+                "area": "ui",
+                "text": "In VR, the menus float in front of you and the interaction prompt hangs over what you aim at; a finger presses the screens."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "In VR, your avatar's arms and fingers follow your hands, and the players near you see them."
+              },
+              {
+                "type": "added",
+                "area": "ui",
+                "text": "The main menu warns when the game could not start on Vulkan, explains what it changes, and gives a link to reinstall the graphics driver."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Fumarole plumes show on planets again."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "When the game runs on Direct3D 12, the world no longer disappears in busy places (such as next to a truck), leaving only the sky and slowing the game down."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "The ground no longer stays missing after a network hiccup: a piece of terrain that failed to download is now asked for again, instead of waiting until a return to the menu."
+              }
+            ],
+            "fr": [
+              {
+                "type": "added",
+                "area": "controls",
+                "text": "Réalité virtuelle : lancez le jeu avec `--xr-mode on` pour jouer avec un casque OpenXR (SteamVR, Monado, Meta...), les manettes servant de manette de jeu."
+              },
+              {
+                "type": "added",
+                "area": "controls",
+                "text": "En VR, marchez là où vous regardez ou là où pointe votre main, déplacez-vous dans la pièce, tournez par crans ou en continu, recentrez la vue ou jouez assis : les options de confort sont dans Paramètres > Général."
+              },
+              {
+                "type": "added",
+                "area": "ui",
+                "text": "En VR, les menus flottent devant vous et l'invite d'interaction se place au-dessus de ce que vous visez ; un doigt appuie sur les écrans."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "En VR, les bras et les doigts de votre avatar suivent vos mains, et les joueurs proches les voient."
+              },
+              {
+                "type": "added",
+                "area": "ui",
+                "text": "Le menu principal prévient quand le jeu n'a pas pu démarrer en Vulkan, explique ce que ça change, et donne un lien pour réinstaller le pilote graphique."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Les panaches des fumerolles sont de nouveau visibles sur les planètes."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Quand le jeu tourne en Direct3D 12, le monde ne disparaît plus dans les endroits chargés (par exemple près d'un camion), en ne laissant que le ciel et en ralentissant le jeu."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Le sol ne reste plus absent après un incident réseau : un morceau de terrain dont le téléchargement a échoué est désormais redemandé, au lieu d'attendre un retour au menu."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0-dev.202611281652",
           "date": "2026-11-28",

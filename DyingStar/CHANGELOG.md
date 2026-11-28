@@ -26,6 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **PlanetTech**: On a slow connection the game no longer freezes for minutes at start-up nor rebuilds the ground around railways and bridges: their precomputed data now arrives in full.
 - **PlanetTech**: Rocks no longer stop a vehicle where none is drawn: they appear in time, even when driving.
 - **PlanetTech**: Rocks collide along their shape instead of an invisible box around them.
 - **Graphics**: Aboard a spaceship that rolls or loops, the sky, the time of day and the light no longer change.

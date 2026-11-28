@@ -26,6 +26,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **PlanetTech** : Sur une connexion lente, le jeu ne gèle plus plusieurs minutes au démarrage et ne reconstruit plus le sol autour des voies ferrées et des ponts : leurs données précalculées arrivent désormais entières.
 - **PlanetTech** : Les rochers n'arrêtent plus un véhicule là où aucun n'est affiché : ils apparaissent à temps, même en roulant.
 - **PlanetTech** : Les rochers ont une collision qui suit leur forme au lieu d'une boîte invisible autour d'eux.
 - **Graphismes** : À bord d'un vaisseau qui roule ou boucle, le ciel, l'heure du jour et la lumière ne changent plus.

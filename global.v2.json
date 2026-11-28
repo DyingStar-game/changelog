@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T14:59:46.446152+00:00",
+  "generated_at": "2026-11-28T16:05:23.629511+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -162,6 +162,11 @@
             {
               "type": "fixed",
               "area": "planettech",
+              "text": "On a slow connection the game no longer freezes for minutes at start-up nor rebuilds the ground around railways and bridges: their precomputed data now arrives in full."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
               "text": "Rocks no longer stop a vehicle where none is drawn: they appear in time, even when driving."
             },
             {
@@ -240,6 +245,11 @@
               "type": "changed",
               "area": "graphics",
               "text": "Les reflets du métal des concasseurs et des raffineries ne s'affichent plus qu'à environ 30 m d'eux."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Sur une connexion lente, le jeu ne gèle plus plusieurs minutes au démarrage et ne reconstruit plus le sol autour des voies ferrées et des ponts : leurs données précalculées arrivent désormais entières."
             },
             {
               "type": "fixed",

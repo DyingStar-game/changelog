@@ -9,11 +9,18 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **Social** : Le tchat a un onglet par canal, à sa couleur, avec une pastille quand un canal a des messages non lus.
+- **Économie** : Une mission peut être rendue avant d'être finie, contre sa part de la paie moins une pénalité.
+- **Météo** : Les villages font sonner une sirène quand un mur de poussière ou une tempête arrive, et pendant qu'il est là.
+- **Météo** : Les lampadaires s'allument quand une tempête assombrit le jour.
 - **Commandes** : Le vaisseau spatial a ses propres touches, dans un onglet Vaisseau des contrôles : en changer une ne change plus celles du camion, de la marche ou de l'EVA.
 - **Véhicules** : La rampe arrière du vaisseau s'ouvre et se ferme, à pied en la visant ou depuis le siège du pilote, et un camion tient dans sa soute rampe fermée.
 
 ### Changed
 
+- **Graphismes** : Une image plus naturelle : nouveau rendu des couleurs choisi par l'équipe, et transitions plus douces entre les zones d'ombre du soleil.
+- **Météo** : Un mur de poussière assombrit le jour peu à peu en approchant, reste sombre dans sa traînée, et son grondement monte avant qu'il arrive.
+- **Économie** : Les étapes de mission s'affichent en vert une fois faites, et une notification arrive à chaque étape plutôt qu'à chaque caisse.
 - **Performances** : Arriver sur Tarsis 3 ne fige plus le jeu plusieurs secondes pendant la mise en place de la planète.
 - **Performances** : Votre personnage apparaît dans le monde sans le long gel qu'il provoquait : la tablette des services est construite à sa première ouverture, et les shaders du ciel sont préparés pendant le menu.
 - **Performances** : Arriver dans un village ne fige plus le jeu par moments : bâtiments, plateformes de terrain, volcans et rochers arrivent sans l'arrêter.
@@ -26,6 +33,14 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Interface** : Le formulaire de rapport de bug s'ouvre de nouveau pendant la saisie dans le tchat.
+- **Social** : La page d'escouade ne dit plus que vous êtes déjà dans une escouade quand ce n'est pas le cas.
+- **Carte stellaire** : Localiser une mission montre désormais son lieu sur la carte, pour toutes les missions.
+- **Économie** : L'étape de chargement des caisses n'est validée qu'une fois toutes les caisses chargées.
+- **Véhicules** : Le camion freine dès qu'on appuie sur le frein.
+- **Carte stellaire** : Les canyons ne sont plus dessinés sur les montagnes, les montagnes s'affichent de nouveau et la carte s'ouvre sans geler.
+- **Météo** : La fumée des volcans ne se voit plus à travers la mer de poussière.
+- **Bâtiments** : La bande couleur du sol au pied des murs est plus basse et ne se voit plus dans les habitations.
 - **PlanetTech** : Sur une connexion lente, le jeu ne gèle plus plusieurs minutes au démarrage et ne reconstruit plus le sol autour des voies ferrées et des ponts : leurs données précalculées arrivent désormais entières.
 - **PlanetTech** : Les rochers n'arrêtent plus un véhicule là où aucun n'est affiché : ils apparaissent à temps, même en roulant.
 - **PlanetTech** : Les rochers ont une collision qui suit leur forme au lieu d'une boîte invisible autour d'eux.

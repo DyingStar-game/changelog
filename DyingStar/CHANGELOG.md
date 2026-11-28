@@ -9,11 +9,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Social**: The chat has tabs for each channel, in its colour, with a mark when a channel has unread messages.
+- **Economy**: A mission can be handed in before it is finished, for its share of the pay less a penalty.
+- **Weather**: Villages sound a siren when a dust wall or a storm is coming, and while it is there.
+- **Weather**: Street lamps come on when a storm darkens the day.
 - **Controls**: The spaceship has its own keys, in a Ship tab of the controls: changing one no longer changes the truck's, the walk's or the EVA's.
 - **Vehicles**: The spaceship's rear ramp opens and closes, on foot by looking at it or from the pilot's seat, and a truck fits in its hold with the ramp closed.
 
 ### Changed
 
+- **Graphics**: A more natural picture: new tone mapping chosen by the team, and softer edges between the sun's shadow areas.
+- **Weather**: A dust wall darkens the day gradually as it comes, stays dark through its dusty tail, and its roar grows before it arrives.
+- **Economy**: Mission steps are shown in green once done, and a notification comes at each step rather than at each crate.
 - **Performance**: Arriving on Tarsis 3 no longer freezes the game for several seconds while the planet is set up.
 - **Performance**: Your character appears in the world without the long freeze it caused: the services tablet is built when first opened, and the sky's shaders are prepared while the menu shows.
 - **Performance**: Arriving in a village no longer freezes the game for long moments: buildings, terrain pads, volcanoes and rocks come in without stopping it.
@@ -26,6 +33,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Interface**: The bug report form opens again while typing in the chat.
+- **Social**: The squad page no longer says you are already in a squad when you are not.
+- **Star map**: Locating a mission now shows its place on the map, for every mission.
+- **Economy**: The step to load the crates is only done once all of them are loaded.
+- **Vehicles**: The truck brakes as soon as the brake is pressed.
+- **Star map**: Canyons are no longer drawn over the mountains, the mountains show again and the map opens without freezing.
+- **Weather**: Volcano smoke no longer shows through the dust sea.
+- **Buildings**: The ground-coloured band at the foot of walls is lower and no longer shows inside homes.
 - **PlanetTech**: On a slow connection the game no longer freezes for minutes at start-up nor rebuilds the ground around railways and bridges: their precomputed data now arrives in full.
 - **PlanetTech**: Rocks no longer stop a vehicle where none is drawn: they appear in time, even when driving.
 - **PlanetTech**: Rocks collide along their shape instead of an invisible box around them.

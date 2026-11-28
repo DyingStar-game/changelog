@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T14:15:05.659204+00:00",
+  "generated_at": "2026-11-28T14:20:57.064328+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -117,6 +117,16 @@
             {
               "type": "changed",
               "area": "performance",
+              "text": "Arriving in a village no longer freezes the game for long moments: buildings, terrain pads, volcanoes and rocks come in without stopping it."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "The first spawn building and the first volcano you meet no longer freeze the game."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
               "text": "Arriving in a village lays its rocks and stones in seconds instead of minutes."
             },
             {
@@ -175,6 +185,16 @@
               "type": "added",
               "area": "vehicles",
               "text": "La rampe arrière du vaisseau s'ouvre et se ferme, à pied en la visant ou depuis le siège du pilote, et un camion tient dans sa soute rampe fermée."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Arriver dans un village ne fige plus le jeu par moments : bâtiments, plateformes de terrain, volcans et rochers arrivent sans l'arrêter."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Le premier bâtiment d'apparition et le premier volcan rencontrés ne figent plus le jeu."
             },
             {
               "type": "changed",

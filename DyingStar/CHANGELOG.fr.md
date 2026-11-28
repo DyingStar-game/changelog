@@ -14,6 +14,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : Arriver dans un village ne fige plus le jeu par moments : bâtiments, plateformes de terrain, volcans et rochers arrivent sans l'arrêter.
+- **Performances** : Le premier bâtiment d'apparition et le premier volcan rencontrés ne figent plus le jeu.
 - **Performances** : En arrivant dans un village, ses rochers et ses pierres sont posés en quelques secondes au lieu de plusieurs minutes.
 - **Performances** : Rouler sur un sol rocailleux est plus fluide : les graviers et les cailloux ne projettent plus d'ombre.
 - **Performances** : Le jeu utilise environ 500 Mo de mémoire vidéo de moins dans un village.

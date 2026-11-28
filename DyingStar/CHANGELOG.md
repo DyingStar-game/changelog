@@ -14,6 +14,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: Arriving in a village no longer freezes the game for long moments: buildings, terrain pads, volcanoes and rocks come in without stopping it.
+- **Performance**: The first spawn building and the first volcano you meet no longer freeze the game.
 - **Performance**: Arriving in a village lays its rocks and stones in seconds instead of minutes.
 - **Performance**: Driving across rocky ground runs faster: gravel and pebbles no longer cast shadows.
 - **Performance**: The game uses about 500 MB less video memory in a village.

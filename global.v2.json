@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T17:14:16.137733+00:00",
+  "generated_at": "2026-11-28T23:27:04.816280+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -12016,6 +12016,11 @@
             {
               "type": "added",
               "area": "ui",
+              "text": "VR button beside Play: the game starts in VR mode."
+            },
+            {
+              "type": "added",
+              "area": "ui",
               "text": "New volcano image on the home page."
             },
             {
@@ -12035,6 +12040,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "Bouton VR à côté de Jouer : le jeu démarre en mode VR."
+            },
             {
               "type": "added",
               "area": "ui",

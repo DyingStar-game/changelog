@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **Interface** : Bouton VR à côté de Jouer : le jeu démarre en mode VR.
 - **Interface** : Nouvelle image de volcan sur la page d'accueil.
 
 ### Changed

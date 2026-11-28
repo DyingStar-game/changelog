@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Interface**: VR button beside Play: the game starts in VR mode.
 - **Interface**: New volcano image on the home page.
 
 ### Changed

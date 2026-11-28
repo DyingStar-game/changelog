@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: Arriving on Tarsis 3 no longer freezes the game for several seconds while the planet is set up.
 - **Performance**: Your character appears in the world without the long freeze it caused: the services tablet is built when first opened, and the sky's shaders are prepared while the menu shows.
 - **Performance**: Arriving in a village no longer freezes the game for long moments: buildings, terrain pads, volcanoes and rocks come in without stopping it.
 - **Performance**: The first spawn building and the first volcano you meet no longer freeze the game.

@@ -14,6 +14,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : Arriver sur Tarsis 3 ne fige plus le jeu plusieurs secondes pendant la mise en place de la planète.
 - **Performances** : Votre personnage apparaît dans le monde sans le long gel qu'il provoquait : la tablette des services est construite à sa première ouverture, et les shaders du ciel sont préparés pendant le menu.
 - **Performances** : Arriver dans un village ne fige plus le jeu par moments : bâtiments, plateformes de terrain, volcans et rochers arrivent sans l'arrêter.
 - **Performances** : Le premier bâtiment d'apparition et le premier volcan rencontrés ne figent plus le jeu.

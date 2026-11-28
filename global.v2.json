@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T14:26:00.102271+00:00",
+  "generated_at": "2026-11-28T14:59:46.446152+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -117,6 +117,11 @@
             {
               "type": "changed",
               "area": "performance",
+              "text": "Arriving on Tarsis 3 no longer freezes the game for several seconds while the planet is set up."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
               "text": "Your character appears in the world without the long freeze it caused: the services tablet is built when first opened, and the sky's shaders are prepared while the menu shows."
             },
             {
@@ -190,6 +195,11 @@
               "type": "added",
               "area": "vehicles",
               "text": "La rampe arrière du vaisseau s'ouvre et se ferme, à pied en la visant ou depuis le siège du pilote, et un camion tient dans sa soute rampe fermée."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Arriver sur Tarsis 3 ne fige plus le jeu plusieurs secondes pendant la mise en place de la planète."
             },
             {
               "type": "changed",

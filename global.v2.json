@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T09:04:43.911204+00:00",
+  "generated_at": "2026-11-28T14:15:05.659204+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -117,6 +117,16 @@
             {
               "type": "changed",
               "area": "performance",
+              "text": "Arriving in a village lays its rocks and stones in seconds instead of minutes."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Driving across rocky ground runs faster: gravel and pebbles no longer cast shadows."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
               "text": "The game uses about 500 MB less video memory in a village."
             },
             {
@@ -128,6 +138,16 @@
               "type": "changed",
               "area": "graphics",
               "text": "The shine of the crushers' and refineries' metal now shows only within about 30 m of them."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Rocks no longer stop a vehicle where none is drawn: they appear in time, even when driving."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Rocks collide along their shape instead of an invisible box around them."
             },
             {
               "type": "fixed",
@@ -159,6 +179,16 @@
             {
               "type": "changed",
               "area": "performance",
+              "text": "En arrivant dans un village, ses rochers et ses pierres sont posés en quelques secondes au lieu de plusieurs minutes."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Rouler sur un sol rocailleux est plus fluide : les graviers et les cailloux ne projettent plus d'ombre."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
               "text": "Le jeu utilise environ 500 Mo de mémoire vidéo de moins dans un village."
             },
             {
@@ -170,6 +200,16 @@
               "type": "changed",
               "area": "graphics",
               "text": "Les reflets du métal des concasseurs et des raffineries ne s'affichent plus qu'à environ 30 m d'eux."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Les rochers n'arrêtent plus un véhicule là où aucun n'est affiché : ils apparaissent à temps, même en roulant."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Les rochers ont une collision qui suit leur forme au lieu d'une boîte invisible autour d'eux."
             },
             {
               "type": "fixed",

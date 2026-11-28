@@ -14,12 +14,16 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : En arrivant dans un village, ses rochers et ses pierres sont posés en quelques secondes au lieu de plusieurs minutes.
+- **Performances** : Rouler sur un sol rocailleux est plus fluide : les graviers et les cailloux ne projettent plus d'ombre.
 - **Performances** : Le jeu utilise environ 500 Mo de mémoire vidéo de moins dans un village.
 - **Performances** : Chaque personnage croisé occupe moins de mémoire vidéo pour ses cheveux.
 - **Graphismes** : Les reflets du métal des concasseurs et des raffineries ne s'affichent plus qu'à environ 30 m d'eux.
 
 ### Fixed
 
+- **PlanetTech** : Les rochers n'arrêtent plus un véhicule là où aucun n'est affiché : ils apparaissent à temps, même en roulant.
+- **PlanetTech** : Les rochers ont une collision qui suit leur forme au lieu d'une boîte invisible autour d'eux.
 - **Graphismes** : À bord d'un vaisseau qui roule ou boucle, le ciel, l'heure du jour et la lumière ne changent plus.
 - **Carte stellaire** : Aux commandes d'un vaisseau, le cône de vue de la carte stellaire indique la direction du vaisseau, même incliné.
 - **Véhicules** : Le garage sort le vaisseau assez loin de sa borne pour que la rampe puisse s'ouvrir.

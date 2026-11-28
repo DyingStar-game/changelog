@@ -14,12 +14,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: Arriving in a village lays its rocks and stones in seconds instead of minutes.
+- **Performance**: Driving across rocky ground runs faster: gravel and pebbles no longer cast shadows.
 - **Performance**: The game uses about 500 MB less video memory in a village.
 - **Performance**: Each character met takes less video memory for their hair.
 - **Graphics**: The shine of the crushers' and refineries' metal now shows only within about 30 m of them.
 
 ### Fixed
 
+- **PlanetTech**: Rocks no longer stop a vehicle where none is drawn: they appear in time, even when driving.
+- **PlanetTech**: Rocks collide along their shape instead of an invisible box around them.
 - **Graphics**: Aboard a spaceship that rolls or loops, the sky, the time of day and the light no longer change.
 - **Star map**: At a spaceship's controls, the star map's view cone points where the ship faces, even when it rolls.
 - **Vehicles**: The garage hands out the spaceship far enough from its terminal for the ramp to open.

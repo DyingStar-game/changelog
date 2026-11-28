@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-11-28
+
 ### Added
 
 - **Interface**: VR button beside Play: the game starts in VR mode.
@@ -140,7 +142,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial open-source Electron launcher: auth, game install/update, server status, lore, social UI (mock)
 
-[unreleased]: https://github.com/DyingStar-game/launcher/compare/v1.1.0...HEAD
+[unreleased]: https://github.com/DyingStar-game/launcher/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/DyingStar-game/launcher/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/DyingStar-game/launcher/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/DyingStar-game/launcher/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/DyingStar-game/launcher/compare/v0.4.0...v1.0.0

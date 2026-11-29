@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **PlanetTech**: Sandbox no longer shows the test kilometre markers left along a road.
+
 ## [0.1.0-dev.202611282333] - 2026-11-28
 
 ### Added

@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202611291459] - 2026-11-29
+
 ### Changed
 
 - **PlanetTech** : Sandbox n'affiche plus les bornes kilométriques de test laissées le long d'une route.

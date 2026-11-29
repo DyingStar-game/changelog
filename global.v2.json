@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T13:22:25.641243+00:00",
+  "generated_at": "2026-11-29T15:21:41.551941+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,23 +103,34 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "Sandbox no longer shows the test kilometre markers left along a road."
-            }
-          ],
-          "fr": [
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "Sandbox n'affiche plus les bornes kilométriques de test laissées le long d'une route."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.1.0-dev.202611291459",
+          "date": "2026-11-29",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "Sandbox no longer shows the test kilometre markers left along a road."
+              }
+            ],
+            "fr": [
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "Sandbox n'affiche plus les bornes kilométriques de test laissées le long d'une route."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0-dev.202611282333",
           "date": "2026-11-28",

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **Weather**: The game no longer crashes when joining the server.
+
 ## [0.1.0-dev.202611300024] - 2026-11-30
 
 ### Changed

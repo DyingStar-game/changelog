@@ -7,6 +7,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Fixed
+
+- **Météo** : Le jeu ne plante plus en rejoignant le serveur.
+
 ## [0.1.0-dev.202611300024] - 2026-11-30
 
 ### Changed

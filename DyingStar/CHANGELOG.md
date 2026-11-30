@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **Props**: A carried battery or crate no longer fills the view of a short character, nor when it is turned upright.
+- **Player**: Jumping while crouched now stands the character up instead of landing crouched.
+- **Interface**: The debug panel can be shown and hidden while the DataPad or the star map is open.
+- **Graphics**: The stones of the ground look raised again under a lamp instead of hollow.
+- **Economy**: The columns of the town hall's materials market board line up from row to row.
+- **Social**: The chat's tabs and channel menu list the same channels, and a channel that cannot be used yet says why.
+- **Social**: A squad invitation names the invited player, shows as pending on its button and notifies the invited player.
+- **Star map**: A finished mission's zone no longer stays on the charts, the vehicle's screen included.
+
 ## [0.1.0-dev.202611300519] - 2026-11-30
 
 ### Fixed

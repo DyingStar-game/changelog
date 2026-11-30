@@ -7,6 +7,17 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Fixed
+
+- **Objets** : Une batterie ou une caisse portée ne masque plus la vue d'un personnage de petite taille, même tournée debout.
+- **Joueur** : Sauter accroupi relève désormais le personnage au lieu de le faire retomber accroupi.
+- **Interface** : Le panneau de debug peut s'afficher et se masquer DataPad ou carte stellaire ouverts.
+- **Graphismes** : Les pierres du sol paraissent de nouveau en relief sous une lampe, et non en creux.
+- **Économie** : Les colonnes du tableau du marché des matériaux de l'hôtel de ville sont alignées d'une ligne à l'autre.
+- **Social** : Les onglets et le menu des salons du chat listent les mêmes salons, et un salon pas encore utilisable dit pourquoi.
+- **Social** : Une invitation d'escouade nomme le joueur invité, s'affiche en attente sur son bouton et prévient le joueur invité.
+- **Carte stellaire** : La zone d'une mission terminée ne reste plus sur les cartes, écran du véhicule compris.
+
 ## [0.1.0-dev.202611300519] - 2026-11-30
 
 ### Fixed

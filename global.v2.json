@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T19:37:46.776852+00:00",
+  "generated_at": "2026-11-30T19:56:13.839498+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,103 +103,114 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "The game no longer drops to 1-3 FPS in the village about a minute after arriving."
-            },
-            {
-              "type": "fixed",
-              "area": "props",
-              "text": "A carried battery or crate no longer fills the view of a short character, nor when it is turned upright."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Jumping while crouched now stands the character up instead of landing crouched."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "The debug panel can be shown and hidden while the DataPad or the star map is open."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "The stones of the ground look raised again under a lamp instead of hollow."
-            },
-            {
-              "type": "fixed",
-              "area": "economy",
-              "text": "The columns of the town hall's materials market board line up from row to row."
-            },
-            {
-              "type": "fixed",
-              "area": "social",
-              "text": "The chat's tabs and channel menu list the same channels, and a channel that cannot be used yet says why."
-            },
-            {
-              "type": "fixed",
-              "area": "social",
-              "text": "A squad invitation names the invited player, shows as pending on its button and notifies the invited player."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "A finished mission's zone no longer stays on the charts, the vehicle's screen included."
-            }
-          ],
-          "fr": [
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Le jeu ne tombe plus à 1-3 FPS dans le village environ une minute après l'arrivée."
-            },
-            {
-              "type": "fixed",
-              "area": "props",
-              "text": "Une batterie ou une caisse portée ne masque plus la vue d'un personnage de petite taille, même tournée debout."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Sauter accroupi relève désormais le personnage au lieu de le faire retomber accroupi."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "Le panneau de debug peut s'afficher et se masquer DataPad ou carte stellaire ouverts."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Les pierres du sol paraissent de nouveau en relief sous une lampe, et non en creux."
-            },
-            {
-              "type": "fixed",
-              "area": "economy",
-              "text": "Les colonnes du tableau du marché des matériaux de l'hôtel de ville sont alignées d'une ligne à l'autre."
-            },
-            {
-              "type": "fixed",
-              "area": "social",
-              "text": "Les onglets et le menu des salons du chat listent les mêmes salons, et un salon pas encore utilisable dit pourquoi."
-            },
-            {
-              "type": "fixed",
-              "area": "social",
-              "text": "Une invitation d'escouade nomme le joueur invité, s'affiche en attente sur son bouton et prévient le joueur invité."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "La zone d'une mission terminée ne reste plus sur les cartes, écran du véhicule compris."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.1.0-dev.202611301938",
+          "date": "2026-11-30",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "The game no longer drops to 1-3 FPS in the village about a minute after arriving."
+              },
+              {
+                "type": "fixed",
+                "area": "props",
+                "text": "A carried battery or crate no longer fills the view of a short character, nor when it is turned upright."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Jumping while crouched now stands the character up instead of landing crouched."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "The debug panel can be shown and hidden while the DataPad or the star map is open."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "The stones of the ground look raised again under a lamp instead of hollow."
+              },
+              {
+                "type": "fixed",
+                "area": "economy",
+                "text": "The columns of the town hall's materials market board line up from row to row."
+              },
+              {
+                "type": "fixed",
+                "area": "social",
+                "text": "The chat's tabs and channel menu list the same channels, and a channel that cannot be used yet says why."
+              },
+              {
+                "type": "fixed",
+                "area": "social",
+                "text": "A squad invitation names the invited player, shows as pending on its button and notifies the invited player."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "A finished mission's zone no longer stays on the charts, the vehicle's screen included."
+              }
+            ],
+            "fr": [
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Le jeu ne tombe plus à 1-3 FPS dans le village environ une minute après l'arrivée."
+              },
+              {
+                "type": "fixed",
+                "area": "props",
+                "text": "Une batterie ou une caisse portée ne masque plus la vue d'un personnage de petite taille, même tournée debout."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Sauter accroupi relève désormais le personnage au lieu de le faire retomber accroupi."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "Le panneau de debug peut s'afficher et se masquer DataPad ou carte stellaire ouverts."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Les pierres du sol paraissent de nouveau en relief sous une lampe, et non en creux."
+              },
+              {
+                "type": "fixed",
+                "area": "economy",
+                "text": "Les colonnes du tableau du marché des matériaux de l'hôtel de ville sont alignées d'une ligne à l'autre."
+              },
+              {
+                "type": "fixed",
+                "area": "social",
+                "text": "Les onglets et le menu des salons du chat listent les mêmes salons, et un salon pas encore utilisable dit pourquoi."
+              },
+              {
+                "type": "fixed",
+                "area": "social",
+                "text": "Une invitation d'escouade nomme le joueur invité, s'affiche en attente sur son bouton et prévient le joueur invité."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "La zone d'une mission terminée ne reste plus sur les cartes, écran du véhicule compris."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0-dev.202611300519",
           "date": "2026-11-30",

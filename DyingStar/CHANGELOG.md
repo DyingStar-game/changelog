@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-dev.202611301938] - 2026-11-30
+
 ### Fixed
 
 - **Performance**: The game no longer drops to 1-3 FPS in the village about a minute after arriving.

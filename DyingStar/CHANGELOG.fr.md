@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202611301938] - 2026-11-30
+
 ### Fixed
 
 - **Performances** : Le jeu ne tombe plus à 1-3 FPS dans le village environ une minute après l'arrivée.

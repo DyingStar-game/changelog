@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T15:21:41.551941+00:00",
+  "generated_at": "2026-11-30T00:24:20.101436+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,8 +103,60 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "changed",
+              "area": "buildings",
+              "text": "The screens of machines far away show their brand's colours, and light up as you come within 35 m."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "A village whose warehouses hold hundreds of crates, rocks and shelves stays smooth: what is far away is drawn in batches and comes back to life as you get close."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "The terrain of a village is built about three times faster."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "Arriving in a village is smoother: buildings, screens, shadows and wind dust cost less while it appears."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "On arrival in a village, the ground under your home appears much sooner and you no longer fall through it."
+            }
+          ],
+          "fr": [
+            {
+              "type": "changed",
+              "area": "buildings",
+              "text": "Les écrans des machines lointaines affichent les couleurs de leur marque et s'allument quand vous arrivez à moins de 35 m."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "Un village dont les entrepôts contiennent des centaines de caisses, de rochers et d'étagères reste fluide : ce qui est loin est dessiné par lots et reprend vie quand vous approchez."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "Le terrain d'un village se construit environ trois fois plus vite."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "L'arrivée dans un village est plus fluide : bâtiments, écrans, ombres et poussière de vent coûtent moins pendant son apparition."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "En arrivant dans un village, le sol sous votre habitation apparaît bien plus tôt et vous ne passez plus au travers."
+            }
+          ]
         }
       },
       "releases": [

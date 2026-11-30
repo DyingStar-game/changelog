@@ -7,6 +7,17 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Changed
+
+- **Bâtiments** : Les écrans des machines lointaines affichent les couleurs de leur marque et s'allument quand vous arrivez à moins de 35 m.
+
+### Fixed
+
+- **Performances** : Un village dont les entrepôts contiennent des centaines de caisses, de rochers et d'étagères reste fluide : ce qui est loin est dessiné par lots et reprend vie quand vous approchez.
+- **Performances** : Le terrain d'un village se construit environ trois fois plus vite.
+- **Performances** : L'arrivée dans un village est plus fluide : bâtiments, écrans, ombres et poussière de vent coûtent moins pendant son apparition.
+- **PlanetTech** : En arrivant dans un village, le sol sous votre habitation apparaît bien plus tôt et vous ne passez plus au travers.
+
 ## [0.1.0-dev.202611291459] - 2026-11-29
 
 ### Changed

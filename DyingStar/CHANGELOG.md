@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Buildings**: The screens of machines far away show their brand's colours, and light up as you come within 35 m.
+
+### Fixed
+
+- **Performance**: A village whose warehouses hold hundreds of crates, rocks and shelves stays smooth: what is far away is drawn in batches and comes back to life as you get close.
+- **Performance**: The terrain of a village is built about three times faster.
+- **Performance**: Arriving in a village is smoother: buildings, screens, shadows and wind dust cost less while it appears.
+- **PlanetTech**: On arrival in a village, the ground under your home appears much sooner and you no longer fall through it.
+
 ## [0.1.0-dev.202611291459] - 2026-11-29
 
 ### Changed

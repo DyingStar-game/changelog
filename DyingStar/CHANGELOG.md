@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-dev.202611300024] - 2026-11-30
+
 ### Changed
 
 - **Buildings**: The screens of machines far away show their brand's colours, and light up as you come within 35 m.

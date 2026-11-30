@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Performance**: The game no longer drops to 1-3 FPS in the village about a minute after arriving.
 - **Props**: A carried battery or crate no longer fills the view of a short character, nor when it is turned upright.
 - **Player**: Jumping while crouched now stands the character up instead of landing crouched.
 - **Interface**: The debug panel can be shown and hidden while the DataPad or the star map is open.

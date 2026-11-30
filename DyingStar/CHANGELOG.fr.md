@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Performances** : Le jeu ne tombe plus à 1-3 FPS dans le village environ une minute après l'arrivée.
 - **Objets** : Une batterie ou une caisse portée ne masque plus la vue d'un personnage de petite taille, même tournée debout.
 - **Joueur** : Sauter accroupi relève désormais le personnage au lieu de le faire retomber accroupi.
 - **Interface** : Le panneau de debug peut s'afficher et se masquer DataPad ou carte stellaire ouverts.

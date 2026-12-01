@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **Star map**: The system chart shows SandBox's journey since its orbit was set going on 13 June 2026: where it started, the stretch of orbit covered and the kilometres travelled, live.
 
+### Changed
+
+- **Mining**: Mined rocks and ore crates weigh five times more, while a rock still takes as many cuts before it can be carried.
+
 ### Fixed
 
 - **Mining**: Rocks that fall from a mine face are solid angular blocks, without thin tongues sticking out.

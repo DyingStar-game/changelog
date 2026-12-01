@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T11:41:55.814885+00:00",
+  "generated_at": "2026-12-01T13:27:07.973976+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -110,6 +110,11 @@
               "text": "The system chart shows SandBox's journey since its orbit was set going on 13 June 2026: where it started, the stretch of orbit covered and the kilometres travelled, live."
             },
             {
+              "type": "changed",
+              "area": "mining",
+              "text": "Mined rocks and ore crates weigh five times more, while a rock still takes as many cuts before it can be carried."
+            },
+            {
               "type": "fixed",
               "area": "mining",
               "text": "Rocks that fall from a mine face are solid angular blocks, without thin tongues sticking out."
@@ -125,6 +130,11 @@
               "type": "added",
               "area": "star-map",
               "text": "La carte du système montre le voyage de SandBox depuis la mise en place de son orbite le 13 juin 2026 : son point de départ, la portion d'orbite parcourue et les kilomètres parcourus, en direct."
+            },
+            {
+              "type": "changed",
+              "area": "mining",
+              "text": "Les rochers extraits et les caisses de minerai pèsent cinq fois plus lourd, et un rocher demande toujours autant de coupes avant de pouvoir être porté."
             },
             {
               "type": "fixed",

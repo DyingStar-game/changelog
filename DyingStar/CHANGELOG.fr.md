@@ -11,6 +11,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 - **Carte stellaire** : La carte du système montre le voyage de SandBox depuis la mise en place de son orbite le 13 juin 2026 : son point de départ, la portion d'orbite parcourue et les kilomètres parcourus, en direct.
 
+### Changed
+
+- **Minage** : Les rochers extraits et les caisses de minerai pèsent cinq fois plus lourd, et un rocher demande toujours autant de coupes avant de pouvoir être porté.
+
 ### Fixed
 
 - **Minage** : Les rochers qui tombent d'un front de mine sont des blocs anguleux et massifs, sans fines languettes qui dépassent.

@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202612011327] - 2026-12-01
+
 ### Added
 
 - **Carte stellaire** : La carte du système montre le voyage de SandBox depuis la mise en place de son orbite le 13 juin 2026 : son point de départ, la portion d'orbite parcourue et les kilomètres parcourus, en direct.

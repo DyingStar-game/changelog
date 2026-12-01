@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Star map**: The system chart shows SandBox's journey since its orbit was set going on 13 June 2026: where it started, the stretch of orbit covered and the kilometres travelled, live.
+
 ## [0.1.0-dev.202611301938] - 2026-11-30
 
 ### Fixed

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T11:40:35.455876+00:00",
+  "generated_at": "2026-12-01T11:41:55.814885+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -108,6 +108,16 @@
               "type": "added",
               "area": "star-map",
               "text": "The system chart shows SandBox's journey since its orbit was set going on 13 June 2026: where it started, the stretch of orbit covered and the kilometres travelled, live."
+            },
+            {
+              "type": "fixed",
+              "area": "mining",
+              "text": "Rocks that fall from a mine face are solid angular blocks, without thin tongues sticking out."
+            },
+            {
+              "type": "fixed",
+              "area": "mining",
+              "text": "A rock cut in the mine keeps its pieces when the server restarts, instead of coming back whole."
             }
           ],
           "fr": [
@@ -115,6 +125,16 @@
               "type": "added",
               "area": "star-map",
               "text": "La carte du système montre le voyage de SandBox depuis la mise en place de son orbite le 13 juin 2026 : son point de départ, la portion d'orbite parcourue et les kilomètres parcourus, en direct."
+            },
+            {
+              "type": "fixed",
+              "area": "mining",
+              "text": "Les rochers qui tombent d'un front de mine sont des blocs anguleux et massifs, sans fines languettes qui dépassent."
+            },
+            {
+              "type": "fixed",
+              "area": "mining",
+              "text": "Un rocher découpé dans la mine garde ses morceaux quand le serveur redémarre, au lieu de revenir entier."
             }
           ]
         }

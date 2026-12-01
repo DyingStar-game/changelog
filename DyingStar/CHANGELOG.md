@@ -11,6 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **Star map**: The system chart shows SandBox's journey since its orbit was set going on 13 June 2026: where it started, the stretch of orbit covered and the kilometres travelled, live.
 
+### Fixed
+
+- **Mining**: Rocks that fall from a mine face are solid angular blocks, without thin tongues sticking out.
+- **Mining**: A rock cut in the mine keeps its pieces when the server restarts, instead of coming back whole.
+
 ## [0.1.0-dev.202611301938] - 2026-11-30
 
 ### Fixed

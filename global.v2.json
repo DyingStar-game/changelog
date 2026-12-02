@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T19:13:13.619294+00:00",
+  "generated_at": "2026-12-02T19:16:40.599764+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -111,6 +111,11 @@
             },
             {
               "type": "changed",
+              "area": "performance",
+              "text": "The server can keep in memory only the objects near its players and let go of the rest, instead of everything it ever loaded (off until Horizon enables it)."
+            },
+            {
+              "type": "changed",
               "area": "weather",
               "text": "Dust walls and dust devils are now decided by the server: every player sees the same ones, and the village alarm hears the same walls."
             },
@@ -150,6 +155,11 @@
               "type": "added",
               "area": "ui",
               "text": "L'écran de chargement dit ce qu'il charge, chiffres à l'appui, s'affiche dès le lancement du jeu et montre un anneau qui tourne et des astuces sur les fonctionnalités du jeu."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Le serveur peut ne garder en mémoire que les objets proches de ses joueurs et libérer le reste, au lieu de tout ce qu'il a chargé un jour (inactif tant qu'Horizon ne l'active pas)."
             },
             {
               "type": "changed",

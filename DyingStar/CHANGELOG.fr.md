@@ -13,6 +13,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : Le serveur peut ne garder en mémoire que les objets proches de ses joueurs et libérer le reste, au lieu de tout ce qu'il a chargé un jour (inactif tant qu'Horizon ne l'active pas).
 - **Météo** : Les murs de poussière et les tourbillons sont désormais décidés par le serveur : tous les joueurs voient les mêmes, et l'alarme des villages entend les mêmes murs.
 
 ### Fixed

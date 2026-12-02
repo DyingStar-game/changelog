@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: The server can keep in memory only the objects near its players and let go of the rest, instead of everything it ever loaded (off until Horizon enables it).
 - **Weather**: Dust walls and dust devils are now decided by the server: every player sees the same ones, and the village alarm hears the same walls.
 
 ### Fixed

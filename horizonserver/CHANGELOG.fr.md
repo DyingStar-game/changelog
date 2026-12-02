@@ -11,6 +11,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 - **Performances** : Les serveurs de jeu peuvent ne recevoir que les objets proches de leurs joueurs, au lieu de leurs zones entières (désactivé par défaut).
 
+### Changed
+
+- **Performances** : Les serveurs de jeu ne reçoivent plus que les objets proches de leurs joueurs, au lieu de leurs zones entières.
+
 ## [0.1.0-dev.202611282333] - 2026-11-28
 
 ### Added

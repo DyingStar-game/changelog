@@ -18,6 +18,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Performances** : Le serveur rend sa mémoire après la déconnexion des joueurs, au lieu de rester à son niveau le plus haut.
 - **Performances** : La mémoire du serveur ne grossit plus à chaque vague de joueurs : les collisions de sol relues depuis son cache sont de nouveau libérées.
 - **Performances** : Le jeu et le serveur ne gardent plus en mémoire, pour toujours, chaque ressource chargée en arrière-plan (correctif moteur).
 - **Interface** : L'écran de chargement reste affiché tant que le sol autour de vous n'est pas dessiné avec ses textures : plus de sol noir en sortant de votre conteneur.

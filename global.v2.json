@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T18:25:04.281097+00:00",
+  "generated_at": "2026-12-02T19:13:13.619294+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -11150,8 +11150,20 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "added",
+              "area": "performance",
+              "text": "Game servers can receive only the objects near their players instead of their whole zones (off by default)."
+            }
+          ],
+          "fr": [
+            {
+              "type": "added",
+              "area": "performance",
+              "text": "Les serveurs de jeu peuvent ne recevoir que les objets proches de leurs joueurs, au lieu de leurs zones entières (désactivé par défaut)."
+            }
+          ]
         }
       },
       "releases": [

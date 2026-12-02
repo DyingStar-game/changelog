@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Performance**: The server's memory no longer grows with each wave of players: the ground collisions it reads from its cache are freed again.
 - **Performance**: Game and server no longer keep in memory, for good, each resource they load in the background (engine fix).
 - **Interface**: The loading screen now stays until the ground around you is drawn with its textures: no more black ground when stepping out of your container.
 - **Interface**: You can no longer get up and walk away while the loading screen is still showing.

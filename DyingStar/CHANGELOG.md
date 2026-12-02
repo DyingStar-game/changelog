@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **Weather**: In a dust storm, the volcanoes' smoke, the dust walls, whirlwinds and lightning, and the characters' hair fade into the haze like the land behind them, instead of standing out crisp and bright.
+- **Weather**: The volcanoes' smoke is lit by the storm's light, dimmed and brown, instead of a clear day's.
+
 ## [0.1.0-dev.202612011327] - 2026-12-01
 
 ### Added

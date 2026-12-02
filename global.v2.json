@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T19:16:40.599764+00:00",
+  "generated_at": "2026-12-02T19:16:56.454986+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -121,6 +121,11 @@
             },
             {
               "type": "fixed",
+              "area": "performance",
+              "text": "Game and server no longer keep in memory, for good, each resource they load in the background (engine fix)."
+            },
+            {
+              "type": "fixed",
               "area": "ui",
               "text": "The loading screen now stays until the ground around you is drawn with its textures: no more black ground when stepping out of your container."
             },
@@ -165,6 +170,11 @@
               "type": "changed",
               "area": "weather",
               "text": "Les murs de poussière et les tourbillons sont désormais décidés par le serveur : tous les joueurs voient les mêmes, et l'alarme des villages entend les mêmes murs."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "Le jeu et le serveur ne gardent plus en mémoire, pour toujours, chaque ressource chargée en arrière-plan (correctif moteur)."
             },
             {
               "type": "fixed",

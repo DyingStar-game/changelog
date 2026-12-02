@@ -18,6 +18,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Performances** : Le jeu et le serveur ne gardent plus en mémoire, pour toujours, chaque ressource chargée en arrière-plan (correctif moteur).
 - **Interface** : L'écran de chargement reste affiché tant que le sol autour de vous n'est pas dessiné avec ses textures : plus de sol noir en sortant de votre conteneur.
 - **Interface** : On ne peut plus se lever et partir tant que l'écran de chargement est affiché.
 - **Météo** : Les tourbillons et les murs de poussière prennent la lumière du sol : plus de tourbillon ocre sur un sol blanc, ni de murs clairs à l'aube ou la nuit.

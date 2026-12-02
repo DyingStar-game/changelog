@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Performance**: Game and server no longer keep in memory, for good, each resource they load in the background (engine fix).
 - **Interface**: The loading screen now stays until the ground around you is drawn with its textures: no more black ground when stepping out of your container.
 - **Interface**: You can no longer get up and walk away while the loading screen is still showing.
 - **Weather**: Dust devils and dust walls take the light of the ground: no more ochre devil over white ground, nor bright walls at dawn or at night.

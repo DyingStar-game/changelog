@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Weather**: A dust wall passing behind a volcano's smoke is no longer drawn over it.
 - **Performance**: The server gives its memory back after players disconnect, instead of staying at its highest level.
 - **Performance**: The server's memory no longer grows with each wave of players: the ground collisions it reads from its cache are freed again.
 - **Performance**: Game and server no longer keep in memory, for good, each resource they load in the background (engine fix).

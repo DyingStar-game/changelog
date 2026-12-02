@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T19:24:57.620532+00:00",
+  "generated_at": "2026-12-02T21:26:38.016360+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -121,6 +121,11 @@
             },
             {
               "type": "fixed",
+              "area": "weather",
+              "text": "A dust wall passing behind a volcano's smoke is no longer drawn over it."
+            },
+            {
+              "type": "fixed",
               "area": "performance",
               "text": "The server gives its memory back after players disconnect, instead of staying at its highest level."
             },
@@ -180,6 +185,11 @@
               "type": "changed",
               "area": "weather",
               "text": "Les murs de poussière et les tourbillons sont désormais décidés par le serveur : tous les joueurs voient les mêmes, et l'alarme des villages entend les mêmes murs."
+            },
+            {
+              "type": "fixed",
+              "area": "weather",
+              "text": "Un mur de poussière qui passe derrière la fumée d'un volcan n'est plus dessiné par-dessus."
             },
             {
               "type": "fixed",

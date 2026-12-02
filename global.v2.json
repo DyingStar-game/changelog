@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T18:21:13.955207+00:00",
+  "generated_at": "2026-12-02T18:21:47.403129+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -107,6 +107,11 @@
             {
               "type": "fixed",
               "area": "weather",
+              "text": "The village storm alarm now sounds for the dust walls that come with the weather, not only for those called in."
+            },
+            {
+              "type": "fixed",
+              "area": "weather",
               "text": "In a dust storm, the volcanoes' smoke, the dust walls, whirlwinds and lightning, and the characters' hair fade into the haze like the land behind them, instead of standing out crisp and bright."
             },
             {
@@ -116,6 +121,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "fixed",
+              "area": "weather",
+              "text": "L'alarme de tempête des villages sonne désormais pour les murs de poussière amenés par la météo, et plus seulement pour ceux qui sont appelés."
+            },
             {
               "type": "fixed",
               "area": "weather",

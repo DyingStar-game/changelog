@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Météo** : L'alarme de tempête des villages sonne désormais pour les murs de poussière amenés par la météo, et plus seulement pour ceux qui sont appelés.
 - **Météo** : Dans une tempête de poussière, la fumée des volcans, les murs, tourbillons et éclairs de poussière et les cheveux des personnages se fondent dans la brume comme le paysage derrière eux, au lieu de ressortir nets et clairs.
 - **Météo** : La fumée des volcans est éclairée par la lumière de la tempête, assombrie et brune, et non plus par celle d'un jour clair.
 

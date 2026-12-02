@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Performance**: A player joining a server that receives only the objects near its players now spawns in their bed and can play.
 - **Weather**: A dust wall passing behind a volcano's smoke is no longer drawn over it.
 - **Performance**: The server gives its memory back after players disconnect, instead of staying at its highest level.
 - **Performance**: The server's memory no longer grows with each wave of players: the ground collisions it reads from its cache are freed again.

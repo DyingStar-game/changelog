@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202612022245] - 2026-12-02
+
 ### Added
 
 - **Interface** : L'écran de chargement dit ce qu'il charge, chiffres à l'appui, s'affiche dès le lancement du jeu et montre un anneau qui tourne et des astuces sur les fonctionnalités du jeu.

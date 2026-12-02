@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T22:36:00.269423+00:00",
+  "generated_at": "2026-12-02T23:00:53.041545+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,163 +103,174 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "added",
-              "area": "ui",
-              "text": "The loading screen says what it is loading, with figures, shows from the start of the game and has a turning ring and tips about the game's features."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "The server can keep in memory only the objects near its players and let go of the rest, instead of everything it ever loaded (off until Horizon enables it)."
-            },
-            {
-              "type": "changed",
-              "area": "weather",
-              "text": "Dust walls and dust devils are now decided by the server: every player sees the same ones, and the village alarm hears the same walls."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "The ARES logo on containers no longer sparkles with a white spot as you move around it."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "A player joining a server that receives only the objects near its players now spawns in their bed and can play."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "A dust wall passing behind a volcano's smoke is no longer drawn over it."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "The server gives its memory back after players disconnect, instead of staying at its highest level."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "The server's memory no longer grows with each wave of players: the ground collisions it reads from its cache are freed again."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Game and server no longer keep in memory, for good, each resource they load in the background (engine fix)."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "The loading screen now stays until the ground around you is drawn with its textures: no more black ground when stepping out of your container."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "You can no longer get up and walk away while the loading screen is still showing."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "Dust devils and dust walls take the light of the ground: no more ochre devil over white ground, nor bright walls at dawn or at night."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "The village storm alarm now sounds for the dust walls that come with the weather, not only for those called in."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "In a dust storm, the volcanoes' smoke, the dust walls, whirlwinds and lightning, and the characters' hair fade into the haze like the land behind them, instead of standing out crisp and bright."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "The volcanoes' smoke is lit by the storm's light, dimmed and brown, instead of a clear day's."
-            }
-          ],
-          "fr": [
-            {
-              "type": "added",
-              "area": "ui",
-              "text": "L'écran de chargement dit ce qu'il charge, chiffres à l'appui, s'affiche dès le lancement du jeu et montre un anneau qui tourne et des astuces sur les fonctionnalités du jeu."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Le serveur peut ne garder en mémoire que les objets proches de ses joueurs et libérer le reste, au lieu de tout ce qu'il a chargé un jour (inactif tant qu'Horizon ne l'active pas)."
-            },
-            {
-              "type": "changed",
-              "area": "weather",
-              "text": "Les murs de poussière et les tourbillons sont désormais décidés par le serveur : tous les joueurs voient les mêmes, et l'alarme des villages entend les mêmes murs."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Le logo ARES des containers ne scintille plus d'une tache blanche quand on tourne autour."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Un joueur qui rejoint un serveur ne recevant que les objets proches de ses joueurs apparaît bien dans son lit et peut jouer."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "Un mur de poussière qui passe derrière la fumée d'un volcan n'est plus dessiné par-dessus."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Le serveur rend sa mémoire après la déconnexion des joueurs, au lieu de rester à son niveau le plus haut."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "La mémoire du serveur ne grossit plus à chaque vague de joueurs : les collisions de sol relues depuis son cache sont de nouveau libérées."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Le jeu et le serveur ne gardent plus en mémoire, pour toujours, chaque ressource chargée en arrière-plan (correctif moteur)."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "L'écran de chargement reste affiché tant que le sol autour de vous n'est pas dessiné avec ses textures : plus de sol noir en sortant de votre conteneur."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "On ne peut plus se lever et partir tant que l'écran de chargement est affiché."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "Les tourbillons et les murs de poussière prennent la lumière du sol : plus de tourbillon ocre sur un sol blanc, ni de murs clairs à l'aube ou la nuit."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "L'alarme de tempête des villages sonne désormais pour les murs de poussière amenés par la météo, et plus seulement pour ceux qui sont appelés."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "Dans une tempête de poussière, la fumée des volcans, les murs, tourbillons et éclairs de poussière et les cheveux des personnages se fondent dans la brume comme le paysage derrière eux, au lieu de ressortir nets et clairs."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "La fumée des volcans est éclairée par la lumière de la tempête, assombrie et brune, et non plus par celle d'un jour clair."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.1.0-dev.202612022245",
+          "date": "2026-12-02",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "added",
+                "area": "ui",
+                "text": "The loading screen says what it is loading, with figures, shows from the start of the game and has a turning ring and tips about the game's features."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "The server can keep in memory only the objects near its players and let go of the rest, instead of everything it ever loaded (off until Horizon enables it)."
+              },
+              {
+                "type": "changed",
+                "area": "weather",
+                "text": "Dust walls and dust devils are now decided by the server: every player sees the same ones, and the village alarm hears the same walls."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "The ARES logo on containers no longer sparkles with a white spot as you move around it."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "A player joining a server that receives only the objects near its players now spawns in their bed and can play."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "A dust wall passing behind a volcano's smoke is no longer drawn over it."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "The server gives its memory back after players disconnect, instead of staying at its highest level."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "The server's memory no longer grows with each wave of players: the ground collisions it reads from its cache are freed again."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Game and server no longer keep in memory, for good, each resource they load in the background (engine fix)."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "The loading screen now stays until the ground around you is drawn with its textures: no more black ground when stepping out of your container."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "You can no longer get up and walk away while the loading screen is still showing."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "Dust devils and dust walls take the light of the ground: no more ochre devil over white ground, nor bright walls at dawn or at night."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "The village storm alarm now sounds for the dust walls that come with the weather, not only for those called in."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "In a dust storm, the volcanoes' smoke, the dust walls, whirlwinds and lightning, and the characters' hair fade into the haze like the land behind them, instead of standing out crisp and bright."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "The volcanoes' smoke is lit by the storm's light, dimmed and brown, instead of a clear day's."
+              }
+            ],
+            "fr": [
+              {
+                "type": "added",
+                "area": "ui",
+                "text": "L'écran de chargement dit ce qu'il charge, chiffres à l'appui, s'affiche dès le lancement du jeu et montre un anneau qui tourne et des astuces sur les fonctionnalités du jeu."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Le serveur peut ne garder en mémoire que les objets proches de ses joueurs et libérer le reste, au lieu de tout ce qu'il a chargé un jour (inactif tant qu'Horizon ne l'active pas)."
+              },
+              {
+                "type": "changed",
+                "area": "weather",
+                "text": "Les murs de poussière et les tourbillons sont désormais décidés par le serveur : tous les joueurs voient les mêmes, et l'alarme des villages entend les mêmes murs."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Le logo ARES des containers ne scintille plus d'une tache blanche quand on tourne autour."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Un joueur qui rejoint un serveur ne recevant que les objets proches de ses joueurs apparaît bien dans son lit et peut jouer."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "Un mur de poussière qui passe derrière la fumée d'un volcan n'est plus dessiné par-dessus."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Le serveur rend sa mémoire après la déconnexion des joueurs, au lieu de rester à son niveau le plus haut."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "La mémoire du serveur ne grossit plus à chaque vague de joueurs : les collisions de sol relues depuis son cache sont de nouveau libérées."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Le jeu et le serveur ne gardent plus en mémoire, pour toujours, chaque ressource chargée en arrière-plan (correctif moteur)."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "L'écran de chargement reste affiché tant que le sol autour de vous n'est pas dessiné avec ses textures : plus de sol noir en sortant de votre conteneur."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "On ne peut plus se lever et partir tant que l'écran de chargement est affiché."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "Les tourbillons et les murs de poussière prennent la lumière du sol : plus de tourbillon ocre sur un sol blanc, ni de murs clairs à l'aube ou la nuit."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "L'alarme de tempête des villages sonne désormais pour les murs de poussière amenés par la météo, et plus seulement pour ceux qui sont appelés."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "Dans une tempête de poussière, la fumée des volcans, les murs, tourbillons et éclairs de poussière et les cheveux des personnages se fondent dans la brume comme le paysage derrière eux, au lieu de ressortir nets et clairs."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "La fumée des volcans est éclairée par la lumière de la tempête, assombrie et brune, et non plus par celle d'un jour clair."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0-dev.202612011327",
           "date": "2026-12-01",

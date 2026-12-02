@@ -18,6 +18,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Graphismes** : Le logo ARES des containers ne scintille plus d'une tache blanche quand on tourne autour.
 - **Performances** : Un joueur qui rejoint un serveur ne recevant que les objets proches de ses joueurs apparaît bien dans son lit et peut jouer.
 - **Météo** : Un mur de poussière qui passe derrière la fumée d'un volcan n'est plus dessiné par-dessus.
 - **Performances** : Le serveur rend sa mémoire après la déconnexion des joueurs, au lieu de rester à son niveau le plus haut.

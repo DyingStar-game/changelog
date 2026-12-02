@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Graphics**: The ARES logo on containers no longer sparkles with a white spot as you move around it.
 - **Performance**: A player joining a server that receives only the objects near its players now spawns in their bed and can play.
 - **Weather**: A dust wall passing behind a volcano's smoke is no longer drawn over it.
 - **Performance**: The server gives its memory back after players disconnect, instead of staying at its highest level.

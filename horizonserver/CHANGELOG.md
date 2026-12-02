@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-dev.202612022231] - 2026-12-02
+
 ### Added
 
 - **Performance**: Game servers can receive only the objects near their players instead of their whole zones (off by default).

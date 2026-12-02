@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T18:21:47.403129+00:00",
+  "generated_at": "2026-12-02T18:22:24.758774+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -105,6 +105,16 @@
         "entries": {
           "en": [
             {
+              "type": "changed",
+              "area": "weather",
+              "text": "Dust walls and dust devils are now decided by the server: every player sees the same ones, and the village alarm hears the same walls."
+            },
+            {
+              "type": "fixed",
+              "area": "weather",
+              "text": "Dust devils and dust walls take the light of the ground: no more ochre devil over white ground, nor bright walls at dawn or at night."
+            },
+            {
               "type": "fixed",
               "area": "weather",
               "text": "The village storm alarm now sounds for the dust walls that come with the weather, not only for those called in."
@@ -121,6 +131,16 @@
             }
           ],
           "fr": [
+            {
+              "type": "changed",
+              "area": "weather",
+              "text": "Les murs de poussière et les tourbillons sont désormais décidés par le serveur : tous les joueurs voient les mêmes, et l'alarme des villages entend les mêmes murs."
+            },
+            {
+              "type": "fixed",
+              "area": "weather",
+              "text": "Les tourbillons et les murs de poussière prennent la lumière du sol : plus de tourbillon ocre sur un sol blanc, ni de murs clairs à l'aube ou la nuit."
+            },
             {
               "type": "fixed",
               "area": "weather",

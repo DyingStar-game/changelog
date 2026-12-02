@@ -7,8 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Weather**: Dust walls and dust devils are now decided by the server: every player sees the same ones, and the village alarm hears the same walls.
+
 ### Fixed
 
+- **Weather**: Dust devils and dust walls take the light of the ground: no more ochre devil over white ground, nor bright walls at dawn or at night.
 - **Weather**: The village storm alarm now sounds for the dust walls that come with the weather, not only for those called in.
 - **Weather**: In a dust storm, the volcanoes' smoke, the dust walls, whirlwinds and lightning, and the characters' hair fade into the haze like the land behind them, instead of standing out crisp and bright.
 - **Weather**: The volcanoes' smoke is lit by the storm's light, dimmed and brown, instead of a clear day's.

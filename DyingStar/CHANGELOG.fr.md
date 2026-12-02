@@ -7,12 +7,18 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Added
+
+- **Interface** : L'écran de chargement dit ce qu'il charge, chiffres à l'appui, s'affiche dès le lancement du jeu et montre un anneau qui tourne et des astuces sur les fonctionnalités du jeu.
+
 ### Changed
 
 - **Météo** : Les murs de poussière et les tourbillons sont désormais décidés par le serveur : tous les joueurs voient les mêmes, et l'alarme des villages entend les mêmes murs.
 
 ### Fixed
 
+- **Interface** : L'écran de chargement reste affiché tant que le sol autour de vous n'est pas dessiné avec ses textures : plus de sol noir en sortant de votre conteneur.
+- **Interface** : On ne peut plus se lever et partir tant que l'écran de chargement est affiché.
 - **Météo** : Les tourbillons et les murs de poussière prennent la lumière du sol : plus de tourbillon ocre sur un sol blanc, ni de murs clairs à l'aube ou la nuit.
 - **Météo** : L'alarme de tempête des villages sonne désormais pour les murs de poussière amenés par la météo, et plus seulement pour ceux qui sont appelés.
 - **Météo** : Dans une tempête de poussière, la fumée des volcans, les murs, tourbillons et éclairs de poussière et les cheveux des personnages se fondent dans la brume comme le paysage derrière eux, au lieu de ressortir nets et clairs.

@@ -7,12 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Interface**: The loading screen says what it is loading, with figures, shows from the start of the game and has a turning ring and tips about the game's features.
+
 ### Changed
 
 - **Weather**: Dust walls and dust devils are now decided by the server: every player sees the same ones, and the village alarm hears the same walls.
 
 ### Fixed
 
+- **Interface**: The loading screen now stays until the ground around you is drawn with its textures: no more black ground when stepping out of your container.
+- **Interface**: You can no longer get up and walk away while the loading screen is still showing.
 - **Weather**: Dust devils and dust walls take the light of the ground: no more ochre devil over white ground, nor bright walls at dawn or at night.
 - **Weather**: The village storm alarm now sounds for the dust walls that come with the weather, not only for those called in.
 - **Weather**: In a dust storm, the volcanoes' smoke, the dust walls, whirlwinds and lightning, and the characters' hair fade into the haze like the land behind them, instead of standing out crisp and bright.

@@ -7,6 +7,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Added
+
+- **Graphismes** : Les options indiquent l'API graphique utilisée par le jeu (Vulkan, Direct3D 12…), à côté des FPS.
+
 ### Changed
 
 - **Graphismes** : Le champ de vision par défaut passe à 75 (vertical), les bords de l'image ne s'étirent plus ; un champ de vision déjà choisi est conservé.

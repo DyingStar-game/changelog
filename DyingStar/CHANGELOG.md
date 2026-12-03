@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Graphics**: The settings show which graphics API the game runs on (Vulkan, Direct3D 12…), next to the FPS.
+
 ### Changed
 
 - **Graphics**: The default field of view is now 75 (vertical), so the sides of the picture no longer stretch; a field of view you already chose is kept.

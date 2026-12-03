@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202612032221] - 2026-12-03
+
 ### Added
 
 - **Graphismes** : Les options indiquent l'API graphique utilisée par le jeu (Vulkan, Direct3D 12…), à côté des FPS.

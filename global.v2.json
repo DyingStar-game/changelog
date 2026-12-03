@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T19:04:41.159832+00:00",
+  "generated_at": "2026-12-03T22:34:38.767267+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,43 +103,54 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "added",
-              "area": "graphics",
-              "text": "The settings show which graphics API the game runs on (Vulkan, Direct3D 12…), next to the FPS."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "A character's height now stays between 1.60 m and 1.90 m in the character creator."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "The default field of view is now 75 (vertical), so the sides of the picture no longer stretch; a field of view you already chose is kept."
-            }
-          ],
-          "fr": [
-            {
-              "type": "added",
-              "area": "graphics",
-              "text": "Les options indiquent l'API graphique utilisée par le jeu (Vulkan, Direct3D 12…), à côté des FPS."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "La taille d'un personnage reste désormais entre 1,60 m et 1,90 m dans la création de personnage."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "Le champ de vision par défaut passe à 75 (vertical), les bords de l'image ne s'étirent plus ; un champ de vision déjà choisi est conservé."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.1.0-dev.202612032221",
+          "date": "2026-12-03",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "added",
+                "area": "graphics",
+                "text": "The settings show which graphics API the game runs on (Vulkan, Direct3D 12…), next to the FPS."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "A character's height now stays between 1.60 m and 1.90 m in the character creator."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "The default field of view is now 75 (vertical), so the sides of the picture no longer stretch; a field of view you already chose is kept."
+              }
+            ],
+            "fr": [
+              {
+                "type": "added",
+                "area": "graphics",
+                "text": "Les options indiquent l'API graphique utilisée par le jeu (Vulkan, Direct3D 12…), à côté des FPS."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "La taille d'un personnage reste désormais entre 1,60 m et 1,90 m dans la création de personnage."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "Le champ de vision par défaut passe à 75 (vertical), les bords de l'image ne s'étirent plus ; un champ de vision déjà choisi est conservé."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0-dev.202612022245",
           "date": "2026-12-02",

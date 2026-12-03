@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-dev.202612032221] - 2026-12-03
+
 ### Added
 
 - **Graphics**: The settings show which graphics API the game runs on (Vulkan, Direct3D 12…), next to the FPS.

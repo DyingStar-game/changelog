@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T18:10:26.900417+00:00",
+  "generated_at": "2026-12-03T19:04:41.159832+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -111,6 +111,11 @@
             },
             {
               "type": "changed",
+              "area": "player",
+              "text": "A character's height now stays between 1.60 m and 1.90 m in the character creator."
+            },
+            {
+              "type": "changed",
               "area": "graphics",
               "text": "The default field of view is now 75 (vertical), so the sides of the picture no longer stretch; a field of view you already chose is kept."
             }
@@ -120,6 +125,11 @@
               "type": "added",
               "area": "graphics",
               "text": "Les options indiquent l'API graphique utilisée par le jeu (Vulkan, Direct3D 12…), à côté des FPS."
+            },
+            {
+              "type": "changed",
+              "area": "player",
+              "text": "La taille d'un personnage reste désormais entre 1,60 m et 1,90 m dans la création de personnage."
             },
             {
               "type": "changed",

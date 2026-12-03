@@ -13,6 +13,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Joueur** : La taille d'un personnage reste désormais entre 1,60 m et 1,90 m dans la création de personnage.
 - **Graphismes** : Le champ de vision par défaut passe à 75 (vertical), les bords de l'image ne s'étirent plus ; un champ de vision déjà choisi est conservé.
 
 ## [0.1.0-dev.202612022245] - 2026-12-02

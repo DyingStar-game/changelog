@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Graphics**: The default field of view is now 75 (vertical), so the sides of the picture no longer stretch; a field of view you already chose is kept.
+
 ## [0.1.0-dev.202612022245] - 2026-12-02
 
 ### Added

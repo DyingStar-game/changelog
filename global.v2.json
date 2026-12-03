@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T23:00:53.041545+00:00",
+  "generated_at": "2026-12-03T18:09:46.723057+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,8 +103,20 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "The default field of view is now 75 (vertical), so the sides of the picture no longer stretch; a field of view you already chose is kept."
+            }
+          ],
+          "fr": [
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Le champ de vision par défaut passe à 75 (vertical), les bords de l'image ne s'étirent plus ; un champ de vision déjà choisi est conservé."
+            }
+          ]
         }
       },
       "releases": [

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **Audio**: The volcano's falling stones keep making a sound when they hit the ground, not only the first one.
+
 ## [0.1.0-dev.202612032221] - 2026-12-03
 
 ### Added

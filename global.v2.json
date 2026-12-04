@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T22:34:38.767267+00:00",
+  "generated_at": "2026-12-04T09:04:57.005426+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,8 +103,20 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "fixed",
+              "area": "audio",
+              "text": "The volcano's falling stones keep making a sound when they hit the ground, not only the first one."
+            }
+          ],
+          "fr": [
+            {
+              "type": "fixed",
+              "area": "audio",
+              "text": "Les pierres projetées par le volcan font toujours du bruit en touchant le sol, plus seulement la première."
+            }
+          ]
         }
       },
       "releases": [

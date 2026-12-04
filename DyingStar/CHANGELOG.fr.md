@@ -7,6 +7,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Fixed
+
+- **Audio** : Les pierres projetées par le volcan font toujours du bruit en touchant le sol, plus seulement la première.
+
 ## [0.1.0-dev.202612032221] - 2026-12-03
 
 ### Added

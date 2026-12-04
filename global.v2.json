@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T09:04:57.005426+00:00",
+  "generated_at": "2026-12-04T17:11:51.050501+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -105,12 +105,72 @@
         "entries": {
           "en": [
             {
+              "type": "added",
+              "area": "graphics",
+              "text": "Up close, volcano lava now shows real textures: a cracked crust with glowing cracks while hot, a black ropy crust once cooled, and a folded molten skin that flows with the lava."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Cooled lava now stays black on a volcano until its next eruption, and fades away just before it."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Lava flows cost players' computers far less, and up to 6 flows can be shown at once instead of 2."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Cooling lava no longer disappears into grey square holes: it gathers dust and breaks up into patches."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Lava no longer shows straight streaks up close."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Lava on a volcano's flanks now lies on the ground: it no longer floats a metre above the dips with its edge in the air."
+            },
+            {
               "type": "fixed",
               "area": "audio",
               "text": "The volcano's falling stones keep making a sound when they hit the ground, not only the first one."
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "graphics",
+              "text": "De près, la lave des volcans montre de vraies textures : une croûte craquelée aux fissures incandescentes tant qu'elle est chaude, une croûte noire cordée une fois refroidie, et une peau fondue plissée qui suit l'écoulement."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "La lave refroidie reste désormais noire sur le volcan jusqu'à sa prochaine éruption, et s'efface juste avant."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Les coulées de lave coûtent beaucoup moins aux ordinateurs des joueurs, et jusqu'à 6 coulées peuvent s'afficher en même temps au lieu de 2."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "La lave qui refroidit ne disparaît plus en trous gris carrés : elle se couvre de poussière et se défait en plaques."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "La lave n'affiche plus de traînées droites de près."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "La lave sur les flancs d'un volcan repose désormais sur le sol : elle ne flotte plus à un mètre au-dessus des creux avec son bord dans le vide."
+            },
             {
               "type": "fixed",
               "area": "audio",

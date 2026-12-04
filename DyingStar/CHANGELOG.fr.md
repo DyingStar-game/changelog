@@ -7,8 +7,20 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Added
+
+- **Graphismes** : De près, la lave des volcans montre de vraies textures : une croûte craquelée aux fissures incandescentes tant qu'elle est chaude, une croûte noire cordée une fois refroidie, et une peau fondue plissée qui suit l'écoulement.
+
+### Changed
+
+- **PlanetTech** : La lave refroidie reste désormais noire sur le volcan jusqu'à sa prochaine éruption, et s'efface juste avant.
+- **Performances** : Les coulées de lave coûtent beaucoup moins aux ordinateurs des joueurs, et jusqu'à 6 coulées peuvent s'afficher en même temps au lieu de 2.
+
 ### Fixed
 
+- **Graphismes** : La lave qui refroidit ne disparaît plus en trous gris carrés : elle se couvre de poussière et se défait en plaques.
+- **Graphismes** : La lave n'affiche plus de traînées droites de près.
+- **Graphismes** : La lave sur les flancs d'un volcan repose désormais sur le sol : elle ne flotte plus à un mètre au-dessus des creux avec son bord dans le vide.
 - **Audio** : Les pierres projetées par le volcan font toujours du bruit en touchant le sol, plus seulement la première.
 
 ## [0.1.0-dev.202612032221] - 2026-12-03

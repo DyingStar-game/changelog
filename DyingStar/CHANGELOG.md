@@ -7,8 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Graphics**: Up close, volcano lava now shows real textures: a cracked crust with glowing cracks while hot, a black ropy crust once cooled, and a folded molten skin that flows with the lava.
+
+### Changed
+
+- **PlanetTech**: Cooled lava now stays black on a volcano until its next eruption, and fades away just before it.
+- **Performance**: Lava flows cost players' computers far less, and up to 6 flows can be shown at once instead of 2.
+
 ### Fixed
 
+- **Graphics**: Cooling lava no longer disappears into grey square holes: it gathers dust and breaks up into patches.
+- **Graphics**: Lava no longer shows straight streaks up close.
+- **Graphics**: Lava on a volcano's flanks now lies on the ground: it no longer floats a metre above the dips with its edge in the air.
 - **Audio**: The volcano's falling stones keep making a sound when they hit the ground, not only the first one.
 
 ## [0.1.0-dev.202612032221] - 2026-12-03

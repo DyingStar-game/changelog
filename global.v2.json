@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T00:02:03.382812+00:00",
+  "generated_at": "2026-12-05T00:02:22.761122+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -112,6 +112,16 @@
             {
               "type": "changed",
               "area": "performance",
+              "text": "Ground you have already flown over now comes back from the cache in a fraction of a second, villages, buildings and the far horizon included, instead of being rebuilt for tens of seconds."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Arriving on a planet over ground already seen shows it about twice as fast."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
               "text": "Arriving in a village is smoother: the moons no longer stall the game while they load, and the village's ground and the teleporter no longer freeze it for a moment."
             },
             {
@@ -150,6 +160,16 @@
               "type": "added",
               "area": "graphics",
               "text": "De près, la lave des volcans montre de vraies textures : une croûte craquelée aux fissures incandescentes tant qu'elle est chaude, une croûte noire cordée une fois refroidie, et une peau fondue plissée qui suit l'écoulement."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Le terrain déjà survolé revient du cache en une fraction de seconde, villages, bâtiments et horizon lointain compris, au lieu d'être reconstruit pendant des dizaines de secondes."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "En arrivant sur une planète déjà visitée, le terrain s'affiche environ deux fois plus vite."
             },
             {
               "type": "changed",

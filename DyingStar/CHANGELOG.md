@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: Arriving in a village is smoother: the moons no longer stall the game while they load, and the village's ground and the teleporter no longer freeze it for a moment.
 - **PlanetTech**: Cooled lava now stays black on a volcano until its next eruption, and fades away just before it.
 - **Performance**: Lava flows cost players' computers far less, and up to 6 flows can be shown at once instead of 2.
 

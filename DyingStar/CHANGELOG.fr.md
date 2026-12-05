@@ -13,6 +13,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : L'arrivée dans un village est plus fluide : les lunes ne bloquent plus le jeu pendant leur chargement, et le sol du village et le téléporteur ne le figent plus un instant.
 - **PlanetTech** : La lave refroidie reste désormais noire sur le volcan jusqu'à sa prochaine éruption, et s'efface juste avant.
 - **Performances** : Les coulées de lave coûtent beaucoup moins aux ordinateurs des joueurs, et jusqu'à 6 coulées peuvent s'afficher en même temps au lieu de 2.
 

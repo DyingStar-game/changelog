@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T17:11:51.050501+00:00",
+  "generated_at": "2026-12-05T00:02:03.382812+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -111,6 +111,11 @@
             },
             {
               "type": "changed",
+              "area": "performance",
+              "text": "Arriving in a village is smoother: the moons no longer stall the game while they load, and the village's ground and the teleporter no longer freeze it for a moment."
+            },
+            {
+              "type": "changed",
               "area": "planettech",
               "text": "Cooled lava now stays black on a volcano until its next eruption, and fades away just before it."
             },
@@ -145,6 +150,11 @@
               "type": "added",
               "area": "graphics",
               "text": "De près, la lave des volcans montre de vraies textures : une croûte craquelée aux fissures incandescentes tant qu'elle est chaude, une croûte noire cordée une fois refroidie, et une peau fondue plissée qui suit l'écoulement."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "L'arrivée dans un village est plus fluide : les lunes ne bloquent plus le jeu pendant leur chargement, et le sol du village et le téléporteur ne le figent plus un instant."
             },
             {
               "type": "changed",

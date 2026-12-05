@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **PlanetTech**: Ten rock models for the floor of Tarsis 3's canyons (fallen sandstone blocks, cobbles, sand drifts, dried mud), each with four levels of detail.
 - **Graphics**: Up close, volcano lava now shows real textures: a cracked crust with glowing cracks while hot, a black ropy crust once cooled, and a folded molten skin that flows with the lava.
 
 ### Changed

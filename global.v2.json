@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T00:02:22.761122+00:00",
+  "generated_at": "2026-12-05T00:02:39.215050+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,11 @@
           "en": [
             {
               "type": "added",
+              "area": "planettech",
+              "text": "Ten rock models for the floor of Tarsis 3's canyons (fallen sandstone blocks, cobbles, sand drifts, dried mud), each with four levels of detail."
+            },
+            {
+              "type": "added",
               "area": "graphics",
               "text": "Up close, volcano lava now shows real textures: a cracked crust with glowing cracks while hot, a black ropy crust once cooled, and a folded molten skin that flows with the lava."
             },
@@ -156,6 +161,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Dix modèles de roches pour le fond des canyons de Tarsis 3 (blocs de grès tombés, galets, accumulations de sable, boue séchée), chacun avec quatre niveaux de détail."
+            },
             {
               "type": "added",
               "area": "graphics",

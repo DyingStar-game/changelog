@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **PlanetTech** : Dix modèles de roches pour le fond des canyons de Tarsis 3 (blocs de grès tombés, galets, accumulations de sable, boue séchée), chacun avec quatre niveaux de détail.
 - **Graphismes** : De près, la lave des volcans montre de vraies textures : une croûte craquelée aux fissures incandescentes tant qu'elle est chaude, une croûte noire cordée une fois refroidie, et une peau fondue plissée qui suit l'écoulement.
 
 ### Changed

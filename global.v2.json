@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T00:02:39.215050+00:00",
+  "generated_at": "2026-12-06T22:33:59.873203+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -142,6 +142,11 @@
             {
               "type": "fixed",
               "area": "graphics",
+              "text": "The game no longer crashes after walking into many homes of a village."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
               "text": "Cooling lava no longer disappears into grey square holes: it gathers dust and breaks up into patches."
             },
             {
@@ -195,6 +200,11 @@
               "type": "changed",
               "area": "performance",
               "text": "Les coulées de lave coûtent beaucoup moins aux ordinateurs des joueurs, et jusqu'à 6 coulées peuvent s'afficher en même temps au lieu de 2."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Le jeu ne plante plus après être entré dans de nombreuses maisons d'un village."
             },
             {
               "type": "fixed",

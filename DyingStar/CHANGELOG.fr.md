@@ -14,6 +14,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Interface** : Le menu principal montre Tarsis 3 à l'heure qu'il y est réellement dans le jeu.
 - **Performances** : Le terrain déjà survolé revient du cache en une fraction de seconde, villages, bâtiments et horizon lointain compris, au lieu d'être reconstruit pendant des dizaines de secondes.
 - **Performances** : En arrivant sur une planète déjà visitée, le terrain s'affiche environ deux fois plus vite.
 - **Performances** : L'arrivée dans un village est plus fluide : les lunes ne bloquent plus le jeu pendant leur chargement, et le sol du village et le téléporteur ne le figent plus un instant.

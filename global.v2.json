@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T16:51:23.558374+00:00",
+  "generated_at": "2026-12-09T16:52:53.583096+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -116,6 +116,11 @@
             },
             {
               "type": "changed",
+              "area": "ui",
+              "text": "The main menu shows Tarsis 3 at the hour it really is in the game."
+            },
+            {
+              "type": "changed",
               "area": "performance",
               "text": "Ground you have already flown over now comes back from the cache in a fraction of a second, villages, buildings and the far horizon included, instead of being rebuilt for tens of seconds."
             },
@@ -180,6 +185,11 @@
               "type": "added",
               "area": "graphics",
               "text": "De près, la lave des volcans montre de vraies textures : une croûte craquelée aux fissures incandescentes tant qu'elle est chaude, une croûte noire cordée une fois refroidie, et une peau fondue plissée qui suit l'écoulement."
+            },
+            {
+              "type": "changed",
+              "area": "ui",
+              "text": "Le menu principal montre Tarsis 3 à l'heure qu'il y est réellement dans le jeu."
             },
             {
               "type": "changed",

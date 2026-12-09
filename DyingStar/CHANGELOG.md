@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Interface**: The main menu shows Tarsis 3 at the hour it really is in the game.
 - **Performance**: Ground you have already flown over now comes back from the cache in a fraction of a second, villages, buildings and the far horizon included, instead of being rebuilt for tens of seconds.
 - **Performance**: Arriving on a planet over ground already seen shows it about twice as fast.
 - **Performance**: Arriving in a village is smoother: the moons no longer stall the game while they load, and the village's ground and the teleporter no longer freeze it for a moment.

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T16:56:55.537239+00:00",
+  "generated_at": "2026-12-09T16:57:52.530813+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,21 @@
           "en": [
             {
               "type": "added",
+              "area": "economy",
+              "text": "ARES Infra offers missions to repair damaged crates, containers, lampposts and abandoned vehicles, and fines the player who damaged them."
+            },
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "The repair wrench now mends damaged objects too, and says how many parts of a vehicle are still to repair."
+            },
+            {
+              "type": "added",
+              "area": "audio",
+              "text": "Every stroke of the repair wrench can be heard by the players nearby."
+            },
+            {
+              "type": "added",
               "area": "vehicles",
               "text": "Vehicles dent where they are hit, lose paint and crack their windows, harder blows for deeper dents."
             },
@@ -206,6 +221,21 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "economy",
+              "text": "ARES Infra propose des missions pour réparer les caisses, conteneurs, lampadaires et véhicules abandonnés abîmés, et met une amende au joueur qui les a abîmés."
+            },
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "La clé de réparation répare aussi les objets abîmés, et indique combien de parties d'un véhicule restent à réparer."
+            },
+            {
+              "type": "added",
+              "area": "audio",
+              "text": "Chaque coup de clé de réparation s'entend par les joueurs à proximité."
+            },
             {
               "type": "added",
               "area": "vehicles",

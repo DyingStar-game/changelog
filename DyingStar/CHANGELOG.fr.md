@@ -9,6 +9,9 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **Économie** : ARES Infra propose des missions pour réparer les caisses, conteneurs, lampadaires et véhicules abandonnés abîmés, et met une amende au joueur qui les a abîmés.
+- **Véhicules** : La clé de réparation répare aussi les objets abîmés, et indique combien de parties d'un véhicule restent à réparer.
+- **Audio** : Chaque coup de clé de réparation s'entend par les joueurs à proximité.
 - **Véhicules** : Les véhicules se cabossent là où ils sont heurtés, perdent leur peinture et voient leurs vitres se fendre, d'autant plus fort que le choc est violent.
 - **Véhicules** : Les gros accidents cassent des choses : portes coincées, phares éteints, roues et pièces arrachées, moteur qui fume, épave qui ne démarre plus.
 - **Véhicules** : Une clé de réparation remet en état un véhicule abîmé zone par zone, et une roue perdue se revisse sur son moyeu.

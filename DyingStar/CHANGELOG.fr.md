@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202612091658] - 2026-12-09
+
 ### Added
 
 - **Économie** : ARES Infra propose des missions pour réparer les caisses, conteneurs, lampadaires et véhicules abandonnés abîmés, et met une amende au joueur qui les a abîmés.

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T16:57:52.530813+00:00",
+  "generated_at": "2026-12-09T17:19:54.938121+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,243 +103,254 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "added",
-              "area": "economy",
-              "text": "ARES Infra offers missions to repair damaged crates, containers, lampposts and abandoned vehicles, and fines the player who damaged them."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "The repair wrench now mends damaged objects too, and says how many parts of a vehicle are still to repair."
-            },
-            {
-              "type": "added",
-              "area": "audio",
-              "text": "Every stroke of the repair wrench can be heard by the players nearby."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "Vehicles dent where they are hit, lose paint and crack their windows, harder blows for deeper dents."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "Hard crashes break things: doors jam, headlights die, wheels and parts are torn off, the engine smokes and a wreck no longer starts."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "A repair wrench mends a damaged vehicle part by part, and a loose wheel can be bolted back on its hub."
-            },
-            {
-              "type": "added",
-              "area": "props",
-              "text": "Crates, pallets and shipping containers dent and scrape when they are hit."
-            },
-            {
-              "type": "added",
-              "area": "weather",
-              "text": "Sand storms and dust walls slowly wear the paint off what they blow against."
-            },
-            {
-              "type": "added",
-              "area": "audio",
-              "text": "Blows sound like the metal that takes them, heard by every player around."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Ten rock models for the floor of Tarsis 3's canyons (fallen sandstone blocks, cobbles, sand drifts, dried mud), each with four levels of detail."
-            },
-            {
-              "type": "added",
-              "area": "graphics",
-              "text": "Up close, volcano lava now shows real textures: a cracked crust with glowing cracks while hot, a black ropy crust once cooled, and a folded molten skin that flows with the lava."
-            },
-            {
-              "type": "changed",
-              "area": "ui",
-              "text": "The main menu shows Tarsis 3 at the hour it really is in the game."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Ground you have already flown over now comes back from the cache in a fraction of a second, villages, buildings and the far horizon included, instead of being rebuilt for tens of seconds."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Arriving on a planet over ground already seen shows it about twice as fast."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Arriving in a village is smoother: the moons no longer stall the game while they load, and the village's ground and the teleporter no longer freeze it for a moment."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "Cooled lava now stays black on a volcano until its next eruption, and fades away just before it."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Lava flows cost players' computers far less, and up to 6 flows can be shown at once instead of 2."
-            },
-            {
-              "type": "fixed",
-              "area": "props",
-              "text": "Containers, pallets and ration packs are painted again instead of plain white."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "The game no longer crashes after walking into many homes of a village."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Cooling lava no longer disappears into grey square holes: it gathers dust and breaks up into patches."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Lava no longer shows straight streaks up close."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Lava on a volcano's flanks now lies on the ground: it no longer floats a metre above the dips with its edge in the air."
-            },
-            {
-              "type": "fixed",
-              "area": "audio",
-              "text": "The volcano's falling stones keep making a sound when they hit the ground, not only the first one."
-            }
-          ],
-          "fr": [
-            {
-              "type": "added",
-              "area": "economy",
-              "text": "ARES Infra propose des missions pour réparer les caisses, conteneurs, lampadaires et véhicules abandonnés abîmés, et met une amende au joueur qui les a abîmés."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "La clé de réparation répare aussi les objets abîmés, et indique combien de parties d'un véhicule restent à réparer."
-            },
-            {
-              "type": "added",
-              "area": "audio",
-              "text": "Chaque coup de clé de réparation s'entend par les joueurs à proximité."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "Les véhicules se cabossent là où ils sont heurtés, perdent leur peinture et voient leurs vitres se fendre, d'autant plus fort que le choc est violent."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "Les gros accidents cassent des choses : portes coincées, phares éteints, roues et pièces arrachées, moteur qui fume, épave qui ne démarre plus."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "Une clé de réparation remet en état un véhicule abîmé zone par zone, et une roue perdue se revisse sur son moyeu."
-            },
-            {
-              "type": "added",
-              "area": "props",
-              "text": "Les caisses, palettes et conteneurs se cabossent et se rayent quand ils sont heurtés."
-            },
-            {
-              "type": "added",
-              "area": "weather",
-              "text": "Les tempêtes de sable et les murs de poussière usent peu à peu la peinture de ce qu'ils frappent."
-            },
-            {
-              "type": "added",
-              "area": "audio",
-              "text": "Les chocs sonnent comme le métal qui les reçoit, et tous les joueurs proches les entendent."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Dix modèles de roches pour le fond des canyons de Tarsis 3 (blocs de grès tombés, galets, accumulations de sable, boue séchée), chacun avec quatre niveaux de détail."
-            },
-            {
-              "type": "added",
-              "area": "graphics",
-              "text": "De près, la lave des volcans montre de vraies textures : une croûte craquelée aux fissures incandescentes tant qu'elle est chaude, une croûte noire cordée une fois refroidie, et une peau fondue plissée qui suit l'écoulement."
-            },
-            {
-              "type": "changed",
-              "area": "ui",
-              "text": "Le menu principal montre Tarsis 3 à l'heure qu'il y est réellement dans le jeu."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Le terrain déjà survolé revient du cache en une fraction de seconde, villages, bâtiments et horizon lointain compris, au lieu d'être reconstruit pendant des dizaines de secondes."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "En arrivant sur une planète déjà visitée, le terrain s'affiche environ deux fois plus vite."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "L'arrivée dans un village est plus fluide : les lunes ne bloquent plus le jeu pendant leur chargement, et le sol du village et le téléporteur ne le figent plus un instant."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "La lave refroidie reste désormais noire sur le volcan jusqu'à sa prochaine éruption, et s'efface juste avant."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Les coulées de lave coûtent beaucoup moins aux ordinateurs des joueurs, et jusqu'à 6 coulées peuvent s'afficher en même temps au lieu de 2."
-            },
-            {
-              "type": "fixed",
-              "area": "props",
-              "text": "Les conteneurs, les palettes et les rations sont de nouveau peints au lieu d'être tout blancs."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Le jeu ne plante plus après être entré dans de nombreuses maisons d'un village."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "La lave qui refroidit ne disparaît plus en trous gris carrés : elle se couvre de poussière et se défait en plaques."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "La lave n'affiche plus de traînées droites de près."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "La lave sur les flancs d'un volcan repose désormais sur le sol : elle ne flotte plus à un mètre au-dessus des creux avec son bord dans le vide."
-            },
-            {
-              "type": "fixed",
-              "area": "audio",
-              "text": "Les pierres projetées par le volcan font toujours du bruit en touchant le sol, plus seulement la première."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.1.0-dev.202612091658",
+          "date": "2026-12-09",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "added",
+                "area": "economy",
+                "text": "ARES Infra offers missions to repair damaged crates, containers, lampposts and abandoned vehicles, and fines the player who damaged them."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "The repair wrench now mends damaged objects too, and says how many parts of a vehicle are still to repair."
+              },
+              {
+                "type": "added",
+                "area": "audio",
+                "text": "Every stroke of the repair wrench can be heard by the players nearby."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "Vehicles dent where they are hit, lose paint and crack their windows, harder blows for deeper dents."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "Hard crashes break things: doors jam, headlights die, wheels and parts are torn off, the engine smokes and a wreck no longer starts."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "A repair wrench mends a damaged vehicle part by part, and a loose wheel can be bolted back on its hub."
+              },
+              {
+                "type": "added",
+                "area": "props",
+                "text": "Crates, pallets and shipping containers dent and scrape when they are hit."
+              },
+              {
+                "type": "added",
+                "area": "weather",
+                "text": "Sand storms and dust walls slowly wear the paint off what they blow against."
+              },
+              {
+                "type": "added",
+                "area": "audio",
+                "text": "Blows sound like the metal that takes them, heard by every player around."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Ten rock models for the floor of Tarsis 3's canyons (fallen sandstone blocks, cobbles, sand drifts, dried mud), each with four levels of detail."
+              },
+              {
+                "type": "added",
+                "area": "graphics",
+                "text": "Up close, volcano lava now shows real textures: a cracked crust with glowing cracks while hot, a black ropy crust once cooled, and a folded molten skin that flows with the lava."
+              },
+              {
+                "type": "changed",
+                "area": "ui",
+                "text": "The main menu shows Tarsis 3 at the hour it really is in the game."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Ground you have already flown over now comes back from the cache in a fraction of a second, villages, buildings and the far horizon included, instead of being rebuilt for tens of seconds."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Arriving on a planet over ground already seen shows it about twice as fast."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Arriving in a village is smoother: the moons no longer stall the game while they load, and the village's ground and the teleporter no longer freeze it for a moment."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "Cooled lava now stays black on a volcano until its next eruption, and fades away just before it."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Lava flows cost players' computers far less, and up to 6 flows can be shown at once instead of 2."
+              },
+              {
+                "type": "fixed",
+                "area": "props",
+                "text": "Containers, pallets and ration packs are painted again instead of plain white."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "The game no longer crashes after walking into many homes of a village."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Cooling lava no longer disappears into grey square holes: it gathers dust and breaks up into patches."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Lava no longer shows straight streaks up close."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Lava on a volcano's flanks now lies on the ground: it no longer floats a metre above the dips with its edge in the air."
+              },
+              {
+                "type": "fixed",
+                "area": "audio",
+                "text": "The volcano's falling stones keep making a sound when they hit the ground, not only the first one."
+              }
+            ],
+            "fr": [
+              {
+                "type": "added",
+                "area": "economy",
+                "text": "ARES Infra propose des missions pour réparer les caisses, conteneurs, lampadaires et véhicules abandonnés abîmés, et met une amende au joueur qui les a abîmés."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "La clé de réparation répare aussi les objets abîmés, et indique combien de parties d'un véhicule restent à réparer."
+              },
+              {
+                "type": "added",
+                "area": "audio",
+                "text": "Chaque coup de clé de réparation s'entend par les joueurs à proximité."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "Les véhicules se cabossent là où ils sont heurtés, perdent leur peinture et voient leurs vitres se fendre, d'autant plus fort que le choc est violent."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "Les gros accidents cassent des choses : portes coincées, phares éteints, roues et pièces arrachées, moteur qui fume, épave qui ne démarre plus."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "Une clé de réparation remet en état un véhicule abîmé zone par zone, et une roue perdue se revisse sur son moyeu."
+              },
+              {
+                "type": "added",
+                "area": "props",
+                "text": "Les caisses, palettes et conteneurs se cabossent et se rayent quand ils sont heurtés."
+              },
+              {
+                "type": "added",
+                "area": "weather",
+                "text": "Les tempêtes de sable et les murs de poussière usent peu à peu la peinture de ce qu'ils frappent."
+              },
+              {
+                "type": "added",
+                "area": "audio",
+                "text": "Les chocs sonnent comme le métal qui les reçoit, et tous les joueurs proches les entendent."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Dix modèles de roches pour le fond des canyons de Tarsis 3 (blocs de grès tombés, galets, accumulations de sable, boue séchée), chacun avec quatre niveaux de détail."
+              },
+              {
+                "type": "added",
+                "area": "graphics",
+                "text": "De près, la lave des volcans montre de vraies textures : une croûte craquelée aux fissures incandescentes tant qu'elle est chaude, une croûte noire cordée une fois refroidie, et une peau fondue plissée qui suit l'écoulement."
+              },
+              {
+                "type": "changed",
+                "area": "ui",
+                "text": "Le menu principal montre Tarsis 3 à l'heure qu'il y est réellement dans le jeu."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Le terrain déjà survolé revient du cache en une fraction de seconde, villages, bâtiments et horizon lointain compris, au lieu d'être reconstruit pendant des dizaines de secondes."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "En arrivant sur une planète déjà visitée, le terrain s'affiche environ deux fois plus vite."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "L'arrivée dans un village est plus fluide : les lunes ne bloquent plus le jeu pendant leur chargement, et le sol du village et le téléporteur ne le figent plus un instant."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "La lave refroidie reste désormais noire sur le volcan jusqu'à sa prochaine éruption, et s'efface juste avant."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Les coulées de lave coûtent beaucoup moins aux ordinateurs des joueurs, et jusqu'à 6 coulées peuvent s'afficher en même temps au lieu de 2."
+              },
+              {
+                "type": "fixed",
+                "area": "props",
+                "text": "Les conteneurs, les palettes et les rations sont de nouveau peints au lieu d'être tout blancs."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Le jeu ne plante plus après être entré dans de nombreuses maisons d'un village."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "La lave qui refroidit ne disparaît plus en trous gris carrés : elle se couvre de poussière et se défait en plaques."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "La lave n'affiche plus de traînées droites de près."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "La lave sur les flancs d'un volcan repose désormais sur le sol : elle ne flotte plus à un mètre au-dessus des creux avec son bord dans le vide."
+              },
+              {
+                "type": "fixed",
+                "area": "audio",
+                "text": "Les pierres projetées par le volcan font toujours du bruit en touchant le sol, plus seulement la première."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0-dev.202612032221",
           "date": "2026-12-03",

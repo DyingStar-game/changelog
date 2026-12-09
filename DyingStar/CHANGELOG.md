@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Vehicles**: Vehicles dent where they are hit, lose paint and crack their windows, harder blows for deeper dents.
+- **Vehicles**: Hard crashes break things: doors jam, headlights die, wheels and parts are torn off, the engine smokes and a wreck no longer starts.
+- **Vehicles**: A repair wrench mends a damaged vehicle part by part, and a loose wheel can be bolted back on its hub.
+- **Props**: Crates, pallets and shipping containers dent and scrape when they are hit.
+- **Weather**: Sand storms and dust walls slowly wear the paint off what they blow against.
+- **Audio**: Blows sound like the metal that takes them, heard by every player around.
 - **PlanetTech**: Ten rock models for the floor of Tarsis 3's canyons (fallen sandstone blocks, cobbles, sand drifts, dried mud), each with four levels of detail.
 - **Graphics**: Up close, volcano lava now shows real textures: a cracked crust with glowing cracks while hot, a black ropy crust once cooled, and a folded molten skin that flows with the lava.
 

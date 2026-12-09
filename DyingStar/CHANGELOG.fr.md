@@ -9,6 +9,12 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **Véhicules** : Les véhicules se cabossent là où ils sont heurtés, perdent leur peinture et voient leurs vitres se fendre, d'autant plus fort que le choc est violent.
+- **Véhicules** : Les gros accidents cassent des choses : portes coincées, phares éteints, roues et pièces arrachées, moteur qui fume, épave qui ne démarre plus.
+- **Véhicules** : Une clé de réparation remet en état un véhicule abîmé zone par zone, et une roue perdue se revisse sur son moyeu.
+- **Objets** : Les caisses, palettes et conteneurs se cabossent et se rayent quand ils sont heurtés.
+- **Météo** : Les tempêtes de sable et les murs de poussière usent peu à peu la peinture de ce qu'ils frappent.
+- **Audio** : Les chocs sonnent comme le métal qui les reçoit, et tous les joueurs proches les entendent.
 - **PlanetTech** : Dix modèles de roches pour le fond des canyons de Tarsis 3 (blocs de grès tombés, galets, accumulations de sable, boue séchée), chacun avec quatre niveaux de détail.
 - **Graphismes** : De près, la lave des volcans montre de vraies textures : une croûte craquelée aux fissures incandescentes tant qu'elle est chaude, une croûte noire cordée une fois refroidie, et une peau fondue plissée qui suit l'écoulement.
 

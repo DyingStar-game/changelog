@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T16:52:53.583096+00:00",
+  "generated_at": "2026-12-09T16:56:55.537239+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,36 @@
           "en": [
             {
               "type": "added",
+              "area": "vehicles",
+              "text": "Vehicles dent where they are hit, lose paint and crack their windows, harder blows for deeper dents."
+            },
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "Hard crashes break things: doors jam, headlights die, wheels and parts are torn off, the engine smokes and a wreck no longer starts."
+            },
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "A repair wrench mends a damaged vehicle part by part, and a loose wheel can be bolted back on its hub."
+            },
+            {
+              "type": "added",
+              "area": "props",
+              "text": "Crates, pallets and shipping containers dent and scrape when they are hit."
+            },
+            {
+              "type": "added",
+              "area": "weather",
+              "text": "Sand storms and dust walls slowly wear the paint off what they blow against."
+            },
+            {
+              "type": "added",
+              "area": "audio",
+              "text": "Blows sound like the metal that takes them, heard by every player around."
+            },
+            {
+              "type": "added",
               "area": "planettech",
               "text": "Ten rock models for the floor of Tarsis 3's canyons (fallen sandstone blocks, cobbles, sand drifts, dried mud), each with four levels of detail."
             },
@@ -176,6 +206,36 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "Les véhicules se cabossent là où ils sont heurtés, perdent leur peinture et voient leurs vitres se fendre, d'autant plus fort que le choc est violent."
+            },
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "Les gros accidents cassent des choses : portes coincées, phares éteints, roues et pièces arrachées, moteur qui fume, épave qui ne démarre plus."
+            },
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "Une clé de réparation remet en état un véhicule abîmé zone par zone, et une roue perdue se revisse sur son moyeu."
+            },
+            {
+              "type": "added",
+              "area": "props",
+              "text": "Les caisses, palettes et conteneurs se cabossent et se rayent quand ils sont heurtés."
+            },
+            {
+              "type": "added",
+              "area": "weather",
+              "text": "Les tempêtes de sable et les murs de poussière usent peu à peu la peinture de ce qu'ils frappent."
+            },
+            {
+              "type": "added",
+              "area": "audio",
+              "text": "Les chocs sonnent comme le métal qui les reçoit, et tous les joueurs proches les entendent."
+            },
             {
               "type": "added",
               "area": "planettech",

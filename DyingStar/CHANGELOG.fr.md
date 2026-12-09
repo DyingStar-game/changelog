@@ -22,6 +22,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Objets** : Les conteneurs, les palettes et les rations sont de nouveau peints au lieu d'être tout blancs.
 - **Graphismes** : Le jeu ne plante plus après être entré dans de nombreuses maisons d'un village.
 - **Graphismes** : La lave qui refroidit ne disparaît plus en trous gris carrés : elle se couvre de poussière et se défait en plaques.
 - **Graphismes** : La lave n'affiche plus de traînées droites de près.

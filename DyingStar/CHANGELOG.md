@@ -22,6 +22,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Props**: Containers, pallets and ration packs are painted again instead of plain white.
 - **Graphics**: The game no longer crashes after walking into many homes of a village.
 - **Graphics**: Cooling lava no longer disappears into grey square holes: it gathers dust and breaks up into patches.
 - **Graphics**: Lava no longer shows straight streaks up close.

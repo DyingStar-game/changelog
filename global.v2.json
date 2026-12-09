@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T22:33:59.873203+00:00",
+  "generated_at": "2026-12-09T16:51:23.558374+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -141,6 +141,11 @@
             },
             {
               "type": "fixed",
+              "area": "props",
+              "text": "Containers, pallets and ration packs are painted again instead of plain white."
+            },
+            {
+              "type": "fixed",
               "area": "graphics",
               "text": "The game no longer crashes after walking into many homes of a village."
             },
@@ -200,6 +205,11 @@
               "type": "changed",
               "area": "performance",
               "text": "Les coulées de lave coûtent beaucoup moins aux ordinateurs des joueurs, et jusqu'à 6 coulées peuvent s'afficher en même temps au lieu de 2."
+            },
+            {
+              "type": "fixed",
+              "area": "props",
+              "text": "Les conteneurs, les palettes et les rations sont de nouveau peints au lieu d'être tout blancs."
             },
             {
               "type": "fixed",

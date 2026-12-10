@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T11:01:18.734648+00:00",
+  "generated_at": "2026-12-10T11:02:03.221440+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,11 @@
           "en": [
             {
               "type": "fixed",
+              "area": "ui",
+              "text": "The mouse cursor is back on the main menu after leaving a game when the menu's 3D scenery is off."
+            },
+            {
+              "type": "fixed",
               "area": "economy",
               "text": "A crate carried by a player who leaves the game is put down where they stood instead of disappearing."
             },
@@ -136,6 +141,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "fixed",
+              "area": "ui",
+              "text": "Le curseur de la souris revient sur le menu principal après avoir quitté une partie quand le décor 3D du menu est désactivé."
+            },
             {
               "type": "fixed",
               "area": "economy",

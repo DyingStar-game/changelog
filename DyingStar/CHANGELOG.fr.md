@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Interface** : Le curseur de la souris revient sur le menu principal après avoir quitté une partie quand le décor 3D du menu est désactivé.
 - **Économie** : Une caisse portée par un joueur qui quitte le jeu est posée là où il se tenait au lieu de disparaître.
 - **Véhicules** : Le siège d'un joueur qui quitte le jeu depuis un véhicule porte fermée est de nouveau libre.
 - **Performances** : Quitter une planète ou le jeu attend maintenant les travaux de terrain encore en cours au lieu de les laisser derrière, ce qui pouvait figer ou planter à la sortie et garder de la mémoire.

@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Graphics**: Mined rocks no longer raise an error after a cut, and keep their band of ground at their foot.
 - **Economy**: The crates kept for a transport mission are no longer released when the services fail to answer, or when one of two partners leaves the mission.
 - **Economy**: A player who joins a transport mission later can take the crates already kept for it.
 - **Economy**: No extra crates are kept for a transport mission while its ore is being refined.

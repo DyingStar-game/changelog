@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T22:37:34.768521+00:00",
+  "generated_at": "2026-12-10T22:41:00.455647+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -111,6 +111,11 @@
             },
             {
               "type": "fixed",
+              "area": "graphics",
+              "text": "Mined rocks no longer raise an error after a cut, and keep their band of ground at their foot."
+            },
+            {
+              "type": "fixed",
               "area": "economy",
               "text": "The crates kept for a transport mission are no longer released when the services fail to answer, or when one of two partners leaves the mission."
             },
@@ -195,6 +200,11 @@
               "type": "added",
               "area": "ui",
               "text": "Télémétrie optionnelle (erreurs et performances) dans les réglages de débogage, désactivée par défaut."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Les rochers minés ne provoquent plus d'erreur après une coupe et gardent leur bande de sol à leur pied."
             },
             {
               "type": "fixed",

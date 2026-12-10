@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T22:37:04.209417+00:00",
+  "generated_at": "2026-12-10T22:37:34.768521+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -111,6 +111,21 @@
             },
             {
               "type": "fixed",
+              "area": "economy",
+              "text": "The crates kept for a transport mission are no longer released when the services fail to answer, or when one of two partners leaves the mission."
+            },
+            {
+              "type": "fixed",
+              "area": "economy",
+              "text": "A player who joins a transport mission later can take the crates already kept for it."
+            },
+            {
+              "type": "fixed",
+              "area": "economy",
+              "text": "No extra crates are kept for a transport mission while its ore is being refined."
+            },
+            {
+              "type": "fixed",
               "area": "server",
               "text": "A game server no longer crashes when a player quits while the warehouse crates held for transport missions are being updated."
             },
@@ -180,6 +195,21 @@
               "type": "added",
               "area": "ui",
               "text": "Télémétrie optionnelle (erreurs et performances) dans les réglages de débogage, désactivée par défaut."
+            },
+            {
+              "type": "fixed",
+              "area": "economy",
+              "text": "Les caisses réservées à une mission de transport ne sont plus libérées quand les services ne répondent pas, ni quand l'un de deux partenaires quitte la mission."
+            },
+            {
+              "type": "fixed",
+              "area": "economy",
+              "text": "Un joueur qui rejoint une mission de transport après coup peut prendre les caisses déjà réservées pour elle."
+            },
+            {
+              "type": "fixed",
+              "area": "economy",
+              "text": "Plus de caisses réservées en trop pour une mission de transport pendant que son minerai est raffiné."
             },
             {
               "type": "fixed",

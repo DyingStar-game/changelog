@@ -13,6 +13,9 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Économie** : Les caisses réservées à une mission de transport ne sont plus libérées quand les services ne répondent pas, ni quand l'un de deux partenaires quitte la mission.
+- **Économie** : Un joueur qui rejoint une mission de transport après coup peut prendre les caisses déjà réservées pour elle.
+- **Économie** : Plus de caisses réservées en trop pour une mission de transport pendant que son minerai est raffiné.
 - **Serveur** : Un serveur de jeu ne plante plus quand un joueur quitte pendant la mise à jour des caisses d'entrepôt réservées aux missions de transport.
 - **Économie** : Le serveur ne risque plus un crash, ni l'arrêt de la vérification des stocks des entrepôts, quand une caisse ou un entrepôt quitte le jeu pendant que les services répondent.
 - **Interface** : La liste des lieux ne reste plus vide pour toute la session après un seul chargement raté.

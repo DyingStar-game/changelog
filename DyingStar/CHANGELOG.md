@@ -13,6 +13,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Economy**: The crates kept for a transport mission are no longer released when the services fail to answer, or when one of two partners leaves the mission.
+- **Economy**: A player who joins a transport mission later can take the crates already kept for it.
+- **Economy**: No extra crates are kept for a transport mission while its ore is being refined.
 - **Server**: A game server no longer crashes when a player quits while the warehouse crates held for transport missions are being updated.
 - **Economy**: The server no longer risks a crash, or a stop of the warehouses' stock check, when a crate or a warehouse leaves the game while the services answer.
 - **Interface**: The list of places is no longer left empty for the whole session after one failed load.

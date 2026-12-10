@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Économie** : Le serveur ne risque plus un crash, ni l'arrêt de la vérification des stocks des entrepôts, quand une caisse ou un entrepôt quitte le jeu pendant que les services répondent.
 - **Interface** : La liste des lieux ne reste plus vide pour toute la session après un seul chargement raté.
 - **Interface** : Partager une mission ne risque plus un crash quand sa carte est fermée avant la réponse.
 - **Performances** : La mémoire du serveur ne grossit plus à chaque position qu'il publie quand le monde lui est envoyé par zones entières.

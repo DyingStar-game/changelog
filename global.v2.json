@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T15:47:34.236324+00:00",
+  "generated_at": "2026-12-10T17:56:16.515495+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,11 @@
           "en": [
             {
               "type": "fixed",
+              "area": "economy",
+              "text": "The server no longer risks a crash, or a stop of the warehouses' stock check, when a crate or a warehouse leaves the game while the services answer."
+            },
+            {
+              "type": "fixed",
               "area": "ui",
               "text": "The list of places is no longer left empty for the whole session after one failed load."
             },
@@ -161,6 +166,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "fixed",
+              "area": "economy",
+              "text": "Le serveur ne risque plus un crash, ni l'arrêt de la vérification des stocks des entrepôts, quand une caisse ou un entrepôt quitte le jeu pendant que les services répondent."
+            },
             {
               "type": "fixed",
               "area": "ui",

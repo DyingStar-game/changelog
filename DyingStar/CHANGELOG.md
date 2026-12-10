@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Economy**: The server no longer risks a crash, or a stop of the warehouses' stock check, when a crate or a warehouse leaves the game while the services answer.
 - **Interface**: The list of places is no longer left empty for the whole session after one failed load.
 - **Interface**: Sharing a mission no longer risks a crash when its card is closed before the answer comes.
 - **Performance**: The server's memory no longer grows with every position it publishes when the world is sent to it by whole zones.

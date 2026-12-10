@@ -9,6 +9,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Performances** : La mémoire du serveur ne grossit plus à chaque position qu'il publie quand le monde lui est envoyé par zones entières.
+- **Social** : Le temps de jeu n'est plus compté deux fois pour un joueur qui quitte, ou qui passe sur un autre serveur puis revient.
 - **Interface** : Le curseur de la souris revient sur le menu principal après avoir quitté une partie quand le décor 3D du menu est désactivé.
 - **Économie** : Une caisse portée par un joueur qui quitte le jeu est posée là où il se tenait au lieu de disparaître.
 - **Véhicules** : Le siège d'un joueur qui quitte le jeu depuis un véhicule porte fermée est de nouveau libre.

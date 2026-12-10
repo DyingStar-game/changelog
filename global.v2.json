@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T11:02:03.221440+00:00",
+  "generated_at": "2026-12-10T12:53:53.666672+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,16 @@
           "en": [
             {
               "type": "fixed",
+              "area": "performance",
+              "text": "The server's memory no longer grows with every position it publishes when the world is sent to it by whole zones."
+            },
+            {
+              "type": "fixed",
+              "area": "social",
+              "text": "Playtime is no longer counted twice for a player who leaves, or who crosses to another server and comes back."
+            },
+            {
+              "type": "fixed",
               "area": "ui",
               "text": "The mouse cursor is back on the main menu after leaving a game when the menu's 3D scenery is off."
             },
@@ -141,6 +151,16 @@
             }
           ],
           "fr": [
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "La mémoire du serveur ne grossit plus à chaque position qu'il publie quand le monde lui est envoyé par zones entières."
+            },
+            {
+              "type": "fixed",
+              "area": "social",
+              "text": "Le temps de jeu n'est plus compté deux fois pour un joueur qui quitte, ou qui passe sur un autre serveur puis revient."
+            },
             {
               "type": "fixed",
               "area": "ui",

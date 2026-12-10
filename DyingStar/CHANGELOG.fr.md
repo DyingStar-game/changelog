@@ -11,8 +11,22 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 - **Interface** : Télémétrie optionnelle (erreurs et performances) dans les réglages de débogage, désactivée par défaut.
 
+### Changed
+
+- **Véhicules** : Le pare-brise et les vitres des portières du camion sont en verre.
+
 ### Fixed
 
+- **Économie** : Une livraison garde assez de caisses à son entrepôt pour toute sa quantité, anciennes caisses comprises.
+- **Économie** : Une livraison qui ne trouve plus de caisse à charger indique qu'en livrant ce que vous transportez puis en validant avant la fin, la part faite est payée.
+- **Véhicules** : Une roue remise sur son essieu ne reste plus dans vos mains.
+- **Véhicules** : Une trappe arrachée dans un accident n'allume plus le voyant de porte ouverte et ne fait plus sonner son alarme.
+- **Véhicules** : Le voyant des phares passe au rouge quand un phare est cassé.
+- **Véhicules** : Viser une trappe ouverte avec une pièce en main propose de l'installer, et non plus de la lâcher.
+- **Véhicules** : Le camion porte 1 300 kg avant d'être en surcharge, la charge sur laquelle les missions sont calculées.
+- **Économie** : Les caisses remplies avant le changement de poids des minerais sont refaites en rayon au poids actuel.
+- **Objets** : La roue de camion détachée a de nouveau son pneu et sa jante.
+- **Minage** : Le minerai de fer affiche de nouveau sa texture.
 - **Graphismes** : Les rochers minés ne provoquent plus d'erreur après une coupe et gardent leur bande de sol à leur pied.
 - **Économie** : Les caisses réservées à une mission de transport ne sont plus libérées quand les services ne répondent pas, ni quand l'un de deux partenaires quitte la mission.
 - **Économie** : Un joueur qui rejoint une mission de transport après coup peut prendre les caisses déjà réservées pour elle.

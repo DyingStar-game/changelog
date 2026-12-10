@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T22:41:00.455647+00:00",
+  "generated_at": "2026-12-10T23:25:50.075264+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -110,6 +110,61 @@
               "text": "Optional telemetry (errors and performance) in the debug settings, switched off by default."
             },
             {
+              "type": "changed",
+              "area": "vehicles",
+              "text": "The truck's windscreen and door windows are made of glass."
+            },
+            {
+              "type": "fixed",
+              "area": "economy",
+              "text": "A delivery keeps enough crates at its depot for its whole quantity, older crates included."
+            },
+            {
+              "type": "fixed",
+              "area": "economy",
+              "text": "A delivery that finds no crate left to load says that delivering what you carry and turning it in early pays the share done."
+            },
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "A wheel put back on its axle no longer stays in your hands."
+            },
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "A hatch torn off in a crash no longer lights the open door warning nor sounds its alarm."
+            },
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "The headlight light turns red when a headlight is broken."
+            },
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "Aiming a part into an open hatch offers to fit it, no longer to drop it."
+            },
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "The truck carries 1 300 kg before it is overloaded, the load missions are sized on."
+            },
+            {
+              "type": "fixed",
+              "area": "economy",
+              "text": "Crates packed before the ore weight change are repacked on the shelves at today's weight."
+            },
+            {
+              "type": "fixed",
+              "area": "props",
+              "text": "A loose truck wheel has its tyre and rim again."
+            },
+            {
+              "type": "fixed",
+              "area": "mining",
+              "text": "Iron ore shows its texture again."
+            },
+            {
               "type": "fixed",
               "area": "graphics",
               "text": "Mined rocks no longer raise an error after a cut, and keep their band of ground at their foot."
@@ -200,6 +255,61 @@
               "type": "added",
               "area": "ui",
               "text": "Télémétrie optionnelle (erreurs et performances) dans les réglages de débogage, désactivée par défaut."
+            },
+            {
+              "type": "changed",
+              "area": "vehicles",
+              "text": "Le pare-brise et les vitres des portières du camion sont en verre."
+            },
+            {
+              "type": "fixed",
+              "area": "economy",
+              "text": "Une livraison garde assez de caisses à son entrepôt pour toute sa quantité, anciennes caisses comprises."
+            },
+            {
+              "type": "fixed",
+              "area": "economy",
+              "text": "Une livraison qui ne trouve plus de caisse à charger indique qu'en livrant ce que vous transportez puis en validant avant la fin, la part faite est payée."
+            },
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "Une roue remise sur son essieu ne reste plus dans vos mains."
+            },
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "Une trappe arrachée dans un accident n'allume plus le voyant de porte ouverte et ne fait plus sonner son alarme."
+            },
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "Le voyant des phares passe au rouge quand un phare est cassé."
+            },
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "Viser une trappe ouverte avec une pièce en main propose de l'installer, et non plus de la lâcher."
+            },
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "Le camion porte 1 300 kg avant d'être en surcharge, la charge sur laquelle les missions sont calculées."
+            },
+            {
+              "type": "fixed",
+              "area": "economy",
+              "text": "Les caisses remplies avant le changement de poids des minerais sont refaites en rayon au poids actuel."
+            },
+            {
+              "type": "fixed",
+              "area": "props",
+              "text": "La roue de camion détachée a de nouveau son pneu et sa jante."
+            },
+            {
+              "type": "fixed",
+              "area": "mining",
+              "text": "Le minerai de fer affiche de nouveau sa texture."
             },
             {
               "type": "fixed",

@@ -7,6 +7,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Added
+
+- **Interface** : Télémétrie optionnelle (erreurs et performances) dans les réglages de débogage, désactivée par défaut.
+
 ### Fixed
 
 - **Économie** : Le serveur ne risque plus un crash, ni l'arrêt de la vérification des stocks des entrepôts, quand une caisse ou un entrepôt quitte le jeu pendant que les services répondent.

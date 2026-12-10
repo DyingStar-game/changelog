@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T17:56:16.515495+00:00",
+  "generated_at": "2026-12-10T20:25:58.921673+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -105,6 +105,11 @@
         "entries": {
           "en": [
             {
+              "type": "added",
+              "area": "ui",
+              "text": "Optional telemetry (errors and performance) in the debug settings, switched off by default."
+            },
+            {
               "type": "fixed",
               "area": "economy",
               "text": "The server no longer risks a crash, or a stop of the warehouses' stock check, when a crate or a warehouse leaves the game while the services answer."
@@ -166,6 +171,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "Télémétrie optionnelle (erreurs et performances) dans les réglages de débogage, désactivée par défaut."
+            },
             {
               "type": "fixed",
               "area": "economy",

@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Interface**: The list of places is no longer left empty for the whole session after one failed load.
+- **Interface**: Sharing a mission no longer risks a crash when its card is closed before the answer comes.
 - **Performance**: The server's memory no longer grows with every position it publishes when the world is sent to it by whole zones.
 - **Social**: Playtime is no longer counted twice for a player who leaves, or who crosses to another server and comes back.
 - **Interface**: The mouse cursor is back on the main menu after leaving a game when the menu's 3D scenery is off.

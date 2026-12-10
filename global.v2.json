@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T12:53:53.666672+00:00",
+  "generated_at": "2026-12-10T15:47:34.236324+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,16 @@
           "en": [
             {
               "type": "fixed",
+              "area": "ui",
+              "text": "The list of places is no longer left empty for the whole session after one failed load."
+            },
+            {
+              "type": "fixed",
+              "area": "ui",
+              "text": "Sharing a mission no longer risks a crash when its card is closed before the answer comes."
+            },
+            {
+              "type": "fixed",
               "area": "performance",
               "text": "The server's memory no longer grows with every position it publishes when the world is sent to it by whole zones."
             },
@@ -151,6 +161,16 @@
             }
           ],
           "fr": [
+            {
+              "type": "fixed",
+              "area": "ui",
+              "text": "La liste des lieux ne reste plus vide pour toute la session après un seul chargement raté."
+            },
+            {
+              "type": "fixed",
+              "area": "ui",
+              "text": "Partager une mission ne risque plus un crash quand sa carte est fermée avant la réponse."
+            },
             {
               "type": "fixed",
               "area": "performance",

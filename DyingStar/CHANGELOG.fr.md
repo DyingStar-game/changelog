@@ -9,6 +9,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Interface** : La liste des lieux ne reste plus vide pour toute la session après un seul chargement raté.
+- **Interface** : Partager une mission ne risque plus un crash quand sa carte est fermée avant la réponse.
 - **Performances** : La mémoire du serveur ne grossit plus à chaque position qu'il publie quand le monde lui est envoyé par zones entières.
 - **Social** : Le temps de jeu n'est plus compté deux fois pour un joueur qui quitte, ou qui passe sur un autre serveur puis revient.
 - **Interface** : Le curseur de la souris revient sur le menu principal après avoir quitté une partie quand le décor 3D du menu est désactivé.

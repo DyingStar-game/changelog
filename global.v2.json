@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T07:13:05.238136+00:00",
+  "generated_at": "2026-12-10T08:02:05.709230+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,11 +106,31 @@
           "en": [
             {
               "type": "fixed",
+              "area": "player",
+              "text": "Objects can no longer be picked up, doors opened or rocks drilled from out of reach."
+            },
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "A seated player can no longer take a second seat and keep driving the first vehicle."
+            },
+            {
+              "type": "fixed",
               "area": "vehicles",
               "text": "A wheel torn off a vehicle falls to the ground again instead of vanishing."
             }
           ],
           "fr": [
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "On ne peut plus ramasser un objet, ouvrir une porte ou forer une roche hors de portée."
+            },
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "Un joueur assis ne peut plus prendre un second siège et continuer à conduire le premier véhicule."
+            },
             {
               "type": "fixed",
               "area": "vehicles",

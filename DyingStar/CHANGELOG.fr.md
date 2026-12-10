@@ -9,6 +9,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Joueur** : On ne peut plus ramasser un objet, ouvrir une porte ou forer une roche hors de portée.
+- **Véhicules** : Un joueur assis ne peut plus prendre un second siège et continuer à conduire le premier véhicule.
 - **Véhicules** : Une roue arrachée d'un véhicule tombe de nouveau au sol au lieu de disparaître.
 
 ## [0.1.0-dev.202612091658] - 2026-12-09

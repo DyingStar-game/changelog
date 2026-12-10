@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Player**: Objects can no longer be picked up, doors opened or rocks drilled from out of reach.
+- **Vehicles**: A seated player can no longer take a second seat and keep driving the first vehicle.
 - **Vehicles**: A wheel torn off a vehicle falls to the ground again instead of vanishing.
 
 ## [0.1.0-dev.202612091658] - 2026-12-09

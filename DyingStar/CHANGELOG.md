@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Economy**: A crate carried by a player who leaves the game is put down where they stood instead of disappearing.
+- **Vehicles**: The seat of a player who leaves the game from a vehicle with its door shut is free again.
 - **Performance**: Leaving a planet or quitting the game now waits for the terrain work still running instead of leaving it behind, which could freeze or crash on exit and keep memory.
 - **Player**: Objects can no longer be picked up, doors opened or rocks drilled from out of reach.
 - **Vehicles**: A seated player can no longer take a second seat and keep driving the first vehicle.

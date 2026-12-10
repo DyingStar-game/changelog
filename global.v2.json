@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T09:25:37.420736+00:00",
+  "generated_at": "2026-12-10T11:01:18.734648+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,16 @@
           "en": [
             {
               "type": "fixed",
+              "area": "economy",
+              "text": "A crate carried by a player who leaves the game is put down where they stood instead of disappearing."
+            },
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "The seat of a player who leaves the game from a vehicle with its door shut is free again."
+            },
+            {
+              "type": "fixed",
               "area": "performance",
               "text": "Leaving a planet or quitting the game now waits for the terrain work still running instead of leaving it behind, which could freeze or crash on exit and keep memory."
             },
@@ -126,6 +136,16 @@
             }
           ],
           "fr": [
+            {
+              "type": "fixed",
+              "area": "economy",
+              "text": "Une caisse portée par un joueur qui quitte le jeu est posée là où il se tenait au lieu de disparaître."
+            },
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "Le siège d'un joueur qui quitte le jeu depuis un véhicule porte fermée est de nouveau libre."
+            },
             {
               "type": "fixed",
               "area": "performance",

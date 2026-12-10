@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **Vehicles**: A wheel torn off a vehicle falls to the ground again instead of vanishing.
+
 ## [0.1.0-dev.202612091658] - 2026-12-09
 
 ### Added

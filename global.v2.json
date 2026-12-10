@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T17:19:54.938121+00:00",
+  "generated_at": "2026-12-10T07:13:05.238136+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,8 +103,20 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "A wheel torn off a vehicle falls to the ground again instead of vanishing."
+            }
+          ],
+          "fr": [
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "Une roue arrachée d'un véhicule tombe de nouveau au sol au lieu de disparaître."
+            }
+          ]
         }
       },
       "releases": [

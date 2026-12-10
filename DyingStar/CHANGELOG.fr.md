@@ -7,6 +7,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Fixed
+
+- **Véhicules** : Une roue arrachée d'un véhicule tombe de nouveau au sol au lieu de disparaître.
+
 ## [0.1.0-dev.202612091658] - 2026-12-09
 
 ### Added

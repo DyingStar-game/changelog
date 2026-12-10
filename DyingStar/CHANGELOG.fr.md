@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Performances** : Quitter une planète ou le jeu attend maintenant les travaux de terrain encore en cours au lieu de les laisser derrière, ce qui pouvait figer ou planter à la sortie et garder de la mémoire.
 - **Joueur** : On ne peut plus ramasser un objet, ouvrir une porte ou forer une roche hors de portée.
 - **Véhicules** : Un joueur assis ne peut plus prendre un second siège et continuer à conduire le premier véhicule.
 - **Véhicules** : Une roue arrachée d'un véhicule tombe de nouveau au sol au lieu de disparaître.

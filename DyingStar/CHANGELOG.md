@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Server**: A game server no longer crashes when a player quits while the warehouse crates held for transport missions are being updated.
 - **Economy**: The server no longer risks a crash, or a stop of the warehouses' stock check, when a crate or a warehouse leaves the game while the services answer.
 - **Interface**: The list of places is no longer left empty for the whole session after one failed load.
 - **Interface**: Sharing a mission no longer risks a crash when its card is closed before the answer comes.

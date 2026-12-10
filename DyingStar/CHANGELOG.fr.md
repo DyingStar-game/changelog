@@ -13,6 +13,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Serveur** : Un serveur de jeu ne plante plus quand un joueur quitte pendant la mise à jour des caisses d'entrepôt réservées aux missions de transport.
 - **Économie** : Le serveur ne risque plus un crash, ni l'arrêt de la vérification des stocks des entrepôts, quand une caisse ou un entrepôt quitte le jeu pendant que les services répondent.
 - **Interface** : La liste des lieux ne reste plus vide pour toute la session après un seul chargement raté.
 - **Interface** : Partager une mission ne risque plus un crash quand sa carte est fermée avant la réponse.

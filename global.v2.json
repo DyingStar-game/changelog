@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T20:25:58.921673+00:00",
+  "generated_at": "2026-12-10T22:37:04.209417+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -111,6 +111,11 @@
             },
             {
               "type": "fixed",
+              "area": "server",
+              "text": "A game server no longer crashes when a player quits while the warehouse crates held for transport missions are being updated."
+            },
+            {
+              "type": "fixed",
               "area": "economy",
               "text": "The server no longer risks a crash, or a stop of the warehouses' stock check, when a crate or a warehouse leaves the game while the services answer."
             },
@@ -175,6 +180,11 @@
               "type": "added",
               "area": "ui",
               "text": "Télémétrie optionnelle (erreurs et performances) dans les réglages de débogage, désactivée par défaut."
+            },
+            {
+              "type": "fixed",
+              "area": "server",
+              "text": "Un serveur de jeu ne plante plus quand un joueur quitte pendant la mise à jour des caisses d'entrepôt réservées aux missions de transport."
             },
             {
               "type": "fixed",

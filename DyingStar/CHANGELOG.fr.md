@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202612110206] - 2026-12-11
+
 ### Added
 
 - **Interface** : Télémétrie optionnelle (erreurs et performances) dans les réglages de débogage, désactivée par défaut.

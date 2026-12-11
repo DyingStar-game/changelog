@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-dev.202612110206] - 2026-12-11
+
 ### Added
 
 - **Interface**: Optional telemetry (errors and performance) in the debug settings, switched off by default.

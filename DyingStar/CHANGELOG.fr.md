@@ -13,6 +13,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Graphismes** : Le jeu tourne sur le moteur Godot 4.8 (et .NET 10).
 - **Véhicules** : Le pare-brise et les vitres des portières du camion sont en verre.
 
 ### Fixed

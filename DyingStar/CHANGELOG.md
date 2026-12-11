@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Graphics**: The game runs on the Godot 4.8 engine (and .NET 10).
 - **Vehicles**: The truck's windscreen and door windows are made of glass.
 
 ### Fixed

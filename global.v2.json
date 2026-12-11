@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T23:25:50.075264+00:00",
+  "generated_at": "2026-12-11T02:03:31.135487+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -108,6 +108,11 @@
               "type": "added",
               "area": "ui",
               "text": "Optional telemetry (errors and performance) in the debug settings, switched off by default."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "The game runs on the Godot 4.8 engine (and .NET 10)."
             },
             {
               "type": "changed",
@@ -255,6 +260,11 @@
               "type": "added",
               "area": "ui",
               "text": "Télémétrie optionnelle (erreurs et performances) dans les réglages de débogage, désactivée par défaut."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Le jeu tourne sur le moteur Godot 4.8 (et .NET 10)."
             },
             {
               "type": "changed",

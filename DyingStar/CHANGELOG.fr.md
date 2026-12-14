@@ -21,6 +21,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Interface** : Les missions de réparation gardent leur bouton Localiser sur le DataPad après la fin d'une autre mission dans le même village.
 - **Graphismes** : Les cheveux ne s'allongent plus dans le vent ni à bord d'un véhicule en mouvement, où ils pouvaient atteindre un mètre de long.
 
 ## [0.1.0-dev.202612110206] - 2026-12-11

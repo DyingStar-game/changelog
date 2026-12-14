@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T13:56:29.836880+00:00",
+  "generated_at": "2026-12-14T13:56:49.870711+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -136,6 +136,11 @@
             },
             {
               "type": "fixed",
+              "area": "ui",
+              "text": "Repair missions keep their Locate button on the DataPad after another mission in the same village is finished."
+            },
+            {
+              "type": "fixed",
               "area": "graphics",
               "text": "Hair no longer stretches in the wind or aboard a moving vehicle, where it could reach a metre long."
             }
@@ -170,6 +175,11 @@
               "type": "changed",
               "area": "graphics",
               "text": "Les cheveux bouclés, ondulés et longs sont dessinés en courbes rondes au lieu de segments droits."
+            },
+            {
+              "type": "fixed",
+              "area": "ui",
+              "text": "Les missions de réparation gardent leur bouton Localiser sur le DataPad après la fin d'une autre mission dans le même village."
             },
             {
               "type": "fixed",

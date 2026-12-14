@@ -21,6 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Interface**: Repair missions keep their Locate button on the DataPad after another mission in the same village is finished.
 - **Graphics**: Hair no longer stretches in the wind or aboard a moving vehicle, where it could reach a metre long.
 
 ## [0.1.0-dev.202612110206] - 2026-12-11

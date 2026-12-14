@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T13:56:49.870711+00:00",
+  "generated_at": "2026-12-14T17:23:32.563238+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,16 @@
           "en": [
             {
               "type": "added",
+              "area": "player",
+              "text": "Character creator: three new face sliders, for the eyebrows' height, the eyelids' opening and the nose's width."
+            },
+            {
+              "type": "added",
+              "area": "player",
+              "text": "Character creator: lips can wear a colour, from natural shades to lipstick, and eyebrows a shade of their own, lighter or darker than the hair."
+            },
+            {
+              "type": "added",
               "area": "vehicles",
               "text": "The first entry into the universe arrives aboard an ARES transfer shuttle, from orbit down to the mining village M0001."
             },
@@ -126,6 +136,61 @@
             },
             {
               "type": "changed",
+              "area": "player",
+              "text": "Character creator: a face made from a photo or the webcam is closer to the person: skin tone, eye colour, haircut and hair colour, eyebrows, wrinkles of the chosen age and the width of the jaw."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Eyes catch the light: a visible highlight on the cornea, a brighter white and a more natural iris colour."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Eyebrows are as full as real ones instead of a thin pencil line."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Faces age more like real ones: older women keep a woman's face, lips and mouth thin less, and forehead wrinkles are softer."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Skin has more life: a shaven beard's shadow on dark-haired men, lips with their own shine, warmer shadows and age spots."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Hair has short hairs along the hairline and a tint that varies from one hair to the next."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Random faces differ more from one another: each gets a mouth and eyes of its own."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Older faces show their wrinkles in every light, where they only showed as thin shiny lines."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Greying hair, beards and eyebrows are salt and pepper, white hairs among coloured ones, instead of one flat grey."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "People no longer all turn grey at the same age: some are white at fifty, others still dark at sixty."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Fewer random characters wear a fringe: about one woman in four and one man in eight, as in real life, where nearly all had a short one."
+            },
+            {
+              "type": "changed",
               "area": "graphics",
               "text": "Faces look closer to real ones: skin with pores and a natural shine, redrawn wrinkles, less painted lips, eyes shaded by their lids, a more relaxed expression at rest, and features that change shape with age."
             },
@@ -133,6 +198,141 @@
               "type": "changed",
               "area": "graphics",
               "text": "Curly, wavy and long hair is drawn in round curves instead of straight segments."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Character creator: a face made from a photo kept the build of the default body, and a faint stubble could come out as a beard with no hair."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Black hair looked dark grey, like every dark head of hair: it is now black, with its highlights."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Lips were a dark brown red on everyone: they are now a natural pink."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Character creator: a buzz cut on a photo came out as a 2 cm crop: it now stays a buzz cut."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Character creator: a photo of a man with short or thinning hair could come out with long hair combed back: it now gives a short cut."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Most random men had long hair and one in five wore a bun: they now mostly wear short hair."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "One eyebrow style was only half a brow: it now has the length of the others."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Under the indoor LED lamps, faces looked carved, hair lost its shine and white eyebrows turned grey: skin and hair are now lit there as under any other lamp."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Up close, curly hair was drawn in broken zigzags: its curls are now round."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "A white, grey or blond stubble looked like a grey mask painted round the mouth: it now shows as fine light hairs on the skin."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "A beard came off the neck when the head turned, leaving bare patches under the ear and hairs floating beside the neck: it now follows the skin."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "A stubble no longer grows on the ear, and a moustache starts right under the nose."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "A dark stubble looked like a dark patch painted over the lip and chin: it now shows as short hairs on the skin."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "A dark or blond beard turned white on the side the light came from: it now keeps its colour."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "A moustache's hairs lay across the lips and stuck out past the corners of the mouth: it is now trimmed along the lip, and beard hairs are finer."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "A buzz cut looked like a black cap painted on the skull: the skin now shows between the short hairs, more of it the shorter the cut."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "With a parting, a fringe was a few strands across a bare forehead: it now covers the forehead."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Short hair was sparse tufts over a visible skull: it is now a full head of hair."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Loose hairs drew broken lines across the forehead, like cracks: they are now short curved wisps at the hairline."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Wavy hair looked woven, its strands crossing each other: it now falls in waves."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "A fringe was a few stiff strands that did not move in the wind: it is now full and bends with it."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Mid-length hair stood out from the head in wings, and some random characters wore a long mohawk standing all round: it now falls beside the head."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Random women over 60 wore any haircut, afros and mohawks included: they now wear the hair of women their age."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Character creator: faces looked dark, brown and greyish there: they are now shown under the game's own light, with a natural skin colour."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Character creator: a face made from a photo now wears the parting its photo shows, where it mostly came out combed back; light eyes, dark blond hair and afro hair are read better on small or bright photos."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Long hair lay flat on the skull over a bare forehead: with a parting it now falls from it over the corners of the forehead, with volume on top."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Character creator: faces made from photos all looked alike: the face now follows the photo's features more closely, with the eyebrows' own colour and a vivid lipstick."
             },
             {
               "type": "fixed",
@@ -146,6 +346,16 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "player",
+              "text": "Créateur de personnage : trois nouveaux curseurs de visage, pour la hauteur des sourcils, l'ouverture des paupières et la largeur du nez."
+            },
+            {
+              "type": "added",
+              "area": "player",
+              "text": "Créateur de personnage : les lèvres peuvent porter une couleur, des teintes naturelles au rouge à lèvres, et les sourcils une teinte à eux, plus claire ou plus foncée que les cheveux."
+            },
             {
               "type": "added",
               "area": "vehicles",
@@ -168,6 +378,61 @@
             },
             {
               "type": "changed",
+              "area": "player",
+              "text": "Créateur de personnage : un visage fait à partir d'une photo ou de la webcam ressemble davantage à la personne : teint, couleur des yeux, coupe et couleur des cheveux, sourcils, rides de l'âge choisi et largeur de la mâchoire."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Les yeux accrochent la lumière : un reflet visible sur la cornée, un blanc plus clair et une couleur d'iris plus naturelle."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Les sourcils sont aussi fournis que des vrais au lieu d'un fin trait de crayon."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Les visages vieillissent davantage comme des vrais : les femmes âgées gardent un visage de femme, les lèvres et la bouche s'amincissent moins et les rides du front sont plus douces."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "La peau est plus vivante : l'ombre de barbe des hommes bruns rasés, des lèvres avec leur propre brillance, des ombres plus chaudes et des taches d'âge."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Les cheveux ont de petits cheveux courts le long de la racine et une teinte qui varie d'un cheveu à l'autre."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Les visages aléatoires se ressemblent moins : chacun a une bouche et des yeux bien à lui."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Les visages âgés montrent leurs rides sous toutes les lumières, là où elles n'apparaissaient qu'en fins traits brillants."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Les cheveux, barbes et sourcils qui grisonnent sont poivre et sel, des poils blancs parmi les colorés, au lieu d'un gris uniforme."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Tout le monde ne grisonne plus au même âge : certains sont blancs à cinquante ans, d'autres encore bruns à soixante."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Moins de personnages aléatoires portent une frange : environ une femme sur quatre et un homme sur huit, comme dans la réalité, là où presque tous en avaient une courte."
+            },
+            {
+              "type": "changed",
               "area": "graphics",
               "text": "Les visages sont plus proches de la réalité : une peau avec ses pores et une brillance naturelle, des rides redessinées, des lèvres moins maquillées, des yeux ombrés par leurs paupières, une expression plus détendue au repos et des traits qui changent de forme avec l'âge."
             },
@@ -175,6 +440,141 @@
               "type": "changed",
               "area": "graphics",
               "text": "Les cheveux bouclés, ondulés et longs sont dessinés en courbes rondes au lieu de segments droits."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Créateur de personnage : un visage fait à partir d'une photo reprenait la corpulence du corps par défaut, et une barbe de trois jours à peine marquée pouvait donner une barbe sans poils."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Les cheveux noirs paraissaient gris foncé, comme toutes les chevelures sombres : ils sont maintenant noirs, avec leurs reflets."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Les lèvres étaient d'un brun-rouge foncé chez tout le monde : elles sont maintenant d'un rose naturel."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Créateur de personnage : une coupe rase sur une photo donnait une brosse de 2 cm : elle reste maintenant une coupe rase."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Créateur de personnage : la photo d'un homme aux cheveux courts ou dégarni pouvait donner des cheveux longs coiffés en arrière : elle donne maintenant une coupe courte."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "La plupart des hommes aléatoires avaient les cheveux longs et un sur cinq portait un chignon : ils ont maintenant le plus souvent les cheveux courts."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Un style de sourcils n'était qu'une moitié de sourcil : il a maintenant la longueur des autres."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Sous les lampes LED des intérieurs, les visages paraissaient creusés, les cheveux perdaient leurs reflets et les sourcils blancs viraient au gris : la peau et les cheveux y sont maintenant éclairés comme sous n'importe quelle autre lampe."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "De près, les cheveux frisés étaient dessinés en zigzags brisés : leurs boucles sont maintenant rondes."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Une barbe de trois jours blanche, grise ou blonde ressemblait à un masque gris peint autour de la bouche : elle apparaît maintenant comme de fins poils clairs sur la peau."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Une barbe se détachait du cou quand la tête tournait, avec des plaques de peau nue sous l'oreille et des poils flottant à côté du cou : elle suit maintenant la peau."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Une barbe de trois jours ne pousse plus sur l'oreille, et une moustache commence juste sous le nez."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Une barbe de trois jours foncée ressemblait à une tache sombre peinte sur la lèvre et le menton : elle apparaît maintenant comme des poils courts sur la peau."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Une barbe foncée ou blonde virait au blanc du côté d'où venait la lumière : elle garde maintenant sa couleur."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Les poils d'une moustache passaient en travers des lèvres et dépassaient aux coins de la bouche : elle est maintenant taillée le long de la lèvre, et les poils de barbe sont plus fins."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Une coupe rase ressemblait à une calotte noire peinte sur le crâne : la peau se voit maintenant entre les cheveux courts, d'autant plus que la coupe est courte."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Avec une raie, une frange n'était que quelques mèches en travers d'un front nu : elle couvre maintenant le front."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Les cheveux courts étaient des touffes clairsemées sur un crâne visible : ils forment maintenant une vraie chevelure."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Les mèches folles dessinaient des lignes brisées en travers du front, comme des fissures : ce sont maintenant de petits cheveux courbes à la racine."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Les cheveux ondulés paraissaient tressés, leurs mèches se croisant : ils tombent maintenant en ondulations."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Une frange n'était que quelques mèches raides qui ne bougeaient pas dans le vent : elle est maintenant fournie et bouge avec lui."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Les cheveux mi-longs s'écartaient de la tête comme des ailes, et certains personnages aléatoires portaient une longue crête dressée tout autour : ils tombent maintenant le long de la tête."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Les femmes aléatoires de plus de 60 ans portaient n'importe quelle coupe, afros et crêtes compris : elles portent maintenant les cheveux des femmes de leur âge."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Créateur de personnage : les visages y paraissaient sombres, bruns et grisâtres : ils sont maintenant montrés sous la lumière du jeu, avec une couleur de peau naturelle."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Créateur de personnage : un visage fait à partir d'une photo porte maintenant la raie de la photo, là où il sortait le plus souvent coiffé en arrière ; les yeux clairs, les cheveux blond foncé et les cheveux afro sont mieux lus sur les photos petites ou très claires."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Les cheveux longs étaient plaqués sur le crâne au-dessus d'un front nu : avec une raie, ils tombent maintenant de la raie sur les coins du front, avec du volume sur le dessus."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Créateur de personnage : les visages faits à partir de photos se ressemblaient tous : le visage suit maintenant de plus près les traits de la photo, avec la couleur propre des sourcils et un rouge à lèvres vif."
             },
             {
               "type": "fixed",

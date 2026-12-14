@@ -9,6 +9,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **Joueur** : Créateur de personnage : trois nouveaux curseurs de visage, pour la hauteur des sourcils, l'ouverture des paupières et la largeur du nez.
+- **Joueur** : Créateur de personnage : les lèvres peuvent porter une couleur, des teintes naturelles au rouge à lèvres, et les sourcils une teinte à eux, plus claire ou plus foncée que les cheveux.
 - **Véhicules** : La première entrée dans l'univers se fait à bord d'une navette de transfert d'ARES, de l'orbite jusqu'au village minier M0001.
 - **Véhicules** : Les moteurs des vaisseaux laissent des traînées lumineuses qui s'allongent avec la poussée.
 - **Interface** : L'introduction peut être revue à la prochaine entrée dans l'univers depuis les réglages généraux.
@@ -16,11 +18,49 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Joueur** : Créateur de personnage : un visage fait à partir d'une photo ou de la webcam ressemble davantage à la personne : teint, couleur des yeux, coupe et couleur des cheveux, sourcils, rides de l'âge choisi et largeur de la mâchoire.
+- **Graphismes** : Les yeux accrochent la lumière : un reflet visible sur la cornée, un blanc plus clair et une couleur d'iris plus naturelle.
+- **Graphismes** : Les sourcils sont aussi fournis que des vrais au lieu d'un fin trait de crayon.
+- **Graphismes** : Les visages vieillissent davantage comme des vrais : les femmes âgées gardent un visage de femme, les lèvres et la bouche s'amincissent moins et les rides du front sont plus douces.
+- **Graphismes** : La peau est plus vivante : l'ombre de barbe des hommes bruns rasés, des lèvres avec leur propre brillance, des ombres plus chaudes et des taches d'âge.
+- **Graphismes** : Les cheveux ont de petits cheveux courts le long de la racine et une teinte qui varie d'un cheveu à l'autre.
+- **Graphismes** : Les visages aléatoires se ressemblent moins : chacun a une bouche et des yeux bien à lui.
+- **Graphismes** : Les visages âgés montrent leurs rides sous toutes les lumières, là où elles n'apparaissaient qu'en fins traits brillants.
+- **Graphismes** : Les cheveux, barbes et sourcils qui grisonnent sont poivre et sel, des poils blancs parmi les colorés, au lieu d'un gris uniforme.
+- **Graphismes** : Tout le monde ne grisonne plus au même âge : certains sont blancs à cinquante ans, d'autres encore bruns à soixante.
+- **Graphismes** : Moins de personnages aléatoires portent une frange : environ une femme sur quatre et un homme sur huit, comme dans la réalité, là où presque tous en avaient une courte.
 - **Graphismes** : Les visages sont plus proches de la réalité : une peau avec ses pores et une brillance naturelle, des rides redessinées, des lèvres moins maquillées, des yeux ombrés par leurs paupières, une expression plus détendue au repos et des traits qui changent de forme avec l'âge.
 - **Graphismes** : Les cheveux bouclés, ondulés et longs sont dessinés en courbes rondes au lieu de segments droits.
 
 ### Fixed
 
+- **Joueur** : Créateur de personnage : un visage fait à partir d'une photo reprenait la corpulence du corps par défaut, et une barbe de trois jours à peine marquée pouvait donner une barbe sans poils.
+- **Graphismes** : Les cheveux noirs paraissaient gris foncé, comme toutes les chevelures sombres : ils sont maintenant noirs, avec leurs reflets.
+- **Graphismes** : Les lèvres étaient d'un brun-rouge foncé chez tout le monde : elles sont maintenant d'un rose naturel.
+- **Joueur** : Créateur de personnage : une coupe rase sur une photo donnait une brosse de 2 cm : elle reste maintenant une coupe rase.
+- **Joueur** : Créateur de personnage : la photo d'un homme aux cheveux courts ou dégarni pouvait donner des cheveux longs coiffés en arrière : elle donne maintenant une coupe courte.
+- **Graphismes** : La plupart des hommes aléatoires avaient les cheveux longs et un sur cinq portait un chignon : ils ont maintenant le plus souvent les cheveux courts.
+- **Graphismes** : Un style de sourcils n'était qu'une moitié de sourcil : il a maintenant la longueur des autres.
+- **Graphismes** : Sous les lampes LED des intérieurs, les visages paraissaient creusés, les cheveux perdaient leurs reflets et les sourcils blancs viraient au gris : la peau et les cheveux y sont maintenant éclairés comme sous n'importe quelle autre lampe.
+- **Graphismes** : De près, les cheveux frisés étaient dessinés en zigzags brisés : leurs boucles sont maintenant rondes.
+- **Graphismes** : Une barbe de trois jours blanche, grise ou blonde ressemblait à un masque gris peint autour de la bouche : elle apparaît maintenant comme de fins poils clairs sur la peau.
+- **Graphismes** : Une barbe se détachait du cou quand la tête tournait, avec des plaques de peau nue sous l'oreille et des poils flottant à côté du cou : elle suit maintenant la peau.
+- **Graphismes** : Une barbe de trois jours ne pousse plus sur l'oreille, et une moustache commence juste sous le nez.
+- **Graphismes** : Une barbe de trois jours foncée ressemblait à une tache sombre peinte sur la lèvre et le menton : elle apparaît maintenant comme des poils courts sur la peau.
+- **Graphismes** : Une barbe foncée ou blonde virait au blanc du côté d'où venait la lumière : elle garde maintenant sa couleur.
+- **Graphismes** : Les poils d'une moustache passaient en travers des lèvres et dépassaient aux coins de la bouche : elle est maintenant taillée le long de la lèvre, et les poils de barbe sont plus fins.
+- **Graphismes** : Une coupe rase ressemblait à une calotte noire peinte sur le crâne : la peau se voit maintenant entre les cheveux courts, d'autant plus que la coupe est courte.
+- **Graphismes** : Avec une raie, une frange n'était que quelques mèches en travers d'un front nu : elle couvre maintenant le front.
+- **Graphismes** : Les cheveux courts étaient des touffes clairsemées sur un crâne visible : ils forment maintenant une vraie chevelure.
+- **Graphismes** : Les mèches folles dessinaient des lignes brisées en travers du front, comme des fissures : ce sont maintenant de petits cheveux courbes à la racine.
+- **Graphismes** : Les cheveux ondulés paraissaient tressés, leurs mèches se croisant : ils tombent maintenant en ondulations.
+- **Graphismes** : Une frange n'était que quelques mèches raides qui ne bougeaient pas dans le vent : elle est maintenant fournie et bouge avec lui.
+- **Graphismes** : Les cheveux mi-longs s'écartaient de la tête comme des ailes, et certains personnages aléatoires portaient une longue crête dressée tout autour : ils tombent maintenant le long de la tête.
+- **Graphismes** : Les femmes aléatoires de plus de 60 ans portaient n'importe quelle coupe, afros et crêtes compris : elles portent maintenant les cheveux des femmes de leur âge.
+- **Joueur** : Créateur de personnage : les visages y paraissaient sombres, bruns et grisâtres : ils sont maintenant montrés sous la lumière du jeu, avec une couleur de peau naturelle.
+- **Joueur** : Créateur de personnage : un visage fait à partir d'une photo porte maintenant la raie de la photo, là où il sortait le plus souvent coiffé en arrière ; les yeux clairs, les cheveux blond foncé et les cheveux afro sont mieux lus sur les photos petites ou très claires.
+- **Graphismes** : Les cheveux longs étaient plaqués sur le crâne au-dessus d'un front nu : avec une raie, ils tombent maintenant de la raie sur les coins du front, avec du volume sur le dessus.
+- **Joueur** : Créateur de personnage : les visages faits à partir de photos se ressemblaient tous : le visage suit maintenant de plus près les traits de la photo, avec la couleur propre des sourcils et un rouge à lèvres vif.
 - **Interface** : Les missions de réparation gardent leur bouton Localiser sur le DataPad après la fin d'une autre mission dans le même village.
 - **Graphismes** : Les cheveux ne s'allongent plus dans le vent ni à bord d'un véhicule en mouvement, où ils pouvaient atteindre un mètre de long.
 

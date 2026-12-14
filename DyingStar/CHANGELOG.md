@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Player**: Character creator: three new face sliders, for the eyebrows' height, the eyelids' opening and the nose's width.
+- **Player**: Character creator: lips can wear a colour, from natural shades to lipstick, and eyebrows a shade of their own, lighter or darker than the hair.
 - **Vehicles**: The first entry into the universe arrives aboard an ARES transfer shuttle, from orbit down to the mining village M0001.
 - **Vehicles**: Spaceship engines leave light trails that grow with the thrust.
 - **Interface**: The introduction can be replayed at the next entry into the universe from the general settings.
@@ -16,11 +18,49 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Player**: Character creator: a face made from a photo or the webcam is closer to the person: skin tone, eye colour, haircut and hair colour, eyebrows, wrinkles of the chosen age and the width of the jaw.
+- **Graphics**: Eyes catch the light: a visible highlight on the cornea, a brighter white and a more natural iris colour.
+- **Graphics**: Eyebrows are as full as real ones instead of a thin pencil line.
+- **Graphics**: Faces age more like real ones: older women keep a woman's face, lips and mouth thin less, and forehead wrinkles are softer.
+- **Graphics**: Skin has more life: a shaven beard's shadow on dark-haired men, lips with their own shine, warmer shadows and age spots.
+- **Graphics**: Hair has short hairs along the hairline and a tint that varies from one hair to the next.
+- **Graphics**: Random faces differ more from one another: each gets a mouth and eyes of its own.
+- **Graphics**: Older faces show their wrinkles in every light, where they only showed as thin shiny lines.
+- **Graphics**: Greying hair, beards and eyebrows are salt and pepper, white hairs among coloured ones, instead of one flat grey.
+- **Graphics**: People no longer all turn grey at the same age: some are white at fifty, others still dark at sixty.
+- **Graphics**: Fewer random characters wear a fringe: about one woman in four and one man in eight, as in real life, where nearly all had a short one.
 - **Graphics**: Faces look closer to real ones: skin with pores and a natural shine, redrawn wrinkles, less painted lips, eyes shaded by their lids, a more relaxed expression at rest, and features that change shape with age.
 - **Graphics**: Curly, wavy and long hair is drawn in round curves instead of straight segments.
 
 ### Fixed
 
+- **Player**: Character creator: a face made from a photo kept the build of the default body, and a faint stubble could come out as a beard with no hair.
+- **Graphics**: Black hair looked dark grey, like every dark head of hair: it is now black, with its highlights.
+- **Graphics**: Lips were a dark brown red on everyone: they are now a natural pink.
+- **Player**: Character creator: a buzz cut on a photo came out as a 2 cm crop: it now stays a buzz cut.
+- **Player**: Character creator: a photo of a man with short or thinning hair could come out with long hair combed back: it now gives a short cut.
+- **Graphics**: Most random men had long hair and one in five wore a bun: they now mostly wear short hair.
+- **Graphics**: One eyebrow style was only half a brow: it now has the length of the others.
+- **Graphics**: Under the indoor LED lamps, faces looked carved, hair lost its shine and white eyebrows turned grey: skin and hair are now lit there as under any other lamp.
+- **Graphics**: Up close, curly hair was drawn in broken zigzags: its curls are now round.
+- **Graphics**: A white, grey or blond stubble looked like a grey mask painted round the mouth: it now shows as fine light hairs on the skin.
+- **Graphics**: A beard came off the neck when the head turned, leaving bare patches under the ear and hairs floating beside the neck: it now follows the skin.
+- **Graphics**: A stubble no longer grows on the ear, and a moustache starts right under the nose.
+- **Graphics**: A dark stubble looked like a dark patch painted over the lip and chin: it now shows as short hairs on the skin.
+- **Graphics**: A dark or blond beard turned white on the side the light came from: it now keeps its colour.
+- **Graphics**: A moustache's hairs lay across the lips and stuck out past the corners of the mouth: it is now trimmed along the lip, and beard hairs are finer.
+- **Graphics**: A buzz cut looked like a black cap painted on the skull: the skin now shows between the short hairs, more of it the shorter the cut.
+- **Graphics**: With a parting, a fringe was a few strands across a bare forehead: it now covers the forehead.
+- **Graphics**: Short hair was sparse tufts over a visible skull: it is now a full head of hair.
+- **Graphics**: Loose hairs drew broken lines across the forehead, like cracks: they are now short curved wisps at the hairline.
+- **Graphics**: Wavy hair looked woven, its strands crossing each other: it now falls in waves.
+- **Graphics**: A fringe was a few stiff strands that did not move in the wind: it is now full and bends with it.
+- **Graphics**: Mid-length hair stood out from the head in wings, and some random characters wore a long mohawk standing all round: it now falls beside the head.
+- **Graphics**: Random women over 60 wore any haircut, afros and mohawks included: they now wear the hair of women their age.
+- **Player**: Character creator: faces looked dark, brown and greyish there: they are now shown under the game's own light, with a natural skin colour.
+- **Player**: Character creator: a face made from a photo now wears the parting its photo shows, where it mostly came out combed back; light eyes, dark blond hair and afro hair are read better on small or bright photos.
+- **Graphics**: Long hair lay flat on the skull over a bare forehead: with a parting it now falls from it over the corners of the forehead, with volume on top.
+- **Player**: Character creator: faces made from photos all looked alike: the face now follows the photo's features more closely, with the eyebrows' own colour and a vivid lipstick.
 - **Interface**: Repair missions keep their Locate button on the DataPad after another mission in the same village is finished.
 - **Graphics**: Hair no longer stretches in the wind or aboard a moving vehicle, where it could reach a metre long.
 

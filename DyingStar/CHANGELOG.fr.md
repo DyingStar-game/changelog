@@ -9,6 +9,9 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **Véhicules** : La première entrée dans l'univers se fait à bord d'une navette de transfert d'ARES, de l'orbite jusqu'au village minier M0001.
+- **Véhicules** : Les moteurs des vaisseaux laissent des traînées lumineuses qui s'allongent avec la poussée.
+- **Interface** : L'introduction peut être revue à la prochaine entrée dans l'univers depuis les réglages généraux.
 - **Joueur** : Douze coupes de cheveux de plus dans le créateur de personnage : coupe garçonne, dessus long et côtés rasés, banane, iroquoise, crépus courts, aux épaules, longs avec frange, longs en arrière, longs ondulés, longs bouclés, chignon haut et chignon flou.
 
 ### Changed

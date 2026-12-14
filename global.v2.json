@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T13:54:01.968119+00:00",
+  "generated_at": "2026-12-14T13:56:29.836880+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,21 @@
           "en": [
             {
               "type": "added",
+              "area": "vehicles",
+              "text": "The first entry into the universe arrives aboard an ARES transfer shuttle, from orbit down to the mining village M0001."
+            },
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "Spaceship engines leave light trails that grow with the thrust."
+            },
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "The introduction can be replayed at the next entry into the universe from the general settings."
+            },
+            {
+              "type": "added",
               "area": "player",
               "text": "Twelve more haircuts in the character creator: pixie cut, undercut, quiff, mohawk, short coils, shoulder length, long with a fringe, long swept back, long wavy, long curly, top bun and messy bun."
             },
@@ -126,6 +141,21 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "La première entrée dans l'univers se fait à bord d'une navette de transfert d'ARES, de l'orbite jusqu'au village minier M0001."
+            },
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "Les moteurs des vaisseaux laissent des traînées lumineuses qui s'allongent avec la poussée."
+            },
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "L'introduction peut être revue à la prochaine entrée dans l'univers depuis les réglages généraux."
+            },
             {
               "type": "added",
               "area": "player",

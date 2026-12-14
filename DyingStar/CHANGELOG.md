@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Vehicles**: The first entry into the universe arrives aboard an ARES transfer shuttle, from orbit down to the mining village M0001.
+- **Vehicles**: Spaceship engines leave light trails that grow with the thrust.
+- **Interface**: The introduction can be replayed at the next entry into the universe from the general settings.
 - **Player**: Twelve more haircuts in the character creator: pixie cut, undercut, quiff, mohawk, short coils, shoulder length, long with a fringe, long swept back, long wavy, long curly, top bun and messy bun.
 
 ### Changed

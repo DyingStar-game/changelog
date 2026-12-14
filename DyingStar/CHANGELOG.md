@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Player**: Twelve more haircuts in the character creator: pixie cut, undercut, quiff, mohawk, short coils, shoulder length, long with a fringe, long swept back, long wavy, long curly, top bun and messy bun.
+
+### Changed
+
+- **Graphics**: Faces look closer to real ones: skin with pores and a natural shine, redrawn wrinkles, less painted lips, eyes shaded by their lids, a more relaxed expression at rest, and features that change shape with age.
+- **Graphics**: Curly, wavy and long hair is drawn in round curves instead of straight segments.
+
+### Fixed
+
+- **Graphics**: Hair no longer stretches in the wind or aboard a moving vehicle, where it could reach a metre long.
+
 ## [0.1.0-dev.202612110206] - 2026-12-11
 
 ### Added

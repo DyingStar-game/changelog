@@ -7,6 +7,19 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Added
+
+- **Joueur** : Douze coupes de cheveux de plus dans le créateur de personnage : coupe garçonne, dessus long et côtés rasés, banane, iroquoise, crépus courts, aux épaules, longs avec frange, longs en arrière, longs ondulés, longs bouclés, chignon haut et chignon flou.
+
+### Changed
+
+- **Graphismes** : Les visages sont plus proches de la réalité : une peau avec ses pores et une brillance naturelle, des rides redessinées, des lèvres moins maquillées, des yeux ombrés par leurs paupières, une expression plus détendue au repos et des traits qui changent de forme avec l'âge.
+- **Graphismes** : Les cheveux bouclés, ondulés et longs sont dessinés en courbes rondes au lieu de segments droits.
+
+### Fixed
+
+- **Graphismes** : Les cheveux ne s'allongent plus dans le vent ni à bord d'un véhicule en mouvement, où ils pouvaient atteindre un mètre de long.
+
 ## [0.1.0-dev.202612110206] - 2026-12-11
 
 ### Added

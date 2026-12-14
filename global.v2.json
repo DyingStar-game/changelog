@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T02:23:31.807910+00:00",
+  "generated_at": "2026-12-14T13:54:01.968119+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,8 +103,50 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "added",
+              "area": "player",
+              "text": "Twelve more haircuts in the character creator: pixie cut, undercut, quiff, mohawk, short coils, shoulder length, long with a fringe, long swept back, long wavy, long curly, top bun and messy bun."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Faces look closer to real ones: skin with pores and a natural shine, redrawn wrinkles, less painted lips, eyes shaded by their lids, a more relaxed expression at rest, and features that change shape with age."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Curly, wavy and long hair is drawn in round curves instead of straight segments."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Hair no longer stretches in the wind or aboard a moving vehicle, where it could reach a metre long."
+            }
+          ],
+          "fr": [
+            {
+              "type": "added",
+              "area": "player",
+              "text": "Douze coupes de cheveux de plus dans le créateur de personnage : coupe garçonne, dessus long et côtés rasés, banane, iroquoise, crépus courts, aux épaules, longs avec frange, longs en arrière, longs ondulés, longs bouclés, chignon haut et chignon flou."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Les visages sont plus proches de la réalité : une peau avec ses pores et une brillance naturelle, des rides redessinées, des lèvres moins maquillées, des yeux ombrés par leurs paupières, une expression plus détendue au repos et des traits qui changent de forme avec l'âge."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "Les cheveux bouclés, ondulés et longs sont dessinés en courbes rondes au lieu de segments droits."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Les cheveux ne s'allongent plus dans le vent ni à bord d'un véhicule en mouvement, où ils pouvaient atteindre un mètre de long."
+            }
+          ]
         }
       },
       "releases": [

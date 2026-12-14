@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T17:23:32.563238+00:00",
+  "generated_at": "2026-12-14T18:40:33.689453+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,56 @@
           "en": [
             {
               "type": "added",
+              "area": "planettech",
+              "text": "Dying Mountain volcanoes: a volcano can now be a fully procedural edifice with crater, breached rim, collapse scar and gullies, tunable per volcano in QGIS."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Dying Mountain chains: a ridge line can now grow into a mountain chain with crests, spurs, valleys, piedmont and scree, in five rock families chosen by region."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Fine relief mesh for Dying Mountain volcanoes and chains, detailed down to a few metres near the player, with the server colliding on the same triangles."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Sand dunes computed in the relief (crests, slip faces, corridors) for biomes that enable `dune_fields`; enabled on the corundum sand desert."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Canyons and cliffs: canyon lines drawn in QGIS are now carved into the ground with stepped walls, benches, side canyons and a flat floor, their strata coloured by altitude; cliff lines sharpen escarpments."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Tarsis 3 biomes: rocky desert, corundum sand desert, dusty plain, raw mountain and volcanic basalt get their own ground and 79 new rock, dune and scree models; canyon floors get fallen blocks, cobbles and dried mud."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Nova: ground tint, fine grain and sun glints; scatter layers can face the prevailing wind, be evenly spaced, or be kept to canyon floors."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Dying Mountain massifs: a mountain range drawn in QGIS can now be a whole mountain block with branching ridges, summits, valleys, buttresses and inner plains, its rock tinted by the biome around it; volcanoes can stand inside a massif."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Nova: scatter layers can be laid at the foot of a massif's walls, on its slopes or on its crests."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "QGIS: `relief` field on ridges and volcanoes, shape settings for Dying Mountain volcanoes, and a \"Canyons et falaises\" export."
+            },
+            {
+              "type": "added",
               "area": "player",
               "text": "Character creator: three new face sliders, for the eyebrows' height, the eyelids' opening and the nose's width."
             },
@@ -133,6 +183,11 @@
               "type": "added",
               "area": "player",
               "text": "Twelve more haircuts in the character creator: pixie cut, undercut, quiff, mohawk, short coils, shoulder length, long with a fringe, long swept back, long wavy, long curly, top bun and messy bun."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Ground cracks now stay 600 m away from Dying Mountain volcanoes."
             },
             {
               "type": "changed",
@@ -348,6 +403,56 @@
           "fr": [
             {
               "type": "added",
+              "area": "planettech",
+              "text": "Volcans Dying Mountain : un volcan peut désormais être un édifice entièrement procédural avec cratère, rempart ébréché, cicatrice d'effondrement et ravines, réglable volcan par volcan dans QGIS."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Chaînes Dying Mountain : une ligne de crête peut désormais devenir une chaîne de montagnes avec crêtes, éperons, vallées, piémont et éboulis, en cinq familles de roche choisies par région."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Maillage fin du relief pour les volcans et les chaînes Dying Mountain, détaillé à quelques mètres près du joueur, avec une collision serveur sur les mêmes triangles."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Dunes de sable calculées dans le relief (crêtes, faces d'avalanche, couloirs) pour les biomes qui activent `dune_fields` ; activées sur le désert de sable de corindon."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Canyons et falaises : les lignes de canyon tracées dans QGIS sont désormais creusées dans le sol avec des parois en gradins, des replats, des canyons latéraux et un fond plat, leurs strates colorées selon l'altitude ; les lignes de falaise accentuent les escarpements."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Biomes de Tarsis 3 : le désert de pierre, le désert de sable de corindon, la plaine poussiéreuse, la montagne brute et le basalte volcanique ont leur propre sol et 79 nouveaux modèles de roches, de dunes et d'éboulis ; les fonds de canyon reçoivent blocs tombés, galets et boue séchée."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Nova : teinte du sol, grain fin et éclats au soleil ; les couches de semis peuvent s'orienter au vent dominant, s'espacer régulièrement ou rester dans les fonds de canyon."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Massifs Dying Mountain : un massif tracé dans QGIS peut désormais devenir un vrai bloc montagneux avec crêtes ramifiées, sommets, vallées, contreforts et plaines intérieures, sa roche teintée par le biome autour ; un volcan peut se dresser au sein d'un massif."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Nova : les couches de semis peuvent être posées au pied des parois d'un massif, sur ses pentes ou sur ses arêtes."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "QGIS : champ `relief` sur les crêtes et les volcans, réglages de forme des volcans Dying Mountain, et un export « Canyons et falaises »."
+            },
+            {
+              "type": "added",
               "area": "player",
               "text": "Créateur de personnage : trois nouveaux curseurs de visage, pour la hauteur des sourcils, l'ouverture des paupières et la largeur du nez."
             },
@@ -375,6 +480,11 @@
               "type": "added",
               "area": "player",
               "text": "Douze coupes de cheveux de plus dans le créateur de personnage : coupe garçonne, dessus long et côtés rasés, banane, iroquoise, crépus courts, aux épaules, longs avec frange, longs en arrière, longs ondulés, longs bouclés, chignon haut et chignon flou."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Les fissures du sol restent désormais à 600 m des volcans Dying Mountain."
             },
             {
               "type": "changed",

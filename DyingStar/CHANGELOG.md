@@ -9,6 +9,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **PlanetTech**: Dying Mountain volcanoes: a volcano can now be a fully procedural edifice with crater, breached rim, collapse scar and gullies, tunable per volcano in QGIS.
+- **PlanetTech**: Dying Mountain chains: a ridge line can now grow into a mountain chain with crests, spurs, valleys, piedmont and scree, in five rock families chosen by region.
+- **PlanetTech**: Fine relief mesh for Dying Mountain volcanoes and chains, detailed down to a few metres near the player, with the server colliding on the same triangles.
+- **PlanetTech**: Sand dunes computed in the relief (crests, slip faces, corridors) for biomes that enable `dune_fields`; enabled on the corundum sand desert.
+- **PlanetTech**: Canyons and cliffs: canyon lines drawn in QGIS are now carved into the ground with stepped walls, benches, side canyons and a flat floor, their strata coloured by altitude; cliff lines sharpen escarpments.
+- **PlanetTech**: Tarsis 3 biomes: rocky desert, corundum sand desert, dusty plain, raw mountain and volcanic basalt get their own ground and 79 new rock, dune and scree models; canyon floors get fallen blocks, cobbles and dried mud.
+- **PlanetTech**: Nova: ground tint, fine grain and sun glints; scatter layers can face the prevailing wind, be evenly spaced, or be kept to canyon floors.
+- **PlanetTech**: Dying Mountain massifs: a mountain range drawn in QGIS can now be a whole mountain block with branching ridges, summits, valleys, buttresses and inner plains, its rock tinted by the biome around it; volcanoes can stand inside a massif.
+- **PlanetTech**: Nova: scatter layers can be laid at the foot of a massif's walls, on its slopes or on its crests.
+- **PlanetTech**: QGIS: `relief` field on ridges and volcanoes, shape settings for Dying Mountain volcanoes, and a "Canyons et falaises" export.
 - **Player**: Character creator: three new face sliders, for the eyebrows' height, the eyelids' opening and the nose's width.
 - **Player**: Character creator: lips can wear a colour, from natural shades to lipstick, and eyebrows a shade of their own, lighter or darker than the hair.
 - **Vehicles**: The first entry into the universe arrives aboard an ARES transfer shuttle, from orbit down to the mining village M0001.
@@ -18,6 +28,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **PlanetTech**: Ground cracks now stay 600 m away from Dying Mountain volcanoes.
 - **Player**: Character creator: a face made from a photo or the webcam is closer to the person: skin tone, eye colour, haircut and hair colour, eyebrows, wrinkles of the chosen age and the width of the jaw.
 - **Graphics**: Eyes catch the light: a visible highlight on the cornea, a brighter white and a more natural iris colour.
 - **Graphics**: Eyebrows are as full as real ones instead of a thin pencil line.

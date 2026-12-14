@@ -9,6 +9,16 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **PlanetTech** : Volcans Dying Mountain : un volcan peut désormais être un édifice entièrement procédural avec cratère, rempart ébréché, cicatrice d'effondrement et ravines, réglable volcan par volcan dans QGIS.
+- **PlanetTech** : Chaînes Dying Mountain : une ligne de crête peut désormais devenir une chaîne de montagnes avec crêtes, éperons, vallées, piémont et éboulis, en cinq familles de roche choisies par région.
+- **PlanetTech** : Maillage fin du relief pour les volcans et les chaînes Dying Mountain, détaillé à quelques mètres près du joueur, avec une collision serveur sur les mêmes triangles.
+- **PlanetTech** : Dunes de sable calculées dans le relief (crêtes, faces d'avalanche, couloirs) pour les biomes qui activent `dune_fields` ; activées sur le désert de sable de corindon.
+- **PlanetTech** : Canyons et falaises : les lignes de canyon tracées dans QGIS sont désormais creusées dans le sol avec des parois en gradins, des replats, des canyons latéraux et un fond plat, leurs strates colorées selon l'altitude ; les lignes de falaise accentuent les escarpements.
+- **PlanetTech** : Biomes de Tarsis 3 : le désert de pierre, le désert de sable de corindon, la plaine poussiéreuse, la montagne brute et le basalte volcanique ont leur propre sol et 79 nouveaux modèles de roches, de dunes et d'éboulis ; les fonds de canyon reçoivent blocs tombés, galets et boue séchée.
+- **PlanetTech** : Nova : teinte du sol, grain fin et éclats au soleil ; les couches de semis peuvent s'orienter au vent dominant, s'espacer régulièrement ou rester dans les fonds de canyon.
+- **PlanetTech** : Massifs Dying Mountain : un massif tracé dans QGIS peut désormais devenir un vrai bloc montagneux avec crêtes ramifiées, sommets, vallées, contreforts et plaines intérieures, sa roche teintée par le biome autour ; un volcan peut se dresser au sein d'un massif.
+- **PlanetTech** : Nova : les couches de semis peuvent être posées au pied des parois d'un massif, sur ses pentes ou sur ses arêtes.
+- **PlanetTech** : QGIS : champ `relief` sur les crêtes et les volcans, réglages de forme des volcans Dying Mountain, et un export « Canyons et falaises ».
 - **Joueur** : Créateur de personnage : trois nouveaux curseurs de visage, pour la hauteur des sourcils, l'ouverture des paupières et la largeur du nez.
 - **Joueur** : Créateur de personnage : les lèvres peuvent porter une couleur, des teintes naturelles au rouge à lèvres, et les sourcils une teinte à eux, plus claire ou plus foncée que les cheveux.
 - **Véhicules** : La première entrée dans l'univers se fait à bord d'une navette de transfert d'ARES, de l'orbite jusqu'au village minier M0001.
@@ -18,6 +28,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **PlanetTech** : Les fissures du sol restent désormais à 600 m des volcans Dying Mountain.
 - **Joueur** : Créateur de personnage : un visage fait à partir d'une photo ou de la webcam ressemble davantage à la personne : teint, couleur des yeux, coupe et couleur des cheveux, sourcils, rides de l'âge choisi et largeur de la mâchoire.
 - **Graphismes** : Les yeux accrochent la lumière : un reflet visible sur la cornée, un blanc plus clair et une couleur d'iris plus naturelle.
 - **Graphismes** : Les sourcils sont aussi fournis que des vrais au lieu d'un fin trait de crayon.

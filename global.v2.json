@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T11:49:42.926869+00:00",
+  "generated_at": "2026-12-15T16:39:18.511146+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -107,10 +107,20 @@
             {
               "type": "fixed",
               "area": "player",
+              "text": "The game could stay frozen on \"Loading the Universe…\" when entering the universe from the animated main menu."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
               "text": "New players could be sent back to the menu with error 1337 instead of appearing in their apartment."
             }
           ],
           "fr": [
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Le jeu pouvait rester figé sur « Chargement de l'Univers » en entrant dans l'univers depuis le menu principal animé."
+            },
             {
               "type": "fixed",
               "area": "player",

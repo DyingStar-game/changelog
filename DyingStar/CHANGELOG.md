@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Player**: The game could stay frozen on "Loading the Universe…" when entering the universe from the animated main menu.
 - **Player**: New players could be sent back to the menu with error 1337 instead of appearing in their apartment.
 
 ## [0.1.0-dev.202612150904] - 2026-12-15

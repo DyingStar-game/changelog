@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-dev.202612150904] - 2026-12-15
+
 ### Fixed
 
 - **Connection**: New players could wait forever to join when a village they were sent to had been requested while no game server held it.

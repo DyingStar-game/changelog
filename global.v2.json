@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T09:03:47.250923+00:00",
+  "generated_at": "2026-12-15T09:12:23.447310+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -12462,23 +12462,34 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "fixed",
-              "area": "connection",
-              "text": "New players could wait forever to join when a village they were sent to had been requested while no game server held it."
-            }
-          ],
-          "fr": [
-            {
-              "type": "fixed",
-              "area": "connection",
-              "text": "Les nouveaux joueurs pouvaient attendre indéfiniment d'entrer en jeu quand un village où ils étaient envoyés avait été demandé alors qu'aucun serveur de jeu ne le détenait."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.1.0-dev.202612150904",
+          "date": "2026-12-15",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "fixed",
+                "area": "connection",
+                "text": "New players could wait forever to join when a village they were sent to had been requested while no game server held it."
+              }
+            ],
+            "fr": [
+              {
+                "type": "fixed",
+                "area": "connection",
+                "text": "Les nouveaux joueurs pouvaient attendre indéfiniment d'entrer en jeu quand un village où ils étaient envoyés avait été demandé alors qu'aucun serveur de jeu ne le détenait."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0-dev.202612022231",
           "date": "2026-12-02",

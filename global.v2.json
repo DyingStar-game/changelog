@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T07:21:25.257409+00:00",
+  "generated_at": "2026-12-15T09:03:47.250923+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -186,6 +186,16 @@
             },
             {
               "type": "changed",
+              "area": "performance",
+              "text": "The arrival on Tarsis 3 no longer freezes for seconds at a time on a fresh install: distant terrain, volcanoes, dust walls, dunes and weather are prepared in the background."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Distant terrain appears 2 to 4 times faster, and the ground under the arrival village is ready on landing."
+            },
+            {
+              "type": "changed",
               "area": "planettech",
               "text": "Ground cracks now stay 600 m away from Dying Mountain volcanoes."
             },
@@ -253,6 +263,16 @@
               "type": "changed",
               "area": "graphics",
               "text": "Curly, wavy and long hair is drawn in round curves instead of straight segments."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "The game could crash with a grey screen when arriving on Tarsis 3."
+            },
+            {
+              "type": "fixed",
+              "area": "server",
+              "text": "New players could wait forever to join when a village they were sent to was asked for while the server was still loading."
             },
             {
               "type": "fixed",
@@ -483,6 +503,16 @@
             },
             {
               "type": "changed",
+              "area": "performance",
+              "text": "L'arrivée sur Tarsis 3 ne se fige plus plusieurs secondes d'affilée sur une installation neuve : le terrain lointain, les volcans, les murs de poussière, les dunes et la météo sont préparés en arrière-plan."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Le terrain lointain apparaît 2 à 4 fois plus vite, et le sol du village d'arrivée est prêt à l'atterrissage."
+            },
+            {
+              "type": "changed",
               "area": "planettech",
               "text": "Les fissures du sol restent désormais à 600 m des volcans Dying Mountain."
             },
@@ -550,6 +580,16 @@
               "type": "changed",
               "area": "graphics",
               "text": "Les cheveux bouclés, ondulés et longs sont dessinés en courbes rondes au lieu de segments droits."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Le jeu pouvait planter sur un écran gris à l'arrivée sur Tarsis 3."
+            },
+            {
+              "type": "fixed",
+              "area": "server",
+              "text": "Les nouveaux joueurs pouvaient attendre indéfiniment d'entrer en jeu quand un village où ils étaient envoyés avait été demandé pendant le chargement du serveur."
             },
             {
               "type": "fixed",

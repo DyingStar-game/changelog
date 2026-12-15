@@ -28,6 +28,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : L'arrivée sur Tarsis 3 ne se fige plus plusieurs secondes d'affilée sur une installation neuve : le terrain lointain, les volcans, les murs de poussière, les dunes et la météo sont préparés en arrière-plan.
+- **PlanetTech** : Le terrain lointain apparaît 2 à 4 fois plus vite, et le sol du village d'arrivée est prêt à l'atterrissage.
 - **PlanetTech** : Les fissures du sol restent désormais à 600 m des volcans Dying Mountain.
 - **Joueur** : Créateur de personnage : un visage fait à partir d'une photo ou de la webcam ressemble davantage à la personne : teint, couleur des yeux, coupe et couleur des cheveux, sourcils, rides de l'âge choisi et largeur de la mâchoire.
 - **Graphismes** : Les yeux accrochent la lumière : un reflet visible sur la cornée, un blanc plus clair et une couleur d'iris plus naturelle.
@@ -45,6 +47,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **PlanetTech** : Le jeu pouvait planter sur un écran gris à l'arrivée sur Tarsis 3.
+- **Serveur** : Les nouveaux joueurs pouvaient attendre indéfiniment d'entrer en jeu quand un village où ils étaient envoyés avait été demandé pendant le chargement du serveur.
 - **Joueur** : Créateur de personnage : un visage fait à partir d'une photo reprenait la corpulence du corps par défaut, et une barbe de trois jours à peine marquée pouvait donner une barbe sans poils.
 - **Graphismes** : Les cheveux noirs paraissaient gris foncé, comme toutes les chevelures sombres : ils sont maintenant noirs, avec leurs reflets.
 - **Graphismes** : Les lèvres étaient d'un brun-rouge foncé chez tout le monde : elles sont maintenant d'un rose naturel.

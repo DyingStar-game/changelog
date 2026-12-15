@@ -28,6 +28,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: The arrival on Tarsis 3 no longer freezes for seconds at a time on a fresh install: distant terrain, volcanoes, dust walls, dunes and weather are prepared in the background.
+- **PlanetTech**: Distant terrain appears 2 to 4 times faster, and the ground under the arrival village is ready on landing.
 - **PlanetTech**: Ground cracks now stay 600 m away from Dying Mountain volcanoes.
 - **Player**: Character creator: a face made from a photo or the webcam is closer to the person: skin tone, eye colour, haircut and hair colour, eyebrows, wrinkles of the chosen age and the width of the jaw.
 - **Graphics**: Eyes catch the light: a visible highlight on the cornea, a brighter white and a more natural iris colour.
@@ -45,6 +47,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **PlanetTech**: The game could crash with a grey screen when arriving on Tarsis 3.
+- **Server**: New players could wait forever to join when a village they were sent to was asked for while the server was still loading.
 - **Player**: Character creator: a face made from a photo kept the build of the default body, and a faint stubble could come out as a beard with no hair.
 - **Graphics**: Black hair looked dark grey, like every dark head of hair: it is now black, with its highlights.
 - **Graphics**: Lips were a dark brown red on everyone: they are now a natural pink.

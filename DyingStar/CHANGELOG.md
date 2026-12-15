@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **PlanetTech**: The corundum plateau's rocks no longer stand on the mountain massifs of Tarsis 3.
 - **Player**: The game could stay frozen on "Loading the Universe…" when entering the universe from the animated main menu.
 - **Player**: New players could be sent back to the menu with error 1337 instead of appearing in their apartment.
 

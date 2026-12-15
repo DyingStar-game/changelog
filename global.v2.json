@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T09:37:08.359099+00:00",
+  "generated_at": "2026-12-15T11:49:42.926869+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,8 +103,20 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "New players could be sent back to the menu with error 1337 instead of appearing in their apartment."
+            }
+          ],
+          "fr": [
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Les nouveaux joueurs pouvaient être renvoyés au menu avec l'erreur 1337 au lieu d'apparaître dans leur appartement."
+            }
+          ]
         }
       },
       "releases": [

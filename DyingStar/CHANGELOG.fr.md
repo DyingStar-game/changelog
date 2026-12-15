@@ -7,8 +7,13 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Changed
+
+- **Performances** : La couleur de la mer de poussière de Sandbox est maintenant téléchargée avec la planète : le jeu ne passe plus des minutes de processeur à la calculer.
+
 ### Fixed
 
+- **Météo** : Certaines parties de la mer de poussière de Sandbox pouvaient prendre une mauvaise teinte.
 - **Graphismes** : Les canaux du plateau de corindon s'affichent maintenant sur tout le sol de Tarsis 3, même au loin, sans trous de ciel à leurs extrémités.
 - **PlanetTech** : Les roches du plateau de corindon ne sont plus posées sur les massifs montagneux de Tarsis 3.
 - **Joueur** : Le jeu pouvait rester figé sur « Chargement de l'Univers » en entrant dans l'univers depuis le menu principal animé.

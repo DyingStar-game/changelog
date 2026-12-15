@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T18:24:45.623832+00:00",
+  "generated_at": "2026-12-15T18:46:18.808794+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -105,6 +105,16 @@
         "entries": {
           "en": [
             {
+              "type": "changed",
+              "area": "performance",
+              "text": "The colour of Sandbox's dust sea is now downloaded with the planet: the game no longer spends minutes of processor time working it out."
+            },
+            {
+              "type": "fixed",
+              "area": "weather",
+              "text": "Parts of Sandbox's dust sea could take the wrong tint."
+            },
+            {
               "type": "fixed",
               "area": "graphics",
               "text": "The canals of the corundum plateau now show on the whole ground of Tarsis 3, far away too, without gaps of sky at their ends."
@@ -126,6 +136,16 @@
             }
           ],
           "fr": [
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "La couleur de la mer de poussière de Sandbox est maintenant téléchargée avec la planète : le jeu ne passe plus des minutes de processeur à la calculer."
+            },
+            {
+              "type": "fixed",
+              "area": "weather",
+              "text": "Certaines parties de la mer de poussière de Sandbox pouvaient prendre une mauvaise teinte."
+            },
             {
               "type": "fixed",
               "area": "graphics",

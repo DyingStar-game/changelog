@@ -7,8 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Performance**: The colour of Sandbox's dust sea is now downloaded with the planet: the game no longer spends minutes of processor time working it out.
+
 ### Fixed
 
+- **Weather**: Parts of Sandbox's dust sea could take the wrong tint.
 - **Graphics**: The canals of the corundum plateau now show on the whole ground of Tarsis 3, far away too, without gaps of sky at their ends.
 - **PlanetTech**: The corundum plateau's rocks no longer stand on the mountain massifs of Tarsis 3.
 - **Player**: The game could stay frozen on "Loading the Universe…" when entering the universe from the animated main menu.

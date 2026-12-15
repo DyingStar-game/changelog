@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202612150904] - 2026-12-15
+
 ### Added
 
 - **PlanetTech** : Volcans Dying Mountain : un volcan peut désormais être un édifice entièrement procédural avec cratère, rempart ébréché, cicatrice d'effondrement et ravines, réglable volcan par volcan dans QGIS.

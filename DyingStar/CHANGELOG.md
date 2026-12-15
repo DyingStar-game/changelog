@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-dev.202612150904] - 2026-12-15
+
 ### Added
 
 - **PlanetTech**: Dying Mountain volcanoes: a volcano can now be a fully procedural edifice with crater, breached rim, collapse scar and gullies, tunable per volcano in QGIS.

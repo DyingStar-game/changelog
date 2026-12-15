@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T18:46:18.808794+00:00",
+  "generated_at": "2026-12-15T20:39:31.265847+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,73 +103,84 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "The colour of Sandbox's dust sea is now downloaded with the planet: the game no longer spends minutes of processor time working it out."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "Parts of Sandbox's dust sea could take the wrong tint."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "The canals of the corundum plateau now show on the whole ground of Tarsis 3, far away too, without gaps of sky at their ends."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "The corundum plateau's rocks no longer stand on the mountain massifs of Tarsis 3."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "The game could stay frozen on \"Loading the Universe…\" when entering the universe from the animated main menu."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "New players could be sent back to the menu with error 1337 instead of appearing in their apartment."
-            }
-          ],
-          "fr": [
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "La couleur de la mer de poussière de Sandbox est maintenant téléchargée avec la planète : le jeu ne passe plus des minutes de processeur à la calculer."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "Certaines parties de la mer de poussière de Sandbox pouvaient prendre une mauvaise teinte."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Les canaux du plateau de corindon s'affichent maintenant sur tout le sol de Tarsis 3, même au loin, sans trous de ciel à leurs extrémités."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Les roches du plateau de corindon ne sont plus posées sur les massifs montagneux de Tarsis 3."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Le jeu pouvait rester figé sur « Chargement de l'Univers » en entrant dans l'univers depuis le menu principal animé."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Les nouveaux joueurs pouvaient être renvoyés au menu avec l'erreur 1337 au lieu d'apparaître dans leur appartement."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.1.0-dev.202612152012",
+          "date": "2026-12-15",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "The colour of Sandbox's dust sea is now downloaded with the planet: the game no longer spends minutes of processor time working it out."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "Parts of Sandbox's dust sea could take the wrong tint."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "The canals of the corundum plateau now show on the whole ground of Tarsis 3, far away too, without gaps of sky at their ends."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "The corundum plateau's rocks no longer stand on the mountain massifs of Tarsis 3."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "The game could stay frozen on \"Loading the Universe…\" when entering the universe from the animated main menu."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "New players could be sent back to the menu with error 1337 instead of appearing in their apartment."
+              }
+            ],
+            "fr": [
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "La couleur de la mer de poussière de Sandbox est maintenant téléchargée avec la planète : le jeu ne passe plus des minutes de processeur à la calculer."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "Certaines parties de la mer de poussière de Sandbox pouvaient prendre une mauvaise teinte."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Les canaux du plateau de corindon s'affichent maintenant sur tout le sol de Tarsis 3, même au loin, sans trous de ciel à leurs extrémités."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Les roches du plateau de corindon ne sont plus posées sur les massifs montagneux de Tarsis 3."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Le jeu pouvait rester figé sur « Chargement de l'Univers » en entrant dans l'univers depuis le menu principal animé."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Les nouveaux joueurs pouvaient être renvoyés au menu avec l'erreur 1337 au lieu d'apparaître dans leur appartement."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0-dev.202612150904",
           "date": "2026-12-15",

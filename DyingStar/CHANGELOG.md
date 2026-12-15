@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-dev.202612152012] - 2026-12-15
+
 ### Changed
 
 - **Performance**: The colour of Sandbox's dust sea is now downloaded with the planet: the game no longer spends minutes of processor time working it out.

@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202612152012] - 2026-12-15
+
 ### Changed
 
 - **Performances** : La couleur de la mer de poussière de Sandbox est maintenant téléchargée avec la planète : le jeu ne passe plus des minutes de processeur à la calculer.

@@ -7,6 +7,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Fixed
+
+- **Connexion** : Les nouveaux joueurs pouvaient attendre indéfiniment d'entrer en jeu quand un village où ils étaient envoyés avait été demandé alors qu'aucun serveur de jeu ne le détenait.
+
 ## [0.1.0-dev.202612022231] - 2026-12-02
 
 ### Added

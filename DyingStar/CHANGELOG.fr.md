@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Graphismes** : Les canaux du plateau de corindon s'affichent maintenant sur tout le sol de Tarsis 3, même au loin, sans trous de ciel à leurs extrémités.
 - **PlanetTech** : Les roches du plateau de corindon ne sont plus posées sur les massifs montagneux de Tarsis 3.
 - **Joueur** : Le jeu pouvait rester figé sur « Chargement de l'Univers » en entrant dans l'univers depuis le menu principal animé.
 - **Joueur** : Les nouveaux joueurs pouvaient être renvoyés au menu avec l'erreur 1337 au lieu d'apparaître dans leur appartement.

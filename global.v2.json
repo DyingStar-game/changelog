@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T17:07:43.796732+00:00",
+  "generated_at": "2026-12-17T17:08:17.687988+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -122,6 +122,11 @@
             {
               "type": "changed",
               "area": "performance",
+              "text": "The arrival intro starts sooner after entering the universe, above all from the second launch on. The terrain cache is rebuilt once after this update."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
               "text": "The arrival intro starts sooner after entering the universe the first time, with fewer freezes on processors with four threads."
             },
             {
@@ -138,6 +143,11 @@
               "type": "changed",
               "area": "planettech",
               "text": "The \"Ground quality\" option on Medium now also lightens the rock of the massifs."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "Some of the planet's terrain seen from orbit was computed again at every launch instead of being kept in the cache."
             },
             {
               "type": "fixed",
@@ -169,6 +179,11 @@
             {
               "type": "changed",
               "area": "performance",
+              "text": "L'intro d'arrivée démarre plus vite quand on entre dans l'univers, surtout à partir du deuxième lancement. Le cache de terrain est reconstruit une fois après cette mise à jour."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
               "text": "L'intro d'arrivée démarre plus vite la première fois qu'on entre dans l'univers, avec moins de gels sur les processeurs à quatre threads."
             },
             {
@@ -185,6 +200,11 @@
               "type": "changed",
               "area": "planettech",
               "text": "L'option « Qualité du sol » sur Moyen allège aussi la roche des massifs."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "Une partie du terrain de la planète vu depuis l'orbite était recalculée à chaque lancement au lieu d'être gardée en cache."
             },
             {
               "type": "fixed",

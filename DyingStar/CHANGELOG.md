@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: The arrival intro starts sooner after entering the universe, above all from the second launch on. The terrain cache is rebuilt once after this update.
 - **Performance**: The arrival intro starts sooner after entering the universe the first time, with fewer freezes on processors with four threads.
 - **Performance**: The arrival intro freezes less on processors with few cores, above all the first time it is played.
 - **PlanetTech**: The rock of the Dying Mountain massifs is more varied and realistic: broken faces and blocks, ledges, cracks with real depth and shadows, and a palette for each massif.
@@ -22,6 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Performance**: Some of the planet's terrain seen from orbit was computed again at every launch instead of being kept in the cache.
 - **Performance**: On processors with few cores, the game could freeze for good during the arrival intro.
 - **Performance**: On processors with four threads, the game could freeze for good while loading or during the arrival intro.
 

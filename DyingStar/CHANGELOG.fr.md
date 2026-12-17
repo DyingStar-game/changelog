@@ -15,6 +15,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : L'intro d'arrivée démarre plus vite quand on entre dans l'univers, surtout à partir du deuxième lancement. Le cache de terrain est reconstruit une fois après cette mise à jour.
 - **Performances** : L'intro d'arrivée démarre plus vite la première fois qu'on entre dans l'univers, avec moins de gels sur les processeurs à quatre threads.
 - **Performances** : L'intro d'arrivée se fige moins sur les processeurs qui ont peu de cœurs, surtout la première fois qu'elle est jouée.
 - **PlanetTech** : La roche des massifs Dying Mountain est plus variée et plus réaliste : faces et blocs cassés, replats, fissures avec une vraie profondeur et des ombres, et une palette par massif.
@@ -22,6 +23,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Performances** : Une partie du terrain de la planète vu depuis l'orbite était recalculée à chaque lancement au lieu d'être gardée en cache.
 - **Performances** : Sur les processeurs qui ont peu de cœurs, le jeu pouvait se figer définitivement pendant l'intro d'arrivée.
 - **Performances** : Sur les processeurs à quatre threads, le jeu pouvait se figer définitivement pendant le chargement ou l'intro d'arrivée.
 

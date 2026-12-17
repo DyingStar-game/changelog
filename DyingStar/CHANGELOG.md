@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: The arrival intro's trip is smoother: volcanoes too far away to be seen or heard no longer slow the game down.
 - **Graphics**: New faces aboard the shuttle of the arrival intro: most of the passengers have been replaced.
 - **Performance**: The arrival intro starts sooner after entering the universe, above all from the second launch on. The terrain cache is rebuilt once after this update.
 - **Performance**: The arrival intro starts sooner after entering the universe the first time, with fewer freezes on processors with four threads.
@@ -24,6 +25,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **PlanetTech**: On a first visit, some mountain massifs could stay incomplete when their data arrived late.
 - **Performance**: Some of the planet's terrain seen from orbit was computed again at every launch instead of being kept in the cache.
 - **Performance**: On processors with few cores, the game could freeze for good during the arrival intro.
 - **Performance**: On processors with four threads, the game could freeze for good while loading or during the arrival intro.

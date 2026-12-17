@@ -15,6 +15,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : Le trajet de l'intro d'arrivée est plus fluide : les volcans trop loin pour être vus ou entendus ne ralentissent plus le jeu.
 - **Graphismes** : De nouveaux visages à bord de la navette de l'intro d'arrivée : la plupart des passagers ont été remplacés.
 - **Performances** : L'intro d'arrivée démarre plus vite quand on entre dans l'univers, surtout à partir du deuxième lancement. Le cache de terrain est reconstruit une fois après cette mise à jour.
 - **Performances** : L'intro d'arrivée démarre plus vite la première fois qu'on entre dans l'univers, avec moins de gels sur les processeurs à quatre threads.
@@ -24,6 +25,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **PlanetTech** : À la première visite, certains massifs montagneux pouvaient rester incomplets quand leurs données arrivaient tard.
 - **Performances** : Une partie du terrain de la planète vu depuis l'orbite était recalculée à chaque lancement au lieu d'être gardée en cache.
 - **Performances** : Sur les processeurs qui ont peu de cœurs, le jeu pouvait se figer définitivement pendant l'intro d'arrivée.
 - **Performances** : Sur les processeurs à quatre threads, le jeu pouvait se figer définitivement pendant le chargement ou l'intro d'arrivée.

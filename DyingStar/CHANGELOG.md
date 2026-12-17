@@ -9,17 +9,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Interface**: At the first launch and after an update, the game compiles its shaders before the menu, showing how many are done. This takes a few minutes and can be skipped.
 - **PlanetTech**: Cliffs on the Dying Mountain massifs: ten rock pieces (bands, spurs and overhangs) laid against their steepest walls.
 - **PlanetTech**: Nova: a scatter layer can be given a minimum slope, to lay pieces of cliff on a massif's walls.
 
 ### Changed
 
+- **Performance**: The arrival intro starts sooner after entering the universe the first time, with fewer freezes on processors with four threads.
 - **Performance**: The arrival intro freezes less on processors with few cores, above all the first time it is played.
 - **PlanetTech**: The rock of the Dying Mountain massifs is more varied and realistic: broken faces and blocks, ledges, cracks with real depth and shadows, and a palette for each massif.
 - **PlanetTech**: The "Ground quality" option on Medium now also lightens the rock of the massifs.
 
 ### Fixed
 
+- **Performance**: On processors with few cores, the game could freeze for good during the arrival intro.
 - **Performance**: On processors with four threads, the game could freeze for good while loading or during the arrival intro.
 
 ## [0.1.0-dev.202612152012] - 2026-12-15

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T17:07:19.317467+00:00",
+  "generated_at": "2026-12-17T17:07:43.796732+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,11 @@
           "en": [
             {
               "type": "added",
+              "area": "ui",
+              "text": "At the first launch and after an update, the game compiles its shaders before the menu, showing how many are done. This takes a few minutes and can be skipped."
+            },
+            {
+              "type": "added",
               "area": "planettech",
               "text": "Cliffs on the Dying Mountain massifs: ten rock pieces (bands, spurs and overhangs) laid against their steepest walls."
             },
@@ -113,6 +118,11 @@
               "type": "added",
               "area": "planettech",
               "text": "Nova: a scatter layer can be given a minimum slope, to lay pieces of cliff on a massif's walls."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "The arrival intro starts sooner after entering the universe the first time, with fewer freezes on processors with four threads."
             },
             {
               "type": "changed",
@@ -132,10 +142,20 @@
             {
               "type": "fixed",
               "area": "performance",
+              "text": "On processors with few cores, the game could freeze for good during the arrival intro."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
               "text": "On processors with four threads, the game could freeze for good while loading or during the arrival intro."
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "Au premier lancement et après une mise à jour, le jeu compile ses shaders avant le menu, en affichant combien sont prêts. Cela prend quelques minutes et peut être passé."
+            },
             {
               "type": "added",
               "area": "planettech",
@@ -145,6 +165,11 @@
               "type": "added",
               "area": "planettech",
               "text": "Nova : une couche de semis peut avoir une pente minimale, pour poser des morceaux de falaise sur les parois d'un massif."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "L'intro d'arrivée démarre plus vite la première fois qu'on entre dans l'univers, avec moins de gels sur les processeurs à quatre threads."
             },
             {
               "type": "changed",
@@ -160,6 +185,11 @@
               "type": "changed",
               "area": "planettech",
               "text": "L'option « Qualité du sol » sur Moyen allège aussi la roche des massifs."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "Sur les processeurs qui ont peu de cœurs, le jeu pouvait se figer définitivement pendant l'intro d'arrivée."
             },
             {
               "type": "fixed",

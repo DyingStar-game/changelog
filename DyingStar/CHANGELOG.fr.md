@@ -9,17 +9,20 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **Interface** : Au premier lancement et après une mise à jour, le jeu compile ses shaders avant le menu, en affichant combien sont prêts. Cela prend quelques minutes et peut être passé.
 - **PlanetTech** : Falaises sur les massifs Dying Mountain : dix morceaux de roche (bandes, éperons et surplombs) posés contre leurs parois les plus raides.
 - **PlanetTech** : Nova : une couche de semis peut avoir une pente minimale, pour poser des morceaux de falaise sur les parois d'un massif.
 
 ### Changed
 
+- **Performances** : L'intro d'arrivée démarre plus vite la première fois qu'on entre dans l'univers, avec moins de gels sur les processeurs à quatre threads.
 - **Performances** : L'intro d'arrivée se fige moins sur les processeurs qui ont peu de cœurs, surtout la première fois qu'elle est jouée.
 - **PlanetTech** : La roche des massifs Dying Mountain est plus variée et plus réaliste : faces et blocs cassés, replats, fissures avec une vraie profondeur et des ombres, et une palette par massif.
 - **PlanetTech** : L'option « Qualité du sol » sur Moyen allège aussi la roche des massifs.
 
 ### Fixed
 
+- **Performances** : Sur les processeurs qui ont peu de cœurs, le jeu pouvait se figer définitivement pendant l'intro d'arrivée.
 - **Performances** : Sur les processeurs à quatre threads, le jeu pouvait se figer définitivement pendant le chargement ou l'intro d'arrivée.
 
 ## [0.1.0-dev.202612152012] - 2026-12-15

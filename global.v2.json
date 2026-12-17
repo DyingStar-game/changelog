@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T18:13:24.960093+00:00",
+  "generated_at": "2026-12-17T18:13:39.767042+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -122,6 +122,11 @@
             {
               "type": "changed",
               "area": "performance",
+              "text": "Much shorter freezes between the main menu and the arrival intro: the planet is prepared in the background while the menu shows."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
               "text": "The arrival intro's trip is smoother: volcanoes too far away to be seen or heard no longer slow the game down."
             },
             {
@@ -153,6 +158,11 @@
               "type": "changed",
               "area": "planettech",
               "text": "The \"Ground quality\" option on Medium now also lightens the rock of the massifs."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "On computers with few processor cores, the game could freeze for good at the end of the arrival intro."
             },
             {
               "type": "fixed",
@@ -194,6 +204,11 @@
             {
               "type": "changed",
               "area": "performance",
+              "text": "Des gels bien plus courts entre le menu principal et l'intro d'arrivée : la planète se prépare en arrière-plan pendant que le menu s'affiche."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
               "text": "Le trajet de l'intro d'arrivée est plus fluide : les volcans trop loin pour être vus ou entendus ne ralentissent plus le jeu."
             },
             {
@@ -225,6 +240,11 @@
               "type": "changed",
               "area": "planettech",
               "text": "L'option « Qualité du sol » sur Moyen allège aussi la roche des massifs."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "Sur les ordinateurs avec peu de cœurs de processeur, le jeu pouvait se figer définitivement à la fin de l'intro d'arrivée."
             },
             {
               "type": "fixed",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T22:40:05.158439+00:00",
+  "generated_at": "2026-12-17T23:17:58.327233+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -14037,23 +14037,35 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": null,
-              "area": null,
-              "text": "Props removed during play (e.g. collected mining rocks) no longer reappear after reconnecting."
-            }
-          ],
-          "fr": [
-            {
-              "type": null,
-              "area": null,
-              "text": "Les objets retirés pendant la partie (par exemple, les roches minières collectées) ne réapparaissent plus après la reconnexion."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0-alpha.1",
+          "date": "2026-12-17",
+          "yanked": false,
+          "dev": false,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": null,
+                "area": null,
+                "text": "Props removed during play (e.g. collected mining rocks) no longer reappear after reconnecting."
+              }
+            ],
+            "fr": [
+              {
+                "type": null,
+                "area": null,
+                "text": "Les objets retirés pendant la partie (par exemple, les roches minières collectées) ne réapparaissent plus après la reconnexion."
+              }
+            ]
+          }
+        }
+      ]
     },
     "services/resourcesDynamic": {
       "repo": "DyingStar-game/services",

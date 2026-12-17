@@ -6,4 +6,6 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
+
+## [0.1.0-alpha.1] - 2026-12-17
 - Les objets retirés pendant la partie (par exemple, les roches minières collectées) ne réapparaissent plus après la reconnexion.

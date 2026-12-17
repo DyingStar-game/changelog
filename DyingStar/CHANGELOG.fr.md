@@ -14,8 +14,13 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : L'intro d'arrivée se fige moins sur les processeurs qui ont peu de cœurs, surtout la première fois qu'elle est jouée.
 - **PlanetTech** : La roche des massifs Dying Mountain est plus variée et plus réaliste : faces et blocs cassés, replats, fissures avec une vraie profondeur et des ombres, et une palette par massif.
 - **PlanetTech** : L'option « Qualité du sol » sur Moyen allège aussi la roche des massifs.
+
+### Fixed
+
+- **Performances** : Sur les processeurs à quatre threads, le jeu pouvait se figer définitivement pendant le chargement ou l'intro d'arrivée.
 
 ## [0.1.0-dev.202612152012] - 2026-12-15
 

@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **PlanetTech**: Cliffs on the Dying Mountain massifs: ten rock pieces (bands, spurs and overhangs) laid against their steepest walls.
+- **PlanetTech**: Nova: a scatter layer can be given a minimum slope, to lay pieces of cliff on a massif's walls.
+
+### Changed
+
+- **PlanetTech**: The rock of the Dying Mountain massifs is more varied and realistic: broken faces and blocks, ledges, cracks with real depth and shadows, and a palette for each massif.
+- **PlanetTech**: The "Ground quality" option on Medium now also lightens the rock of the massifs.
+
 ## [0.1.0-dev.202612152012] - 2026-12-15
 
 ### Changed

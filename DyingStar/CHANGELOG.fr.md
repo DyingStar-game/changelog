@@ -7,6 +7,16 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Added
+
+- **PlanetTech** : Falaises sur les massifs Dying Mountain : dix morceaux de roche (bandes, éperons et surplombs) posés contre leurs parois les plus raides.
+- **PlanetTech** : Nova : une couche de semis peut avoir une pente minimale, pour poser des morceaux de falaise sur les parois d'un massif.
+
+### Changed
+
+- **PlanetTech** : La roche des massifs Dying Mountain est plus variée et plus réaliste : faces et blocs cassés, replats, fissures avec une vraie profondeur et des ombres, et une palette par massif.
+- **PlanetTech** : L'option « Qualité du sol » sur Moyen allège aussi la roche des massifs.
+
 ## [0.1.0-dev.202612152012] - 2026-12-15
 
 ### Changed

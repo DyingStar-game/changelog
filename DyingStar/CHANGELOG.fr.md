@@ -26,6 +26,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Météo** : La sirène des villages ne sonne plus pendant des jours : elle n'avertit plus que de l'arrivée d'un mur de poussière.
 - **Performances** : Sur les ordinateurs avec peu de cœurs de processeur, le jeu pouvait se figer définitivement à la fin de l'intro d'arrivée.
 - **PlanetTech** : À la première visite, certains massifs montagneux pouvaient rester incomplets quand leurs données arrivaient tard.
 - **Performances** : Une partie du terrain de la planète vu depuis l'orbite était recalculée à chaque lancement au lieu d'être gardée en cache.

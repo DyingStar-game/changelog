@@ -26,6 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Weather**: The village siren no longer sounds for days on end: it only warns of dust walls.
 - **Performance**: On computers with few processor cores, the game could freeze for good at the end of the arrival intro.
 - **PlanetTech**: On a first visit, some mountain massifs could stay incomplete when their data arrived late.
 - **Performance**: Some of the planet's terrain seen from orbit was computed again at every launch instead of being kept in the cache.

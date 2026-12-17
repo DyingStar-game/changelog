@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **PlanetTech** : Falaises de rive : le terrain, le maillage fin, la paroi et sa collision serveur pour des falaises le long des rives des plateaux de corindon de Tarsis 3, avec des dalles de roche jusqu'à la lèvre. Leurs lignes viennent de la carte (couche QGIS `shore_cliff`, exportée avec les canyons et falaises).
 - **Interface** : Au premier lancement et après une mise à jour, le jeu compile ses shaders avant le menu, en affichant combien sont prêts. Cela prend quelques minutes et peut être passé.
 - **PlanetTech** : Falaises sur les massifs Dying Mountain : dix morceaux de roche (bandes, éperons et surplombs) posés contre leurs parois les plus raides.
 - **PlanetTech** : Nova : une couche de semis peut avoir une pente minimale, pour poser des morceaux de falaise sur les parois d'un massif.
@@ -26,6 +27,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **PlanetTech** : Les objets semés ne flottent plus devant la paroi d'une falaise de rive.
 - **Météo** : La sirène des villages ne sonne plus pendant des jours : elle n'avertit plus que de l'arrivée d'un mur de poussière.
 - **Performances** : Sur les ordinateurs avec peu de cœurs de processeur, le jeu pouvait se figer définitivement à la fin de l'intro d'arrivée.
 - **PlanetTech** : À la première visite, certains massifs montagneux pouvaient rester incomplets quand leurs données arrivaient tard.

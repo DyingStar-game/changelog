@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **PlanetTech**: Shore cliffs: the terrain, the fine mesh, the wall and its server collision for cliffs along the corundum plateaus' shores of Tarsis 3, with rock slabs up to the lip. Their lines come from the map (QGIS layer `shore_cliff`, exported with the canyons and cliffs).
 - **Interface**: At the first launch and after an update, the game compiles its shaders before the menu, showing how many are done. This takes a few minutes and can be skipped.
 - **PlanetTech**: Cliffs on the Dying Mountain massifs: ten rock pieces (bands, spurs and overhangs) laid against their steepest walls.
 - **PlanetTech**: Nova: a scatter layer can be given a minimum slope, to lay pieces of cliff on a massif's walls.
@@ -26,6 +27,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **PlanetTech**: Scatter no longer floats in front of a shore cliff's wall.
 - **Weather**: The village siren no longer sounds for days on end: it only warns of dust walls.
 - **Performance**: On computers with few processor cores, the game could freeze for good at the end of the arrival intro.
 - **PlanetTech**: On a first visit, some mountain massifs could stay incomplete when their data arrived late.

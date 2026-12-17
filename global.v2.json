@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T22:39:04.949544+00:00",
+  "generated_at": "2026-12-17T22:40:05.158439+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,11 @@
           "en": [
             {
               "type": "added",
+              "area": "planettech",
+              "text": "Shore cliffs: the terrain, the fine mesh, the wall and its server collision for cliffs along the corundum plateaus' shores of Tarsis 3, with rock slabs up to the lip. Their lines come from the map (QGIS layer `shore_cliff`, exported with the canyons and cliffs)."
+            },
+            {
+              "type": "added",
               "area": "ui",
               "text": "At the first launch and after an update, the game compiles its shaders before the menu, showing how many are done. This takes a few minutes and can be skipped."
             },
@@ -161,6 +166,11 @@
             },
             {
               "type": "fixed",
+              "area": "planettech",
+              "text": "Scatter no longer floats in front of a shore cliff's wall."
+            },
+            {
+              "type": "fixed",
               "area": "weather",
               "text": "The village siren no longer sounds for days on end: it only warns of dust walls."
             },
@@ -191,6 +201,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Falaises de rive : le terrain, le maillage fin, la paroi et sa collision serveur pour des falaises le long des rives des plateaux de corindon de Tarsis 3, avec des dalles de roche jusqu'à la lèvre. Leurs lignes viennent de la carte (couche QGIS `shore_cliff`, exportée avec les canyons et falaises)."
+            },
             {
               "type": "added",
               "area": "ui",
@@ -245,6 +260,11 @@
               "type": "changed",
               "area": "planettech",
               "text": "L'option « Qualité du sol » sur Moyen allège aussi la roche des massifs."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Les objets semés ne flottent plus devant la paroi d'une falaise de rive."
             },
             {
               "type": "fixed",

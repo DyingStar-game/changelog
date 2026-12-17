@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Graphics**: New faces aboard the shuttle of the arrival intro: most of the passengers have been replaced.
 - **Performance**: The arrival intro starts sooner after entering the universe, above all from the second launch on. The terrain cache is rebuilt once after this update.
 - **Performance**: The arrival intro starts sooner after entering the universe the first time, with fewer freezes on processors with four threads.
 - **Performance**: The arrival intro freezes less on processors with few cores, above all the first time it is played.

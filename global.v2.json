@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T17:08:17.687988+00:00",
+  "generated_at": "2026-12-17T17:23:30.720092+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -121,6 +121,11 @@
             },
             {
               "type": "changed",
+              "area": "graphics",
+              "text": "New faces aboard the shuttle of the arrival intro: most of the passengers have been replaced."
+            },
+            {
+              "type": "changed",
               "area": "performance",
               "text": "The arrival intro starts sooner after entering the universe, above all from the second launch on. The terrain cache is rebuilt once after this update."
             },
@@ -175,6 +180,11 @@
               "type": "added",
               "area": "planettech",
               "text": "Nova : une couche de semis peut avoir une pente minimale, pour poser des morceaux de falaise sur les parois d'un massif."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "De nouveaux visages à bord de la navette de l'intro d'arrivée : la plupart des passagers ont été remplacés."
             },
             {
               "type": "changed",

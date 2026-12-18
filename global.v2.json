@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T07:31:44.086184+00:00",
+  "generated_at": "2026-12-18T08:27:02.988395+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -13984,6 +13984,35 @@
           }
         }
       ]
+    },
+    "services/chatauth": {
+      "repo": "DyingStar-game/services",
+      "areas": {
+        "access": {
+          "en": "Chat access",
+          "fr": "Accès au chat"
+        },
+        "channels": {
+          "en": "Private channels",
+          "fr": "Canaux privés"
+        },
+        "notifications": {
+          "en": "Notifications",
+          "fr": "Notifications"
+        },
+        "general": {
+          "en": "General",
+          "fr": "Général"
+        }
+      },
+      "unreleased": {
+        "url": null,
+        "entries": {
+          "en": [],
+          "fr": []
+        }
+      },
+      "releases": []
     },
     "services/monitoring": {
       "repo": "DyingStar-game/services",

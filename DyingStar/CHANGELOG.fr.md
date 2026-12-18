@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202612181005] - 2026-12-18
+
 ### Added
 
 - **PlanetTech** : Falaises de rive : le terrain, le maillage fin, la paroi et sa collision serveur pour des falaises le long des rives des plateaux de corindon de Tarsis 3, avec des dalles de roche jusqu'à la lèvre. Leurs lignes viennent de la carte (couche QGIS `shore_cliff`, exportée avec les canyons et falaises).

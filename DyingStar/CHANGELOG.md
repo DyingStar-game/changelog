@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-dev.202612181005] - 2026-12-18
+
 ### Added
 
 - **PlanetTech**: Shore cliffs: the terrain, the fine mesh, the wall and its server collision for cliffs along the corundum plateaus' shores of Tarsis 3, with rock slabs up to the lip. Their lines come from the map (QGIS layer `shore_cliff`, exported with the canyons and cliffs).

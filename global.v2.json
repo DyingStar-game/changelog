@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T09:35:03.903777+00:00",
+  "generated_at": "2026-12-18T10:29:00.654925+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,213 +103,224 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Shore cliffs: the terrain, the fine mesh, the wall and its server collision for cliffs along the corundum plateaus' shores of Tarsis 3, with rock slabs up to the lip. Their lines come from the map (QGIS layer `shore_cliff`, exported with the canyons and cliffs)."
-            },
-            {
-              "type": "added",
-              "area": "ui",
-              "text": "At the first launch and after an update, the game compiles its shaders before the menu, showing how many are done. This takes a few minutes and can be skipped."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Cliffs on the Dying Mountain massifs: ten rock pieces (bands, spurs and overhangs) laid against their steepest walls."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Nova: a scatter layer can be given a minimum slope, to lay pieces of cliff on a massif's walls."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Much shorter freezes between the main menu and the arrival intro: the planet is prepared in the background while the menu shows."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "The arrival intro's trip is smoother: volcanoes too far away to be seen or heard no longer slow the game down."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "New faces aboard the shuttle of the arrival intro: most of the passengers have been replaced."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "The arrival intro starts sooner after entering the universe, above all from the second launch on. The terrain cache is rebuilt once after this update."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "The arrival intro starts sooner after entering the universe the first time, with fewer freezes on processors with four threads."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "The arrival intro freezes less on processors with few cores, above all the first time it is played."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "The rock of the Dying Mountain massifs is more varied and realistic: broken faces and blocks, ledges, cracks with real depth and shadows, and a palette for each massif."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "The \"Ground quality\" option on Medium now also lightens the rock of the massifs."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Scatter no longer floats in front of a shore cliff's wall."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "The village siren no longer sounds for days on end: it only warns of dust walls."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "On computers with few processor cores, the game could freeze for good at the end of the arrival intro."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "On a first visit, some mountain massifs could stay incomplete when their data arrived late."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Some of the planet's terrain seen from orbit was computed again at every launch instead of being kept in the cache."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "On processors with few cores, the game could freeze for good during the arrival intro."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "On processors with four threads, the game could freeze for good while loading or during the arrival intro."
-            },
-            {
-              "type": "security",
-              "area": "social",
-              "text": "The text chat now uses an encrypted connection."
-            }
-          ],
-          "fr": [
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Falaises de rive : le terrain, le maillage fin, la paroi et sa collision serveur pour des falaises le long des rives des plateaux de corindon de Tarsis 3, avec des dalles de roche jusqu'à la lèvre. Leurs lignes viennent de la carte (couche QGIS `shore_cliff`, exportée avec les canyons et falaises)."
-            },
-            {
-              "type": "added",
-              "area": "ui",
-              "text": "Au premier lancement et après une mise à jour, le jeu compile ses shaders avant le menu, en affichant combien sont prêts. Cela prend quelques minutes et peut être passé."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Falaises sur les massifs Dying Mountain : dix morceaux de roche (bandes, éperons et surplombs) posés contre leurs parois les plus raides."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Nova : une couche de semis peut avoir une pente minimale, pour poser des morceaux de falaise sur les parois d'un massif."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Des gels bien plus courts entre le menu principal et l'intro d'arrivée : la planète se prépare en arrière-plan pendant que le menu s'affiche."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Le trajet de l'intro d'arrivée est plus fluide : les volcans trop loin pour être vus ou entendus ne ralentissent plus le jeu."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "De nouveaux visages à bord de la navette de l'intro d'arrivée : la plupart des passagers ont été remplacés."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "L'intro d'arrivée démarre plus vite quand on entre dans l'univers, surtout à partir du deuxième lancement. Le cache de terrain est reconstruit une fois après cette mise à jour."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "L'intro d'arrivée démarre plus vite la première fois qu'on entre dans l'univers, avec moins de gels sur les processeurs à quatre threads."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "L'intro d'arrivée se fige moins sur les processeurs qui ont peu de cœurs, surtout la première fois qu'elle est jouée."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "La roche des massifs Dying Mountain est plus variée et plus réaliste : faces et blocs cassés, replats, fissures avec une vraie profondeur et des ombres, et une palette par massif."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "L'option « Qualité du sol » sur Moyen allège aussi la roche des massifs."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Les objets semés ne flottent plus devant la paroi d'une falaise de rive."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "La sirène des villages ne sonne plus pendant des jours : elle n'avertit plus que de l'arrivée d'un mur de poussière."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Sur les ordinateurs avec peu de cœurs de processeur, le jeu pouvait se figer définitivement à la fin de l'intro d'arrivée."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "À la première visite, certains massifs montagneux pouvaient rester incomplets quand leurs données arrivaient tard."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Une partie du terrain de la planète vu depuis l'orbite était recalculée à chaque lancement au lieu d'être gardée en cache."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Sur les processeurs qui ont peu de cœurs, le jeu pouvait se figer définitivement pendant l'intro d'arrivée."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Sur les processeurs à quatre threads, le jeu pouvait se figer définitivement pendant le chargement ou l'intro d'arrivée."
-            },
-            {
-              "type": "security",
-              "area": "social",
-              "text": "Le chat texte passe par une connexion chiffrée."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.1.0-dev.202612181005",
+          "date": "2026-12-18",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Shore cliffs: the terrain, the fine mesh, the wall and its server collision for cliffs along the corundum plateaus' shores of Tarsis 3, with rock slabs up to the lip. Their lines come from the map (QGIS layer `shore_cliff`, exported with the canyons and cliffs)."
+              },
+              {
+                "type": "added",
+                "area": "ui",
+                "text": "At the first launch and after an update, the game compiles its shaders before the menu, showing how many are done. This takes a few minutes and can be skipped."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Cliffs on the Dying Mountain massifs: ten rock pieces (bands, spurs and overhangs) laid against their steepest walls."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Nova: a scatter layer can be given a minimum slope, to lay pieces of cliff on a massif's walls."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Much shorter freezes between the main menu and the arrival intro: the planet is prepared in the background while the menu shows."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "The arrival intro's trip is smoother: volcanoes too far away to be seen or heard no longer slow the game down."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "New faces aboard the shuttle of the arrival intro: most of the passengers have been replaced."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "The arrival intro starts sooner after entering the universe, above all from the second launch on. The terrain cache is rebuilt once after this update."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "The arrival intro starts sooner after entering the universe the first time, with fewer freezes on processors with four threads."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "The arrival intro freezes less on processors with few cores, above all the first time it is played."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "The rock of the Dying Mountain massifs is more varied and realistic: broken faces and blocks, ledges, cracks with real depth and shadows, and a palette for each massif."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "The \"Ground quality\" option on Medium now also lightens the rock of the massifs."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Scatter no longer floats in front of a shore cliff's wall."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "The village siren no longer sounds for days on end: it only warns of dust walls."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "On computers with few processor cores, the game could freeze for good at the end of the arrival intro."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "On a first visit, some mountain massifs could stay incomplete when their data arrived late."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Some of the planet's terrain seen from orbit was computed again at every launch instead of being kept in the cache."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "On processors with few cores, the game could freeze for good during the arrival intro."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "On processors with four threads, the game could freeze for good while loading or during the arrival intro."
+              },
+              {
+                "type": "security",
+                "area": "social",
+                "text": "The text chat now uses an encrypted connection."
+              }
+            ],
+            "fr": [
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Falaises de rive : le terrain, le maillage fin, la paroi et sa collision serveur pour des falaises le long des rives des plateaux de corindon de Tarsis 3, avec des dalles de roche jusqu'à la lèvre. Leurs lignes viennent de la carte (couche QGIS `shore_cliff`, exportée avec les canyons et falaises)."
+              },
+              {
+                "type": "added",
+                "area": "ui",
+                "text": "Au premier lancement et après une mise à jour, le jeu compile ses shaders avant le menu, en affichant combien sont prêts. Cela prend quelques minutes et peut être passé."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Falaises sur les massifs Dying Mountain : dix morceaux de roche (bandes, éperons et surplombs) posés contre leurs parois les plus raides."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Nova : une couche de semis peut avoir une pente minimale, pour poser des morceaux de falaise sur les parois d'un massif."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Des gels bien plus courts entre le menu principal et l'intro d'arrivée : la planète se prépare en arrière-plan pendant que le menu s'affiche."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Le trajet de l'intro d'arrivée est plus fluide : les volcans trop loin pour être vus ou entendus ne ralentissent plus le jeu."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "De nouveaux visages à bord de la navette de l'intro d'arrivée : la plupart des passagers ont été remplacés."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "L'intro d'arrivée démarre plus vite quand on entre dans l'univers, surtout à partir du deuxième lancement. Le cache de terrain est reconstruit une fois après cette mise à jour."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "L'intro d'arrivée démarre plus vite la première fois qu'on entre dans l'univers, avec moins de gels sur les processeurs à quatre threads."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "L'intro d'arrivée se fige moins sur les processeurs qui ont peu de cœurs, surtout la première fois qu'elle est jouée."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "La roche des massifs Dying Mountain est plus variée et plus réaliste : faces et blocs cassés, replats, fissures avec une vraie profondeur et des ombres, et une palette par massif."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "L'option « Qualité du sol » sur Moyen allège aussi la roche des massifs."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Les objets semés ne flottent plus devant la paroi d'une falaise de rive."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "La sirène des villages ne sonne plus pendant des jours : elle n'avertit plus que de l'arrivée d'un mur de poussière."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Sur les ordinateurs avec peu de cœurs de processeur, le jeu pouvait se figer définitivement à la fin de l'intro d'arrivée."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "À la première visite, certains massifs montagneux pouvaient rester incomplets quand leurs données arrivaient tard."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Une partie du terrain de la planète vu depuis l'orbite était recalculée à chaque lancement au lieu d'être gardée en cache."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Sur les processeurs qui ont peu de cœurs, le jeu pouvait se figer définitivement pendant l'intro d'arrivée."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Sur les processeurs à quatre threads, le jeu pouvait se figer définitivement pendant le chargement ou l'intro d'arrivée."
+              },
+              {
+                "type": "security",
+                "area": "social",
+                "text": "Le chat texte passe par une connexion chiffrée."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0-dev.202612152012",
           "date": "2026-12-15",

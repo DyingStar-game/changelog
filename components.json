@@ -46,6 +46,22 @@
       "treasury": { "en": "Treasury and taxes", "fr": "Trésorerie et taxes" }
     }
   },
+  "services/inventory": {
+    "repo": "DyingStar-game/services",
+    "areas": {
+      "items": { "en": "Items", "fr": "Objets" },
+      "corporations": { "en": "Corporation inventories", "fr": "Inventaires de corporation" },
+      "poi": { "en": "Points of interest", "fr": "Points d'intérêt" }
+    }
+  },
+  "services/mission": {
+    "repo": "DyingStar-game/services",
+    "areas": {
+      "missions": { "en": "Missions", "fr": "Missions" },
+      "rewards": { "en": "Rewards", "fr": "Récompenses" },
+      "groups": { "en": "Group missions and events", "fr": "Missions de groupe et événements" }
+    }
+  },
   "services/monitoring": {
     "repo": "DyingStar-game/services",
     "areas": {

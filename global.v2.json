@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T14:39:04.278165+00:00",
+  "generated_at": "2026-12-18T20:55:58.206090+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -108,6 +108,17 @@
         }
       },
       "releases": [
+        {
+          "version": "0.1.0-alpha.1",
+          "date": "2026-12-18",
+          "yanked": false,
+          "dev": false,
+          "url": null,
+          "entries": {
+            "en": [],
+            "fr": []
+          }
+        },
         {
           "version": "0.1.0-dev.202612181005",
           "date": "2026-12-18",

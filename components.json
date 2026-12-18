@@ -114,6 +114,14 @@
       "maintenance": { "en": "Inspections, breakdowns and repairs", "fr": "Inspections, pannes et réparations" }
     }
   },
+  "services/weather": {
+    "repo": "DyingStar-game/services",
+    "areas": {
+      "systems": { "en": "Weather systems: depressions, anticyclones, dust storms, fronts", "fr": "Systèmes météo : dépressions, anticyclones, tempêtes de poussière, fronts" },
+      "atmosphere": { "en": "Atmosphere model", "fr": "Modèle d'atmosphère" },
+      "api": { "en": "Horizon link and map API", "fr": "Liaison Horizon et API de cartes" }
+    }
+  },
   "launcher": {
     "repo": "DyingStar-game/launcher",
     "tag_format": "v{version}",

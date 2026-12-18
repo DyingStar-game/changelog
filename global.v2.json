@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T14:03:22.571579+00:00",
+  "generated_at": "2026-12-18T14:26:09.184788+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -14458,6 +14458,35 @@
           }
         }
       ]
+    },
+    "services/weather": {
+      "repo": "DyingStar-game/services",
+      "areas": {
+        "systems": {
+          "en": "Weather systems: depressions, anticyclones, dust storms, fronts",
+          "fr": "Systèmes météo : dépressions, anticyclones, tempêtes de poussière, fronts"
+        },
+        "atmosphere": {
+          "en": "Atmosphere model",
+          "fr": "Modèle d'atmosphère"
+        },
+        "api": {
+          "en": "Horizon link and map API",
+          "fr": "Liaison Horizon et API de cartes"
+        },
+        "general": {
+          "en": "General",
+          "fr": "Général"
+        }
+      },
+      "unreleased": {
+        "url": null,
+        "entries": {
+          "en": [],
+          "fr": []
+        }
+      },
+      "releases": []
     },
     "launcher": {
       "repo": "DyingStar-game/launcher",

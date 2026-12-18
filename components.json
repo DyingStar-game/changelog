@@ -105,6 +105,15 @@
       "bug-reports": { "en": "Bug reports", "fr": "Rapports de bug" }
     }
   },
+  "services/universesimulator": {
+    "repo": "DyingStar-game/services",
+    "areas": {
+      "supply": { "en": "Supply and transport missions", "fr": "Approvisionnement et missions de transport" },
+      "prices": { "en": "Prices", "fr": "Prix" },
+      "warehouses": { "en": "Warehouses and deliveries", "fr": "Entrepôts et livraisons" },
+      "maintenance": { "en": "Inspections, breakdowns and repairs", "fr": "Inspections, pannes et réparations" }
+    }
+  },
   "launcher": {
     "repo": "DyingStar-game/launcher",
     "tag_format": "v{version}",

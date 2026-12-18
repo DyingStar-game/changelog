@@ -29,6 +29,14 @@
       "connection": { "en": "Connection", "fr": "Connexion" }
     }
   },
+  "services/chatauth": {
+    "repo": "DyingStar-game/services",
+    "areas": {
+      "access": { "en": "Chat access", "fr": "Accès au chat" },
+      "channels": { "en": "Private channels", "fr": "Canaux privés" },
+      "notifications": { "en": "Notifications", "fr": "Notifications" }
+    }
+  },
   "services/monitoring": {
     "repo": "DyingStar-game/services",
     "areas": {

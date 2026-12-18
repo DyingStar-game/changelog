@@ -6,3 +6,5 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
+
+## [0.1.0-alpha.1] - 2026-12-18

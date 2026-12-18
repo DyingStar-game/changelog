@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T13:17:15.828678+00:00",
+  "generated_at": "2026-12-18T13:46:19.625517+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -14413,6 +14413,39 @@
           }
         }
       ]
+    },
+    "services/universesimulator": {
+      "repo": "DyingStar-game/services",
+      "areas": {
+        "supply": {
+          "en": "Supply and transport missions",
+          "fr": "Approvisionnement et missions de transport"
+        },
+        "prices": {
+          "en": "Prices",
+          "fr": "Prix"
+        },
+        "warehouses": {
+          "en": "Warehouses and deliveries",
+          "fr": "Entrepôts et livraisons"
+        },
+        "maintenance": {
+          "en": "Inspections, breakdowns and repairs",
+          "fr": "Inspections, pannes et réparations"
+        },
+        "general": {
+          "en": "General",
+          "fr": "Général"
+        }
+      },
+      "unreleased": {
+        "url": null,
+        "entries": {
+          "en": [],
+          "fr": []
+        }
+      },
+      "releases": []
     },
     "launcher": {
       "repo": "DyingStar-game/launcher",

@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Interface**: Universe is open: installation, sign-in, friends and organisations.
+- **Interface**: Status of the game server, sign-in, game services, voice chat and text chat on the home page.
+
+### Changed
+
+- **Interface**: The launcher opens on Universe the first time, then on the last universe used.
+- **Download and install**: Universe and Universe Testing each have their own game folder; an existing Universe Testing installation is moved with its screenshots and videos.
+- **Interface**: Play stays available during a partial outage.
+
 ## [1.2.0] - 2026-11-28
 
 ### Added

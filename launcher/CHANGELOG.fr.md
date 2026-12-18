@@ -7,6 +7,17 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Added
+
+- **Interface** : Universe est ouvert : installation, connexion, amis et organisations.
+- **Interface** : État du serveur de jeu, de l'authentification, des services de jeu, du chat vocal et du chat texte sur la page d'accueil.
+
+### Changed
+
+- **Interface** : Le launcher s'ouvre sur Universe la première fois, puis sur le dernier univers utilisé.
+- **Téléchargement et installation** : Universe et Universe Testing ont chacun leur dossier de jeu ; une installation existante d'Universe Testing est déplacée avec ses captures et ses vidéos.
+- **Interface** : Jouer reste possible pendant une panne partielle.
+
 ## [1.2.0] - 2026-11-28
 
 ### Added

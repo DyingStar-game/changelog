@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T12:47:01.248280+00:00",
+  "generated_at": "2026-12-18T12:47:12.846372+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -14160,7 +14160,19 @@
           "fr": []
         }
       },
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0-alpha.1",
+          "date": "2026-12-18",
+          "yanked": false,
+          "dev": false,
+          "url": null,
+          "entries": {
+            "en": [],
+            "fr": []
+          }
+        }
+      ]
     },
     "services/monitoring": {
       "repo": "DyingStar-game/services",

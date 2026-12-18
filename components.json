@@ -53,6 +53,16 @@
       "performance": { "en": "Performance", "fr": "Performances" }
     }
   },
+  "services/social": {
+    "repo": "DyingStar-game/services",
+    "areas": {
+      "profile": { "en": "Profile", "fr": "Profil" },
+      "friends": { "en": "Friends", "fr": "Amis" },
+      "organizations": { "en": "Corporations and groups", "fr": "Corporations et groupes" },
+      "reputation": { "en": "Reputation", "fr": "Réputation" },
+      "bug-reports": { "en": "Bug reports", "fr": "Rapports de bug" }
+    }
+  },
   "launcher": {
     "repo": "DyingStar-game/launcher",
     "tag_format": "v{version}",

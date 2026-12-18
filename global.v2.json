@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T00:21:49.879348+00:00",
+  "generated_at": "2026-12-18T07:19:17.076755+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -14130,6 +14130,43 @@
           }
         }
       ]
+    },
+    "services/social": {
+      "repo": "DyingStar-game/services",
+      "areas": {
+        "profile": {
+          "en": "Profile",
+          "fr": "Profil"
+        },
+        "friends": {
+          "en": "Friends",
+          "fr": "Amis"
+        },
+        "organizations": {
+          "en": "Corporations and groups",
+          "fr": "Corporations et groupes"
+        },
+        "reputation": {
+          "en": "Reputation",
+          "fr": "Réputation"
+        },
+        "bug-reports": {
+          "en": "Bug reports",
+          "fr": "Rapports de bug"
+        },
+        "general": {
+          "en": "General",
+          "fr": "Général"
+        }
+      },
+      "unreleased": {
+        "url": null,
+        "entries": {
+          "en": [],
+          "fr": []
+        }
+      },
+      "releases": []
     },
     "launcher": {
       "repo": "DyingStar-game/launcher",

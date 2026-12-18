@@ -35,6 +35,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Performance**: On processors with few cores, the game could freeze for good during the arrival intro.
 - **Performance**: On processors with four threads, the game could freeze for good while loading or during the arrival intro.
 
+### Security
+
+- **Social**: The text chat now uses an encrypted connection.
+
 ## [0.1.0-dev.202612152012] - 2026-12-15
 
 ### Changed

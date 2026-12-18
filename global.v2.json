@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T08:27:02.988395+00:00",
+  "generated_at": "2026-12-18T09:35:03.903777+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -198,6 +198,11 @@
               "type": "fixed",
               "area": "performance",
               "text": "On processors with four threads, the game could freeze for good while loading or during the arrival intro."
+            },
+            {
+              "type": "security",
+              "area": "social",
+              "text": "The text chat now uses an encrypted connection."
             }
           ],
           "fr": [
@@ -295,6 +300,11 @@
               "type": "fixed",
               "area": "performance",
               "text": "Sur les processeurs à quatre threads, le jeu pouvait se figer définitivement pendant le chargement ou l'intro d'arrivée."
+            },
+            {
+              "type": "security",
+              "area": "social",
+              "text": "Le chat texte passe par une connexion chiffrée."
             }
           ]
         }

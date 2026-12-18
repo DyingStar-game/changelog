@@ -35,6 +35,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 - **Performances** : Sur les processeurs qui ont peu de cœurs, le jeu pouvait se figer définitivement pendant l'intro d'arrivée.
 - **Performances** : Sur les processeurs à quatre threads, le jeu pouvait se figer définitivement pendant le chargement ou l'intro d'arrivée.
 
+### Security
+
+- **Social** : Le chat texte passe par une connexion chiffrée.
+
 ## [0.1.0-dev.202612152012] - 2026-12-15
 
 ### Changed

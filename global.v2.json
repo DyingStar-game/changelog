@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T11:59:48.187747+00:00",
+  "generated_at": "2026-12-18T12:32:55.894097+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -14091,6 +14091,64 @@
           }
         }
       ]
+    },
+    "services/inventory": {
+      "repo": "DyingStar-game/services",
+      "areas": {
+        "items": {
+          "en": "Items",
+          "fr": "Objets"
+        },
+        "corporations": {
+          "en": "Corporation inventories",
+          "fr": "Inventaires de corporation"
+        },
+        "poi": {
+          "en": "Points of interest",
+          "fr": "Points d'intérêt"
+        },
+        "general": {
+          "en": "General",
+          "fr": "Général"
+        }
+      },
+      "unreleased": {
+        "url": null,
+        "entries": {
+          "en": [],
+          "fr": []
+        }
+      },
+      "releases": []
+    },
+    "services/mission": {
+      "repo": "DyingStar-game/services",
+      "areas": {
+        "missions": {
+          "en": "Missions",
+          "fr": "Missions"
+        },
+        "rewards": {
+          "en": "Rewards",
+          "fr": "Récompenses"
+        },
+        "groups": {
+          "en": "Group missions and events",
+          "fr": "Missions de groupe et événements"
+        },
+        "general": {
+          "en": "General",
+          "fr": "Général"
+        }
+      },
+      "unreleased": {
+        "url": null,
+        "entries": {
+          "en": [],
+          "fr": []
+        }
+      },
+      "releases": []
     },
     "services/monitoring": {
       "repo": "DyingStar-game/services",

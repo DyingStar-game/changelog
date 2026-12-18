@@ -54,6 +54,15 @@
       "poi": { "en": "Points of interest", "fr": "Points d'intérêt" }
     }
   },
+  "services/market": {
+    "repo": "DyingStar-game/services",
+    "areas": {
+      "orders": { "en": "Buy and sell orders", "fr": "Ordres d'achat et de vente" },
+      "contracts": { "en": "Requests and contracts", "fr": "Demandes et contrats" },
+      "catalog": { "en": "Catalog", "fr": "Catalogue" },
+      "corporations": { "en": "Corporation trading", "fr": "Commerce des corporations" }
+    }
+  },
   "services/mission": {
     "repo": "DyingStar-game/services",
     "areas": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T12:47:12.846372+00:00",
+  "generated_at": "2026-12-18T13:04:58.467532+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -14132,6 +14132,39 @@
           }
         }
       ]
+    },
+    "services/market": {
+      "repo": "DyingStar-game/services",
+      "areas": {
+        "orders": {
+          "en": "Buy and sell orders",
+          "fr": "Ordres d'achat et de vente"
+        },
+        "contracts": {
+          "en": "Requests and contracts",
+          "fr": "Demandes et contrats"
+        },
+        "catalog": {
+          "en": "Catalog",
+          "fr": "Catalogue"
+        },
+        "corporations": {
+          "en": "Corporation trading",
+          "fr": "Commerce des corporations"
+        },
+        "general": {
+          "en": "General",
+          "fr": "Général"
+        }
+      },
+      "unreleased": {
+        "url": null,
+        "entries": {
+          "en": [],
+          "fr": []
+        }
+      },
+      "releases": []
     },
     "services/mission": {
       "repo": "DyingStar-game/services",

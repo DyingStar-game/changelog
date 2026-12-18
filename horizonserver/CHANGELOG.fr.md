@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-alpha.1] - 2026-12-18
+
 ## [0.1.0-dev.202612150904] - 2026-12-15
 
 ### Fixed

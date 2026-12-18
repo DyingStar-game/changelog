@@ -37,6 +37,15 @@
       "notifications": { "en": "Notifications", "fr": "Notifications" }
     }
   },
+  "services/economie": {
+    "repo": "DyingStar-game/services",
+    "areas": {
+      "wallet": { "en": "Wallet", "fr": "Portefeuille" },
+      "transfers": { "en": "Transfers", "fr": "Transferts" },
+      "corporations": { "en": "Corporations", "fr": "Corporations" },
+      "treasury": { "en": "Treasury and taxes", "fr": "Trésorerie et taxes" }
+    }
+  },
   "services/monitoring": {
     "repo": "DyingStar-game/services",
     "areas": {

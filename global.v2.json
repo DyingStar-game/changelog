@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T10:42:41.179424+00:00",
+  "generated_at": "2026-12-18T11:50:04.310350+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -14046,6 +14046,39 @@
           }
         }
       ]
+    },
+    "services/economie": {
+      "repo": "DyingStar-game/services",
+      "areas": {
+        "wallet": {
+          "en": "Wallet",
+          "fr": "Portefeuille"
+        },
+        "transfers": {
+          "en": "Transfers",
+          "fr": "Transferts"
+        },
+        "corporations": {
+          "en": "Corporations",
+          "fr": "Corporations"
+        },
+        "treasury": {
+          "en": "Treasury and taxes",
+          "fr": "Trésorerie et taxes"
+        },
+        "general": {
+          "en": "General",
+          "fr": "Général"
+        }
+      },
+      "unreleased": {
+        "url": null,
+        "entries": {
+          "en": [],
+          "fr": []
+        }
+      },
+      "releases": []
     },
     "services/monitoring": {
       "repo": "DyingStar-game/services",

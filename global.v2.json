@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T23:36:21.533947+00:00",
+  "generated_at": "2026-12-19T23:51:06.179752+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,11 +106,21 @@
           "en": [
             {
               "type": "fixed",
+              "area": "graphics",
+              "text": "The game no longer fills its log with rendering errors while a moon is in view."
+            },
+            {
+              "type": "fixed",
               "area": "vehicles",
               "text": "Other players seated in a vehicle are shown in their seat, no longer sitting beside the door."
             }
           ],
           "fr": [
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Le jeu ne remplit plus son journal d'erreurs de rendu quand une lune est en vue."
+            },
             {
               "type": "fixed",
               "area": "vehicles",

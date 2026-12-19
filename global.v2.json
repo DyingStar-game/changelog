@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T23:10:57.805576+00:00",
+  "generated_at": "2026-12-19T23:36:21.533947+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,8 +103,20 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "Other players seated in a vehicle are shown in their seat, no longer sitting beside the door."
+            }
+          ],
+          "fr": [
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "Les autres joueurs assis dans un véhicule apparaissent sur leur siège, et non plus assis à côté de la portière."
+            }
+          ]
         }
       },
       "releases": [

@@ -7,6 +7,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Fixed
+
+- **Véhicules** : Les autres joueurs assis dans un véhicule apparaissent sur leur siège, et non plus assis à côté de la portière.
+
 ## [0.1.0-alpha.1] - 2026-12-18
 
 ## [0.1.0-dev.202612181005] - 2026-12-18

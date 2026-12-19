@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **Vehicles**: Other players seated in a vehicle are shown in their seat, no longer sitting beside the door.
+
 ## [0.1.0-alpha.1] - 2026-12-18
 
 ## [0.1.0-dev.202612181005] - 2026-12-18

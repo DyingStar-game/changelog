@@ -9,6 +9,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Graphismes** : Le jeu n'écrit plus d'erreurs de rendu dans son journal quand une mine sort de portée ou quand on quitte.
+- **Minage** : Le trou d'une mine reste ouvert quand la mine sort de portée.
 - **Graphismes** : Le jeu ne remplit plus son journal d'erreurs de rendu quand une lune est en vue.
 - **Véhicules** : Les autres joueurs assis dans un véhicule apparaissent sur leur siège, et non plus assis à côté de la portière.
 

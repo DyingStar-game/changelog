@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Graphics**: The game no longer logs rendering errors when a mine goes out of range or when it quits.
+- **Mining**: A mine's hole stays open after the mine goes out of range.
 - **Graphics**: The game no longer fills its log with rendering errors while a moon is in view.
 - **Vehicles**: Other players seated in a vehicle are shown in their seat, no longer sitting beside the door.
 

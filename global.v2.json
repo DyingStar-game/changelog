@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T23:51:06.179752+00:00",
+  "generated_at": "2026-12-19T23:58:28.238849+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -107,6 +107,16 @@
             {
               "type": "fixed",
               "area": "graphics",
+              "text": "The game no longer logs rendering errors when a mine goes out of range or when it quits."
+            },
+            {
+              "type": "fixed",
+              "area": "mining",
+              "text": "A mine's hole stays open after the mine goes out of range."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
               "text": "The game no longer fills its log with rendering errors while a moon is in view."
             },
             {
@@ -116,6 +126,16 @@
             }
           ],
           "fr": [
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Le jeu n'écrit plus d'erreurs de rendu dans son journal quand une mine sort de portée ou quand on quitte."
+            },
+            {
+              "type": "fixed",
+              "area": "mining",
+              "text": "Le trou d'une mine reste ouvert quand la mine sort de portée."
+            },
             {
               "type": "fixed",
               "area": "graphics",

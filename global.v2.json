@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T22:37:10.579335+00:00",
+  "generated_at": "2026-12-20T22:51:29.586707+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -131,6 +131,11 @@
             },
             {
               "type": "fixed",
+              "area": "graphics",
+              "text": "A lamp that appears while your character moves into a building or a vehicle now casts its shadow like the others, within the shadow budget."
+            },
+            {
+              "type": "fixed",
               "area": "planettech",
               "text": "A truck that leaves the road drives back onto it: the road's edge is a gentle ramp instead of a small wall that broke its wheels."
             },
@@ -200,6 +205,11 @@
               "type": "changed",
               "area": "ui",
               "text": "La version preprod et la version publique du jeu gardent désormais leurs réglages, leurs journaux et leurs données téléchargées chacune de leur côté : l'une ne réutilise plus celles de l'autre. Après cette mise à jour, vos réglages repartent une fois de leurs valeurs par défaut."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Une lampe qui apparaît pendant que le personnage entre dans un bâtiment ou un véhicule projette son ombre comme les autres, dans la limite du budget d'ombres."
             },
             {
               "type": "fixed",

@@ -17,6 +17,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Graphismes** : Une lampe qui apparaît pendant que le personnage entre dans un bâtiment ou un véhicule projette son ombre comme les autres, dans la limite du budget d'ombres.
 - **PlanetTech** : Un camion sorti de la route remonte dessus : le bord de la route est une rampe douce au lieu d'une petite marche qui lui cassait les roues.
 - **PlanetTech** : Les routes et les tunnels n'ont plus de fente en travers là où deux morceaux de terrain se rejoignent.
 - **Joueur** : La vue à la première personne est au niveau des yeux du personnage, qu'il soit petit ou grand : elle était trop basse à pied et beaucoup trop basse assis.

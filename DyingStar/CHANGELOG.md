@@ -17,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Graphics**: A lamp that appears while your character moves into a building or a vehicle now casts its shadow like the others, within the shadow budget.
 - **PlanetTech**: A truck that leaves the road drives back onto it: the road's edge is a gentle ramp instead of a small wall that broke its wheels.
 - **PlanetTech**: Roads and tunnels no longer show a crack across them where two pieces of terrain meet.
 - **Player**: The first-person view is at your character's eyes, whether they are short or tall: it was too low on foot and much too low in a seat.

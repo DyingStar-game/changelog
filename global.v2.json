@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T23:58:28.238849+00:00",
+  "generated_at": "2026-12-20T00:24:59.261798+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -105,6 +105,11 @@
         "entries": {
           "en": [
             {
+              "type": "changed",
+              "area": "ui",
+              "text": "The preprod and the release versions of the game now keep their settings, logs and downloaded data apart, so one no longer reuses the other's. After this update, your settings start from their defaults once."
+            },
+            {
               "type": "fixed",
               "area": "graphics",
               "text": "The game no longer logs rendering errors when a mine goes out of range or when it quits."
@@ -126,6 +131,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "changed",
+              "area": "ui",
+              "text": "La version preprod et la version publique du jeu gardent désormais leurs réglages, leurs journaux et leurs données téléchargées chacune de leur côté : l'une ne réutilise plus celles de l'autre. Après cette mise à jour, vos réglages repartent une fois de leurs valeurs par défaut."
+            },
             {
               "type": "fixed",
               "area": "graphics",

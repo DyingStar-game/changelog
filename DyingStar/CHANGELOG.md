@@ -13,6 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **PlanetTech**: A truck that leaves the road drives back onto it: the road's edge is a gentle ramp instead of a small wall that broke its wheels.
+- **PlanetTech**: Roads and tunnels no longer show a crack across them where two pieces of terrain meet.
 - **Player**: The first-person view is at your character's eyes, whether they are short or tall: it was too low on foot and much too low in a seat.
 - **Player**: Getting out of bed, the view rises with your character instead of staying on the floor.
 - **Player**: Looking down, at a wall or to the side in a seat, you no longer see inside your own collar.

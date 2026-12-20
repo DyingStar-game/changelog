@@ -13,6 +13,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **PlanetTech** : Un camion sorti de la route remonte dessus : le bord de la route est une rampe douce au lieu d'une petite marche qui lui cassait les roues.
+- **PlanetTech** : Les routes et les tunnels n'ont plus de fente en travers là où deux morceaux de terrain se rejoignent.
 - **Joueur** : La vue à la première personne est au niveau des yeux du personnage, qu'il soit petit ou grand : elle était trop basse à pied et beaucoup trop basse assis.
 - **Joueur** : En sortant du lit, la vue se lève avec le personnage au lieu de rester au sol.
 - **Joueur** : En regardant vers le bas, contre un mur ou sur le côté une fois assis, on ne voit plus l'intérieur de son propre col.

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T10:18:23.017930+00:00",
+  "generated_at": "2026-12-20T11:06:27.776631+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -111,6 +111,16 @@
             },
             {
               "type": "fixed",
+              "area": "planettech",
+              "text": "A truck that leaves the road drives back onto it: the road's edge is a gentle ramp instead of a small wall that broke its wheels."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Roads and tunnels no longer show a crack across them where two pieces of terrain meet."
+            },
+            {
+              "type": "fixed",
               "area": "player",
               "text": "The first-person view is at your character's eyes, whether they are short or tall: it was too low on foot and much too low in a seat."
             },
@@ -150,6 +160,16 @@
               "type": "changed",
               "area": "ui",
               "text": "La version preprod et la version publique du jeu gardent désormais leurs réglages, leurs journaux et leurs données téléchargées chacune de leur côté : l'une ne réutilise plus celles de l'autre. Après cette mise à jour, vos réglages repartent une fois de leurs valeurs par défaut."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Un camion sorti de la route remonte dessus : le bord de la route est une rampe douce au lieu d'une petite marche qui lui cassait les roues."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Les routes et les tunnels n'ont plus de fente en travers là où deux morceaux de terrain se rejoignent."
             },
             {
               "type": "fixed",

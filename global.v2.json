@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T11:06:27.776631+00:00",
+  "generated_at": "2026-12-20T22:33:57.418021+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,16 @@
           "en": [
             {
               "type": "changed",
+              "area": "performance",
+              "text": "The game spends less time on collision checks around other players, parked vehicles and tools put away."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "A vehicle appearing near you no longer causes a short freeze while its doors are prepared."
+            },
+            {
+              "type": "changed",
               "area": "ui",
               "text": "The preprod and the release versions of the game now keep their settings, logs and downloaded data apart, so one no longer reuses the other's. After this update, your settings start from their defaults once."
             },
@@ -156,6 +166,16 @@
             }
           ],
           "fr": [
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Le jeu passe moins de temps en tests de collision autour des autres joueurs, des véhicules garés et des outils rangés."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Un véhicule qui apparaît près de vous ne provoque plus de petit gel pendant la préparation de ses portières."
+            },
             {
               "type": "changed",
               "area": "ui",

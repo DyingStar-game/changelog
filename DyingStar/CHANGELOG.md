@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: Mountain massifs cost less to draw when you fly over them or come near, and less work to build when you arrive, with crests a little less jagged from afar.
 - **Performance**: The game runs faster indoors and in the first minute after arriving: the sky, the faces and the weather shelter of buildings do less work every frame.
 - **Performance**: Arriving in a village causes a shorter freeze while the game works out where the buildings shelter from the weather.
 - **Performance**: The game spends less time on collision checks around other players, parked vehicles and tools put away.

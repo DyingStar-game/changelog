@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T22:51:29.586707+00:00",
+  "generated_at": "2026-12-20T23:18:52.991348+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -107,6 +107,11 @@
             {
               "type": "changed",
               "area": "performance",
+              "text": "Mountain massifs cost less to draw when you fly over them or come near, and less work to build when you arrive, with crests a little less jagged from afar."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
               "text": "The game runs faster indoors and in the first minute after arriving: the sky, the faces and the weather shelter of buildings do less work every frame."
             },
             {
@@ -181,6 +186,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Les massifs montagneux coûtent moins à afficher quand on les survole ou qu'on s'en approche, et moins de travail à construire à l'arrivée, avec des crêtes un peu moins dentelées de loin."
+            },
             {
               "type": "changed",
               "area": "performance",

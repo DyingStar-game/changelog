@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: The game runs faster indoors and in the first minute after arriving: the sky, the faces and the weather shelter of buildings do less work every frame.
+- **Performance**: Arriving in a village causes a shorter freeze while the game works out where the buildings shelter from the weather.
 - **Performance**: The game spends less time on collision checks around other players, parked vehicles and tools put away.
 - **Performance**: A vehicle appearing near you no longer causes a short freeze while its doors are prepared.
 - **Interface**: The preprod and the release versions of the game now keep their settings, logs and downloaded data apart, so one no longer reuses the other's. After this update, your settings start from their defaults once.

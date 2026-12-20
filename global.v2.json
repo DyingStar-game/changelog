@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T22:33:57.418021+00:00",
+  "generated_at": "2026-12-20T22:37:10.579335+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -107,6 +107,16 @@
             {
               "type": "changed",
               "area": "performance",
+              "text": "The game runs faster indoors and in the first minute after arriving: the sky, the faces and the weather shelter of buildings do less work every frame."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Arriving in a village causes a shorter freeze while the game works out where the buildings shelter from the weather."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
               "text": "The game spends less time on collision checks around other players, parked vehicles and tools put away."
             },
             {
@@ -166,6 +176,16 @@
             }
           ],
           "fr": [
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Le jeu tourne plus vite en intérieur et dans la première minute après l'arrivée : le ciel, les visages et l'abri des bâtiments contre la météo travaillent moins à chaque image."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "L'arrivée dans un village provoque un gel plus court pendant que le jeu calcule où les bâtiments abritent de la météo."
+            },
             {
               "type": "changed",
               "area": "performance",

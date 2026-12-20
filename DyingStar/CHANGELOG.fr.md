@@ -9,6 +9,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : Le jeu tourne plus vite en intérieur et dans la première minute après l'arrivée : le ciel, les visages et l'abri des bâtiments contre la météo travaillent moins à chaque image.
+- **Performances** : L'arrivée dans un village provoque un gel plus court pendant que le jeu calcule où les bâtiments abritent de la météo.
 - **Performances** : Le jeu passe moins de temps en tests de collision autour des autres joueurs, des véhicules garés et des outils rangés.
 - **Performances** : Un véhicule qui apparaît près de vous ne provoque plus de petit gel pendant la préparation de ses portières.
 - **Interface** : La version preprod et la version publique du jeu gardent désormais leurs réglages, leurs journaux et leurs données téléchargées chacune de leur côté : l'une ne réutilise plus celles de l'autre. Après cette mise à jour, vos réglages repartent une fois de leurs valeurs par défaut.

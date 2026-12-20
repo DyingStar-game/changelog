@@ -13,6 +13,9 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Joueur** : La vue à la première personne est au niveau des yeux du personnage, qu'il soit petit ou grand : elle était trop basse à pied et beaucoup trop basse assis.
+- **Joueur** : En sortant du lit, la vue se lève avec le personnage au lieu de rester au sol.
+- **Joueur** : En regardant vers le bas, contre un mur ou sur le côté une fois assis, on ne voit plus l'intérieur de son propre col.
 - **Graphismes** : Le jeu n'écrit plus d'erreurs de rendu dans son journal quand une mine sort de portée ou quand on quitte.
 - **Minage** : Le trou d'une mine reste ouvert quand la mine sort de portée.
 - **Graphismes** : Le jeu ne remplit plus son journal d'erreurs de rendu quand une lune est en vue.

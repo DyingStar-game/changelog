@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T00:24:59.261798+00:00",
+  "generated_at": "2026-12-20T10:18:23.017930+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -111,6 +111,21 @@
             },
             {
               "type": "fixed",
+              "area": "player",
+              "text": "The first-person view is at your character's eyes, whether they are short or tall: it was too low on foot and much too low in a seat."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Getting out of bed, the view rises with your character instead of staying on the floor."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Looking down, at a wall or to the side in a seat, you no longer see inside your own collar."
+            },
+            {
+              "type": "fixed",
               "area": "graphics",
               "text": "The game no longer logs rendering errors when a mine goes out of range or when it quits."
             },
@@ -135,6 +150,21 @@
               "type": "changed",
               "area": "ui",
               "text": "La version preprod et la version publique du jeu gardent désormais leurs réglages, leurs journaux et leurs données téléchargées chacune de leur côté : l'une ne réutilise plus celles de l'autre. Après cette mise à jour, vos réglages repartent une fois de leurs valeurs par défaut."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "La vue à la première personne est au niveau des yeux du personnage, qu'il soit petit ou grand : elle était trop basse à pied et beaucoup trop basse assis."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "En sortant du lit, la vue se lève avec le personnage au lieu de rester au sol."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "En regardant vers le bas, contre un mur ou sur le côté une fois assis, on ne voit plus l'intérieur de son propre col."
             },
             {
               "type": "fixed",

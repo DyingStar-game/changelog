@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T08:48:07.168237+00:00",
+  "generated_at": "2026-12-21T08:48:26.568256+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -104,6 +104,11 @@
         "url": null,
         "entries": {
           "en": [
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "The haze laid over smoke, dust walls and hair costs less processor time each frame."
+            },
             {
               "type": "changed",
               "area": "performance",
@@ -211,6 +216,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Le voile d'air posé sur la fumée, les murs de poussière et les cheveux coûte moins de temps processeur à chaque image."
+            },
             {
               "type": "changed",
               "area": "performance",

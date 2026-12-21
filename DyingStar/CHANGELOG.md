@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: Far bridges and village fences no longer weigh on collision checks around you.
 - **Performance**: Mountain massifs cost less to draw when you fly over them or come near, and less work to build when you arrive, with crests a little less jagged from afar.
 - **Performance**: The game runs faster indoors and in the first minute after arriving: the sky, the faces and the weather shelter of buildings do less work every frame.
 - **Performance**: Arriving in a village causes a shorter freeze while the game works out where the buildings shelter from the weather.
@@ -18,6 +19,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Performance**: Driving across a bridge no longer freezes the truck for a few seconds when a mining field appears nearby.
+- **Performance**: The short freeze in the middle of a bridge, once per session, is gone.
 - **Graphics**: A lamp that appears while your character moves into a building or a vehicle now casts its shadow like the others, within the shadow budget.
 - **PlanetTech**: A truck that leaves the road drives back onto it: the road's edge is a gentle ramp instead of a small wall that broke its wheels.
 - **PlanetTech**: Roads and tunnels no longer show a crack across them where two pieces of terrain meet.

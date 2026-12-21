@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T23:18:52.991348+00:00",
+  "generated_at": "2026-12-21T06:48:09.875644+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -107,6 +107,11 @@
             {
               "type": "changed",
               "area": "performance",
+              "text": "Far bridges and village fences no longer weigh on collision checks around you."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
               "text": "Mountain massifs cost less to draw when you fly over them or come near, and less work to build when you arrive, with crests a little less jagged from afar."
             },
             {
@@ -133,6 +138,16 @@
               "type": "changed",
               "area": "ui",
               "text": "The preprod and the release versions of the game now keep their settings, logs and downloaded data apart, so one no longer reuses the other's. After this update, your settings start from their defaults once."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "Driving across a bridge no longer freezes the truck for a few seconds when a mining field appears nearby."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "The short freeze in the middle of a bridge, once per session, is gone."
             },
             {
               "type": "fixed",
@@ -189,6 +204,11 @@
             {
               "type": "changed",
               "area": "performance",
+              "text": "Les ponts et clôtures de village éloignés ne pèsent plus sur les tests de collision autour de vous."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
               "text": "Les massifs montagneux coûtent moins à afficher quand on les survole ou qu'on s'en approche, et moins de travail à construire à l'arrivée, avec des crêtes un peu moins dentelées de loin."
             },
             {
@@ -215,6 +235,16 @@
               "type": "changed",
               "area": "ui",
               "text": "La version preprod et la version publique du jeu gardent désormais leurs réglages, leurs journaux et leurs données téléchargées chacune de leur côté : l'une ne réutilise plus celles de l'autre. Après cette mise à jour, vos réglages repartent une fois de leurs valeurs par défaut."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "Traverser un pont ne fige plus le camion quelques secondes quand un gisement minier apparaît à proximité."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "Le petit gel au milieu d'un pont, une fois par session, a disparu."
             },
             {
               "type": "fixed",

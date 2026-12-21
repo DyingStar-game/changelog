@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : Les ponts et clôtures de village éloignés ne pèsent plus sur les tests de collision autour de vous.
 - **Performances** : Les massifs montagneux coûtent moins à afficher quand on les survole ou qu'on s'en approche, et moins de travail à construire à l'arrivée, avec des crêtes un peu moins dentelées de loin.
 - **Performances** : Le jeu tourne plus vite en intérieur et dans la première minute après l'arrivée : le ciel, les visages et l'abri des bâtiments contre la météo travaillent moins à chaque image.
 - **Performances** : L'arrivée dans un village provoque un gel plus court pendant que le jeu calcule où les bâtiments abritent de la météo.
@@ -18,6 +19,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Performances** : Traverser un pont ne fige plus le camion quelques secondes quand un gisement minier apparaît à proximité.
+- **Performances** : Le petit gel au milieu d'un pont, une fois par session, a disparu.
 - **Graphismes** : Une lampe qui apparaît pendant que le personnage entre dans un bâtiment ou un véhicule projette son ombre comme les autres, dans la limite du budget d'ombres.
 - **PlanetTech** : Un camion sorti de la route remonte dessus : le bord de la route est une rampe douce au lieu d'une petite marche qui lui cassait les roues.
 - **PlanetTech** : Les routes et les tunnels n'ont plus de fente en travers là où deux morceaux de terrain se rejoignent.

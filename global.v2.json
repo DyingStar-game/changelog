@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T06:48:09.875644+00:00",
+  "generated_at": "2026-12-21T07:29:32.698904+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -107,6 +107,11 @@
             {
               "type": "changed",
               "area": "performance",
+              "text": "The planet's ground costs less to draw when you are on foot, with the same look."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
               "text": "Far bridges and village fences no longer weigh on collision checks around you."
             },
             {
@@ -201,6 +206,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Le sol de la planète coûte moins à afficher quand on est à pied, sans changement d'aspect."
+            },
             {
               "type": "changed",
               "area": "performance",

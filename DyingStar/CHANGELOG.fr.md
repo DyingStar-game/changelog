@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : Le sol de la planète coûte moins à afficher quand on est à pied, sans changement d'aspect.
 - **Performances** : Les ponts et clôtures de village éloignés ne pèsent plus sur les tests de collision autour de vous.
 - **Performances** : Les massifs montagneux coûtent moins à afficher quand on les survole ou qu'on s'en approche, et moins de travail à construire à l'arrivée, avec des crêtes un peu moins dentelées de loin.
 - **Performances** : Le jeu tourne plus vite en intérieur et dans la première minute après l'arrivée : le ciel, les visages et l'abri des bâtiments contre la météo travaillent moins à chaque image.

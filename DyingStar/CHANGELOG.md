@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: A mirror no longer reflects through walls: only the mirror of the home you are in does, which saves a second drawing of the scene near other homes.
 - **Performance**: The planet's ground costs less to draw when you are on foot, with the same look.
 - **Performance**: Far bridges and village fences no longer weigh on collision checks around you.
 - **Performance**: Mountain massifs cost less to draw when you fly over them or come near, and less work to build when you arrive, with crests a little less jagged from afar.

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T07:29:32.698904+00:00",
+  "generated_at": "2026-12-21T08:48:07.168237+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -107,6 +107,11 @@
             {
               "type": "changed",
               "area": "performance",
+              "text": "A mirror no longer reflects through walls: only the mirror of the home you are in does, which saves a second drawing of the scene near other homes."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
               "text": "The planet's ground costs less to draw when you are on foot, with the same look."
             },
             {
@@ -206,6 +211,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Un miroir ne reflète plus à travers les murs : seul celui du logement où l'on se trouve le fait, ce qui évite un second dessin de la scène près des autres logements."
+            },
             {
               "type": "changed",
               "area": "performance",

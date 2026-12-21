@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : Un miroir ne reflète plus à travers les murs : seul celui du logement où l'on se trouve le fait, ce qui évite un second dessin de la scène près des autres logements.
 - **Performances** : Le sol de la planète coûte moins à afficher quand on est à pied, sans changement d'aspect.
 - **Performances** : Les ponts et clôtures de village éloignés ne pèsent plus sur les tests de collision autour de vous.
 - **Performances** : Les massifs montagneux coûtent moins à afficher quand on les survole ou qu'on s'en approche, et moins de travail à construire à l'arrivée, avec des crêtes un peu moins dentelées de loin.

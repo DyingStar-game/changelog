@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T18:49:14.213429+00:00",
+  "generated_at": "2026-12-21T19:38:57.762311+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -104,6 +104,11 @@
         "url": null,
         "entries": {
           "en": [
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Characters seen from afar cost less to draw: more frames per second in a crowd."
+            },
             {
               "type": "changed",
               "area": "performance",
@@ -221,6 +226,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Les personnages vus de loin coûtent moins cher à dessiner : plus d'images par seconde dans une foule."
+            },
             {
               "type": "changed",
               "area": "performance",

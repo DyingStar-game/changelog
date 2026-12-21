@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : Les personnages vus de loin coûtent moins cher à dessiner : plus d'images par seconde dans une foule.
 - **Performances** : Le voile d'air posé sur la fumée, les murs de poussière et les cheveux coûte moins de temps processeur à chaque image.
 - **Performances** : Un miroir ne reflète plus à travers les murs : seul celui du logement où l'on se trouve le fait, ce qui évite un second dessin de la scène près des autres logements.
 - **Performances** : Le sol de la planète coûte moins à afficher quand on est à pied, sans changement d'aspect.

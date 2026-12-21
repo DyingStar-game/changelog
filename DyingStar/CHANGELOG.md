@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: Characters seen from afar cost less to draw: more frames per second in a crowd.
 - **Performance**: The haze laid over smoke, dust walls and hair costs less processor time each frame.
 - **Performance**: A mirror no longer reflects through walls: only the mirror of the home you are in does, which saves a second drawing of the scene near other homes.
 - **Performance**: The planet's ground costs less to draw when you are on foot, with the same look.

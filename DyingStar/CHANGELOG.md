@@ -22,6 +22,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **PlanetTech**: The rock of the Dying Mountain massifs no longer slides and stretches underfoot when walking, and is sharper up close.
 - **Performance**: Driving across a bridge no longer freezes the truck for a few seconds when a mining field appears nearby.
 - **Performance**: The short freeze in the middle of a bridge, once per session, is gone.
 - **Graphics**: A lamp that appears while your character moves into a building or a vehicle now casts its shadow like the others, within the shadow budget.

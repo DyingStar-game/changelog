@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T08:48:26.568256+00:00",
+  "generated_at": "2026-12-21T18:49:14.213429+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -156,6 +156,11 @@
             },
             {
               "type": "fixed",
+              "area": "planettech",
+              "text": "The rock of the Dying Mountain massifs no longer slides and stretches underfoot when walking, and is sharper up close."
+            },
+            {
+              "type": "fixed",
               "area": "performance",
               "text": "Driving across a bridge no longer freezes the truck for a few seconds when a mining field appears nearby."
             },
@@ -265,6 +270,11 @@
               "type": "changed",
               "area": "ui",
               "text": "La version preprod et la version publique du jeu gardent désormais leurs réglages, leurs journaux et leurs données téléchargées chacune de leur côté : l'une ne réutilise plus celles de l'autre. Après cette mise à jour, vos réglages repartent une fois de leurs valeurs par défaut."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "La roche des massifs Dying Mountain ne glisse plus et ne s'étire plus sous les pieds quand on marche, et elle est plus nette de près."
             },
             {
               "type": "fixed",

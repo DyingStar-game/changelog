@@ -22,6 +22,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **PlanetTech** : La roche des massifs Dying Mountain ne glisse plus et ne s'étire plus sous les pieds quand on marche, et elle est plus nette de près.
 - **Performances** : Traverser un pont ne fige plus le camion quelques secondes quand un gisement minier apparaît à proximité.
 - **Performances** : Le petit gel au milieu d'un pont, une fois par session, a disparu.
 - **Graphismes** : Une lampe qui apparaît pendant que le personnage entre dans un bâtiment ou un véhicule projette son ombre comme les autres, dans la limite du budget d'ombres.

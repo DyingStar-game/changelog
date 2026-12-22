@@ -7,6 +7,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Fixed
+
+- **Social** : Le chat texte et les notifications se reconnectent tout seuls après une coupure, au lieu de rester muets jusqu'au redémarrage du jeu.
+
 ## [0.1.0-alpha.2] - 2026-12-22
 
 ## [0.1.0-dev.202612221207] - 2026-12-22

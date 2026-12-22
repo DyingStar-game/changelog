@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : La lumière du ciel et du soleil demande moins de temps processeur, pour une image identique.
 - **Performances** : Le réveil chez soi n'attend plus les meubles des immeubles voisins : l'écran de chargement est plus court.
 - **Performances** : Les personnages vus de loin coûtent moins cher à dessiner : plus d'images par seconde dans une foule.
 - **Performances** : Le voile d'air posé sur la fumée, les murs de poussière et les cheveux coûte moins de temps processeur à chaque image.

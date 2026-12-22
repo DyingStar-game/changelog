@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: The light of the sky and the sun takes less processor time, with the same picture.
 - **Performance**: Waking up at home no longer waits for the furniture of the neighbouring buildings: the loading screen is shorter.
 - **Performance**: Characters seen from afar cost less to draw: more frames per second in a crowd.
 - **Performance**: The haze laid over smoke, dust walls and hair costs less processor time each frame.

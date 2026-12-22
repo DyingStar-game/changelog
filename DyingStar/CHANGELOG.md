@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: Dispensers at rest and the placement marker of carried crates take less processor time.
 - **Performance**: Moving over open ground takes less processor time: distant terrain is no longer searched for rocks to draw.
 - **Performance**: The light of the sky and the sun takes less processor time, with the same picture.
 - **Performance**: Waking up at home no longer waits for the furniture of the neighbouring buildings: the loading screen is shorter.

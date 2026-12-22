@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T12:04:45.604455+00:00",
+  "generated_at": "2026-12-22T12:05:11.807759+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -104,6 +104,11 @@
         "url": null,
         "entries": {
           "en": [
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Dispensers at rest and the placement marker of carried crates take less processor time."
+            },
             {
               "type": "changed",
               "area": "performance",
@@ -246,6 +251,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Les distributeurs au repos et le repère de pose des caisses portées demandent moins de temps processeur."
+            },
             {
               "type": "changed",
               "area": "performance",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T12:05:11.807759+00:00",
+  "generated_at": "2026-12-22T12:06:01.557067+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -182,6 +182,11 @@
             {
               "type": "fixed",
               "area": "performance",
+              "text": "Pressing F10 by mistake no longer freezes the game for half a minute."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
               "text": "The game no longer freezes while entering the world on computers with few processor cores."
             },
             {
@@ -325,6 +330,11 @@
               "type": "changed",
               "area": "ui",
               "text": "La version preprod et la version publique du jeu gardent désormais leurs réglages, leurs journaux et leurs données téléchargées chacune de leur côté : l'une ne réutilise plus celles de l'autre. Après cette mise à jour, vos réglages repartent une fois de leurs valeurs par défaut."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "Appuyer sur F10 par erreur ne fige plus le jeu pendant une demi-minute."
             },
             {
               "type": "fixed",

@@ -27,6 +27,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Performances** : Appuyer sur F10 par erreur ne fige plus le jeu pendant une demi-minute.
 - **Performances** : Le jeu ne se fige plus à l'entrée dans le monde sur les ordinateurs dont le processeur a peu de cœurs.
 - **PlanetTech** : La roche des massifs Dying Mountain ne glisse plus et ne s'étire plus sous les pieds quand on marche, et elle est plus nette de près.
 - **Performances** : Traverser un pont ne fige plus le camion quelques secondes quand un gisement minier apparaît à proximité.

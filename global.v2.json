@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T12:06:59.035348+00:00",
+  "generated_at": "2026-12-22T12:15:01.487779+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -13092,23 +13092,34 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "fixed",
-              "area": "connection",
-              "text": "A player who stops moving is no longer shown by the others at a position they had already left."
-            }
-          ],
-          "fr": [
-            {
-              "type": "fixed",
-              "area": "connection",
-              "text": "Un joueur qui s'arrête n'est plus affiché chez les autres à un endroit qu'il avait déjà quitté."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.1.0-dev.202612221207",
+          "date": "2026-12-22",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "fixed",
+                "area": "connection",
+                "text": "A player who stops moving is no longer shown by the others at a position they had already left."
+              }
+            ],
+            "fr": [
+              {
+                "type": "fixed",
+                "area": "connection",
+                "text": "Un joueur qui s'arrête n'est plus affiché chez les autres à un endroit qu'il avait déjà quitté."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0-alpha.1",
           "date": "2026-12-18",

@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-dev.202612221207] - 2026-12-22
+
 ### Fixed
 
 - **Connection**: A player who stops moving is no longer shown by the others at a position they had already left.

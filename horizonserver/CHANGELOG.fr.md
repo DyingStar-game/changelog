@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202612221207] - 2026-12-22
+
 ### Fixed
 
 - **Connexion** : Un joueur qui s'arrête n'est plus affiché chez les autres à un endroit qu'il avait déjà quitté.

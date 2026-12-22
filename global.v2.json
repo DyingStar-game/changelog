@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T12:15:01.487779+00:00",
+  "generated_at": "2026-12-22T12:34:44.896591+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,333 +103,344 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "added",
-              "area": "graphics",
-              "text": "New graphics option for skin translucency. Turned off, the game needs about 2.6 GB less memory (RAM), for slightly less soft faces up close. It is off in the Low and Medium presets: if you already use one of them, select it again, then restart the game."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "New graphics option for the refresh rate of the truck's mirrors and reversing camera, from 1 to 30 images per second: lower gives more frames per second in and around trucks."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Dispensers at rest and the placement marker of carried crates take less processor time."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Moving over open ground takes less processor time: distant terrain is no longer searched for rocks to draw."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "The light of the sky and the sun takes less processor time, with the same picture."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Waking up at home no longer waits for the furniture of the neighbouring buildings: the loading screen is shorter."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Characters seen from afar cost less to draw: more frames per second in a crowd."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "The haze laid over smoke, dust walls and hair costs less processor time each frame."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "A mirror no longer reflects through walls: only the mirror of the home you are in does, which saves a second drawing of the scene near other homes."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "The planet's ground costs less to draw when you are on foot, with the same look."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Far bridges and village fences no longer weigh on collision checks around you."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Mountain massifs cost less to draw when you fly over them or come near, and less work to build when you arrive, with crests a little less jagged from afar."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "The game runs faster indoors and in the first minute after arriving: the sky, the faces and the weather shelter of buildings do less work every frame."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Arriving in a village causes a shorter freeze while the game works out where the buildings shelter from the weather."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "The game spends less time on collision checks around other players, parked vehicles and tools put away."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "A vehicle appearing near you no longer causes a short freeze while its doors are prepared."
-            },
-            {
-              "type": "changed",
-              "area": "ui",
-              "text": "The preprod and the release versions of the game now keep their settings, logs and downloaded data apart, so one no longer reuses the other's. After this update, your settings start from their defaults once."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Pressing F10 by mistake no longer freezes the game for half a minute."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "The game no longer freezes while entering the world on computers with few processor cores."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "The rock of the Dying Mountain massifs no longer slides and stretches underfoot when walking, and is sharper up close."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Driving across a bridge no longer freezes the truck for a few seconds when a mining field appears nearby."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "The short freeze in the middle of a bridge, once per session, is gone."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "A lamp that appears while your character moves into a building or a vehicle now casts its shadow like the others, within the shadow budget."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "A truck that leaves the road drives back onto it: the road's edge is a gentle ramp instead of a small wall that broke its wheels."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Roads and tunnels no longer show a crack across them where two pieces of terrain meet."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "The first-person view is at your character's eyes, whether they are short or tall: it was too low on foot and much too low in a seat."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Getting out of bed, the view rises with your character instead of staying on the floor."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Looking down, at a wall or to the side in a seat, you no longer see inside your own collar."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "The game no longer logs rendering errors when a mine goes out of range or when it quits."
-            },
-            {
-              "type": "fixed",
-              "area": "mining",
-              "text": "A mine's hole stays open after the mine goes out of range."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "The game no longer fills its log with rendering errors while a moon is in view."
-            },
-            {
-              "type": "fixed",
-              "area": "vehicles",
-              "text": "Other players seated in a vehicle are shown in their seat, no longer sitting beside the door."
-            }
-          ],
-          "fr": [
-            {
-              "type": "added",
-              "area": "graphics",
-              "text": "Nouvelle option graphique pour la translucidité de la peau. Désactivée, le jeu demande environ 2,6 Go de mémoire (RAM) en moins, pour des visages un peu moins doux de près. Elle est coupée dans les préréglages Bas et Moyen : si tu utilises déjà l'un d'eux, sélectionne-le à nouveau, puis relance le jeu."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "Nouvelle option graphique pour la cadence des rétroviseurs et de la caméra de recul du camion, de 1 à 30 images par seconde : plus bas, le jeu est plus fluide dans les camions et à proximité."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Les distributeurs au repos et le repère de pose des caisses portées demandent moins de temps processeur."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Se déplacer en terrain ouvert demande moins de temps processeur : le terrain lointain n'est plus examiné à la recherche de rochers à afficher."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "La lumière du ciel et du soleil demande moins de temps processeur, pour une image identique."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Le réveil chez soi n'attend plus les meubles des immeubles voisins : l'écran de chargement est plus court."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Les personnages vus de loin coûtent moins cher à dessiner : plus d'images par seconde dans une foule."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Le voile d'air posé sur la fumée, les murs de poussière et les cheveux coûte moins de temps processeur à chaque image."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Un miroir ne reflète plus à travers les murs : seul celui du logement où l'on se trouve le fait, ce qui évite un second dessin de la scène près des autres logements."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Le sol de la planète coûte moins à afficher quand on est à pied, sans changement d'aspect."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Les ponts et clôtures de village éloignés ne pèsent plus sur les tests de collision autour de vous."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Les massifs montagneux coûtent moins à afficher quand on les survole ou qu'on s'en approche, et moins de travail à construire à l'arrivée, avec des crêtes un peu moins dentelées de loin."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Le jeu tourne plus vite en intérieur et dans la première minute après l'arrivée : le ciel, les visages et l'abri des bâtiments contre la météo travaillent moins à chaque image."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "L'arrivée dans un village provoque un gel plus court pendant que le jeu calcule où les bâtiments abritent de la météo."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Le jeu passe moins de temps en tests de collision autour des autres joueurs, des véhicules garés et des outils rangés."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Un véhicule qui apparaît près de vous ne provoque plus de petit gel pendant la préparation de ses portières."
-            },
-            {
-              "type": "changed",
-              "area": "ui",
-              "text": "La version preprod et la version publique du jeu gardent désormais leurs réglages, leurs journaux et leurs données téléchargées chacune de leur côté : l'une ne réutilise plus celles de l'autre. Après cette mise à jour, vos réglages repartent une fois de leurs valeurs par défaut."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Appuyer sur F10 par erreur ne fige plus le jeu pendant une demi-minute."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Le jeu ne se fige plus à l'entrée dans le monde sur les ordinateurs dont le processeur a peu de cœurs."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "La roche des massifs Dying Mountain ne glisse plus et ne s'étire plus sous les pieds quand on marche, et elle est plus nette de près."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Traverser un pont ne fige plus le camion quelques secondes quand un gisement minier apparaît à proximité."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Le petit gel au milieu d'un pont, une fois par session, a disparu."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Une lampe qui apparaît pendant que le personnage entre dans un bâtiment ou un véhicule projette son ombre comme les autres, dans la limite du budget d'ombres."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Un camion sorti de la route remonte dessus : le bord de la route est une rampe douce au lieu d'une petite marche qui lui cassait les roues."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Les routes et les tunnels n'ont plus de fente en travers là où deux morceaux de terrain se rejoignent."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "La vue à la première personne est au niveau des yeux du personnage, qu'il soit petit ou grand : elle était trop basse à pied et beaucoup trop basse assis."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "En sortant du lit, la vue se lève avec le personnage au lieu de rester au sol."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "En regardant vers le bas, contre un mur ou sur le côté une fois assis, on ne voit plus l'intérieur de son propre col."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Le jeu n'écrit plus d'erreurs de rendu dans son journal quand une mine sort de portée ou quand on quitte."
-            },
-            {
-              "type": "fixed",
-              "area": "mining",
-              "text": "Le trou d'une mine reste ouvert quand la mine sort de portée."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Le jeu ne remplit plus son journal d'erreurs de rendu quand une lune est en vue."
-            },
-            {
-              "type": "fixed",
-              "area": "vehicles",
-              "text": "Les autres joueurs assis dans un véhicule apparaissent sur leur siège, et non plus assis à côté de la portière."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.1.0-dev.202612221207",
+          "date": "2026-12-22",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "added",
+                "area": "graphics",
+                "text": "New graphics option for skin translucency. Turned off, the game needs about 2.6 GB less memory (RAM), for slightly less soft faces up close. It is off in the Low and Medium presets: if you already use one of them, select it again, then restart the game."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "New graphics option for the refresh rate of the truck's mirrors and reversing camera, from 1 to 30 images per second: lower gives more frames per second in and around trucks."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Dispensers at rest and the placement marker of carried crates take less processor time."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Moving over open ground takes less processor time: distant terrain is no longer searched for rocks to draw."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "The light of the sky and the sun takes less processor time, with the same picture."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Waking up at home no longer waits for the furniture of the neighbouring buildings: the loading screen is shorter."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Characters seen from afar cost less to draw: more frames per second in a crowd."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "The haze laid over smoke, dust walls and hair costs less processor time each frame."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "A mirror no longer reflects through walls: only the mirror of the home you are in does, which saves a second drawing of the scene near other homes."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "The planet's ground costs less to draw when you are on foot, with the same look."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Far bridges and village fences no longer weigh on collision checks around you."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Mountain massifs cost less to draw when you fly over them or come near, and less work to build when you arrive, with crests a little less jagged from afar."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "The game runs faster indoors and in the first minute after arriving: the sky, the faces and the weather shelter of buildings do less work every frame."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Arriving in a village causes a shorter freeze while the game works out where the buildings shelter from the weather."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "The game spends less time on collision checks around other players, parked vehicles and tools put away."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "A vehicle appearing near you no longer causes a short freeze while its doors are prepared."
+              },
+              {
+                "type": "changed",
+                "area": "ui",
+                "text": "The preprod and the release versions of the game now keep their settings, logs and downloaded data apart, so one no longer reuses the other's. After this update, your settings start from their defaults once."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Pressing F10 by mistake no longer freezes the game for half a minute."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "The game no longer freezes while entering the world on computers with few processor cores."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "The rock of the Dying Mountain massifs no longer slides and stretches underfoot when walking, and is sharper up close."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Driving across a bridge no longer freezes the truck for a few seconds when a mining field appears nearby."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "The short freeze in the middle of a bridge, once per session, is gone."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "A lamp that appears while your character moves into a building or a vehicle now casts its shadow like the others, within the shadow budget."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "A truck that leaves the road drives back onto it: the road's edge is a gentle ramp instead of a small wall that broke its wheels."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Roads and tunnels no longer show a crack across them where two pieces of terrain meet."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "The first-person view is at your character's eyes, whether they are short or tall: it was too low on foot and much too low in a seat."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Getting out of bed, the view rises with your character instead of staying on the floor."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Looking down, at a wall or to the side in a seat, you no longer see inside your own collar."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "The game no longer logs rendering errors when a mine goes out of range or when it quits."
+              },
+              {
+                "type": "fixed",
+                "area": "mining",
+                "text": "A mine's hole stays open after the mine goes out of range."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "The game no longer fills its log with rendering errors while a moon is in view."
+              },
+              {
+                "type": "fixed",
+                "area": "vehicles",
+                "text": "Other players seated in a vehicle are shown in their seat, no longer sitting beside the door."
+              }
+            ],
+            "fr": [
+              {
+                "type": "added",
+                "area": "graphics",
+                "text": "Nouvelle option graphique pour la translucidité de la peau. Désactivée, le jeu demande environ 2,6 Go de mémoire (RAM) en moins, pour des visages un peu moins doux de près. Elle est coupée dans les préréglages Bas et Moyen : si tu utilises déjà l'un d'eux, sélectionne-le à nouveau, puis relance le jeu."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "Nouvelle option graphique pour la cadence des rétroviseurs et de la caméra de recul du camion, de 1 à 30 images par seconde : plus bas, le jeu est plus fluide dans les camions et à proximité."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Les distributeurs au repos et le repère de pose des caisses portées demandent moins de temps processeur."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Se déplacer en terrain ouvert demande moins de temps processeur : le terrain lointain n'est plus examiné à la recherche de rochers à afficher."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "La lumière du ciel et du soleil demande moins de temps processeur, pour une image identique."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Le réveil chez soi n'attend plus les meubles des immeubles voisins : l'écran de chargement est plus court."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Les personnages vus de loin coûtent moins cher à dessiner : plus d'images par seconde dans une foule."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Le voile d'air posé sur la fumée, les murs de poussière et les cheveux coûte moins de temps processeur à chaque image."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Un miroir ne reflète plus à travers les murs : seul celui du logement où l'on se trouve le fait, ce qui évite un second dessin de la scène près des autres logements."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Le sol de la planète coûte moins à afficher quand on est à pied, sans changement d'aspect."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Les ponts et clôtures de village éloignés ne pèsent plus sur les tests de collision autour de vous."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Les massifs montagneux coûtent moins à afficher quand on les survole ou qu'on s'en approche, et moins de travail à construire à l'arrivée, avec des crêtes un peu moins dentelées de loin."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Le jeu tourne plus vite en intérieur et dans la première minute après l'arrivée : le ciel, les visages et l'abri des bâtiments contre la météo travaillent moins à chaque image."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "L'arrivée dans un village provoque un gel plus court pendant que le jeu calcule où les bâtiments abritent de la météo."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Le jeu passe moins de temps en tests de collision autour des autres joueurs, des véhicules garés et des outils rangés."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Un véhicule qui apparaît près de vous ne provoque plus de petit gel pendant la préparation de ses portières."
+              },
+              {
+                "type": "changed",
+                "area": "ui",
+                "text": "La version preprod et la version publique du jeu gardent désormais leurs réglages, leurs journaux et leurs données téléchargées chacune de leur côté : l'une ne réutilise plus celles de l'autre. Après cette mise à jour, vos réglages repartent une fois de leurs valeurs par défaut."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Appuyer sur F10 par erreur ne fige plus le jeu pendant une demi-minute."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Le jeu ne se fige plus à l'entrée dans le monde sur les ordinateurs dont le processeur a peu de cœurs."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "La roche des massifs Dying Mountain ne glisse plus et ne s'étire plus sous les pieds quand on marche, et elle est plus nette de près."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Traverser un pont ne fige plus le camion quelques secondes quand un gisement minier apparaît à proximité."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Le petit gel au milieu d'un pont, une fois par session, a disparu."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Une lampe qui apparaît pendant que le personnage entre dans un bâtiment ou un véhicule projette son ombre comme les autres, dans la limite du budget d'ombres."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Un camion sorti de la route remonte dessus : le bord de la route est une rampe douce au lieu d'une petite marche qui lui cassait les roues."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Les routes et les tunnels n'ont plus de fente en travers là où deux morceaux de terrain se rejoignent."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "La vue à la première personne est au niveau des yeux du personnage, qu'il soit petit ou grand : elle était trop basse à pied et beaucoup trop basse assis."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "En sortant du lit, la vue se lève avec le personnage au lieu de rester au sol."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "En regardant vers le bas, contre un mur ou sur le côté une fois assis, on ne voit plus l'intérieur de son propre col."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Le jeu n'écrit plus d'erreurs de rendu dans son journal quand une mine sort de portée ou quand on quitte."
+              },
+              {
+                "type": "fixed",
+                "area": "mining",
+                "text": "Le trou d'une mine reste ouvert quand la mine sort de portée."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Le jeu ne remplit plus son journal d'erreurs de rendu quand une lune est en vue."
+              },
+              {
+                "type": "fixed",
+                "area": "vehicles",
+                "text": "Les autres joueurs assis dans un véhicule apparaissent sur leur siège, et non plus assis à côté de la portière."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0-alpha.1",
           "date": "2026-12-18",

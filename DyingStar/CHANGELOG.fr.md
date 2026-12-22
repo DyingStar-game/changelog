@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202612221207] - 2026-12-22
+
 ### Added
 
 - **Graphismes** : Nouvelle option graphique pour la translucidité de la peau. Désactivée, le jeu demande environ 2,6 Go de mémoire (RAM) en moins, pour des visages un peu moins doux de près. Elle est coupée dans les préréglages Bas et Moyen : si tu utilises déjà l'un d'eux, sélectionne-le à nouveau, puis relance le jeu.

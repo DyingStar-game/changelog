@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Vehicles**: New graphics option for the refresh rate of the truck's mirrors and reversing camera, from 1 to 30 images per second: lower gives more frames per second in and around trucks.
+
 ### Changed
 
 - **Performance**: Dispensers at rest and the placement marker of carried crates take less processor time.

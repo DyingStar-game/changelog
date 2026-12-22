@@ -7,6 +7,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Added
+
+- **Véhicules** : Nouvelle option graphique pour la cadence des rétroviseurs et de la caméra de recul du camion, de 1 à 30 images par seconde : plus bas, le jeu est plus fluide dans les camions et à proximité.
+
 ### Changed
 
 - **Performances** : Les distributeurs au repos et le repère de pose des caisses portées demandent moins de temps processeur.

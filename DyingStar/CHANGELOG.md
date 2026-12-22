@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Graphics**: New graphics option for skin translucency. Turned off, the game needs about 2.6 GB less memory (RAM), for slightly less soft faces up close. It is off in the Low and Medium presets: if you already use one of them, select it again, then restart the game.
 - **Vehicles**: New graphics option for the refresh rate of the truck's mirrors and reversing camera, from 1 to 30 images per second: lower gives more frames per second in and around trucks.
 
 ### Changed

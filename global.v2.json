@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T12:06:18.850896+00:00",
+  "generated_at": "2026-12-22T12:06:59.035348+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -104,6 +104,11 @@
         "url": null,
         "entries": {
           "en": [
+            {
+              "type": "added",
+              "area": "graphics",
+              "text": "New graphics option for skin translucency. Turned off, the game needs about 2.6 GB less memory (RAM), for slightly less soft faces up close. It is off in the Low and Medium presets: if you already use one of them, select it again, then restart the game."
+            },
             {
               "type": "added",
               "area": "vehicles",
@@ -261,6 +266,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "graphics",
+              "text": "Nouvelle option graphique pour la translucidité de la peau. Désactivée, le jeu demande environ 2,6 Go de mémoire (RAM) en moins, pour des visages un peu moins doux de près. Elle est coupée dans les préréglages Bas et Moyen : si tu utilises déjà l'un d'eux, sélectionne-le à nouveau, puis relance le jeu."
+            },
             {
               "type": "added",
               "area": "vehicles",

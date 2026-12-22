@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : Se déplacer en terrain ouvert demande moins de temps processeur : le terrain lointain n'est plus examiné à la recherche de rochers à afficher.
 - **Performances** : La lumière du ciel et du soleil demande moins de temps processeur, pour une image identique.
 - **Performances** : Le réveil chez soi n'attend plus les meubles des immeubles voisins : l'écran de chargement est plus court.
 - **Performances** : Les personnages vus de loin coûtent moins cher à dessiner : plus d'images par seconde dans une foule.

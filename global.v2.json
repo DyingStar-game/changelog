@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T12:07:19.835200+00:00",
+  "generated_at": "2026-12-23T12:09:09.097916+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -116,6 +116,11 @@
             },
             {
               "type": "fixed",
+              "area": "performance",
+              "text": "Walking through a village no longer freezes your character for a moment every two seconds."
+            },
+            {
+              "type": "fixed",
               "area": "mining",
               "text": "What lay on a rock that is picked up or cut now falls instead of staying in the air."
             },
@@ -135,6 +140,11 @@
               "type": "changed",
               "area": "performance",
               "text": "Les rochers, caisses et autres objets posés au sol ne se remettent plus tous à bouger à ton approche : ils restent au repos tant que rien ne les touche."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "Marcher dans un village ne fige plus ton personnage un court instant toutes les deux secondes."
             },
             {
               "type": "fixed",

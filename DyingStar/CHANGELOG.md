@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Performance**: Walking through a village no longer freezes your character for a moment every two seconds.
 - **Mining**: What lay on a rock that is picked up or cut now falls instead of staying in the air.
 - **Social**: The text chat and notifications reconnect on their own after a lost connection, instead of staying silent until the game is restarted.
 

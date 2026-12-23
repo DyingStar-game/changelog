@@ -9,6 +9,9 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Minage** : La roche des mines de village a un aspect brut et mat au lieu de poli, et les blocs tombés d'une paroi ont des arêtes vives et gardent sa couleur.
+- **Minage** : Dans les mines, un rocher coupé montre autant d'or qu'il en contient : plus il est riche, plus ses faces coupées sont dorées.
+- **Performances** : Descendre dans une mine déjà creusée ne fait plus saccader le jeu pendant plusieurs secondes.
 - **Performances** : Marcher dans un village est plus fluide : les bornes de mission, les camions cabossés, les étagères, les élévateurs et les intérieurs des logements causent moins d'à-coups.
 - **Performances** : Descendre dans une mine pleine de rochers coupés fait moins chuter le nombre d'images par seconde : les morceaux sont taillés en arrière-plan.
 - **Performances** : Les rochers, caisses et autres objets posés au sol ne se remettent plus tous à bouger à ton approche : ils restent au repos tant que rien ne les touche.

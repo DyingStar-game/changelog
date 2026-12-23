@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Mining**: The rock of the village mines looks raw and dull instead of polished, and the blocks that fall from a wall have sharp edges and keep its colour.
+- **Mining**: In the mines, a cut rock shows as much gold as it holds: the richer the rock, the more gold on its cut faces.
+- **Performance**: Going down a mine that has already been dug no longer makes the game stutter for several seconds.
 - **Performance**: Walking through a village is smoother: mission kiosks, dented trucks, shelves, lifts and home interiors cause fewer hitches.
 - **Performance**: Going down a mine full of cut rocks no longer drops the frame rate as much: the pieces are shaped in the background.
 - **Performance**: Rocks, crates and other loose objects lying still no longer all start moving when you come near: they stay at rest until something touches them.

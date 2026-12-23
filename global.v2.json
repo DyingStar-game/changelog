@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T12:10:20.146652+00:00",
+  "generated_at": "2026-12-23T12:11:45.341155+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,21 @@
           "en": [
             {
               "type": "changed",
+              "area": "mining",
+              "text": "The rock of the village mines looks raw and dull instead of polished, and the blocks that fall from a wall have sharp edges and keep its colour."
+            },
+            {
+              "type": "changed",
+              "area": "mining",
+              "text": "In the mines, a cut rock shows as much gold as it holds: the richer the rock, the more gold on its cut faces."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Going down a mine that has already been dug no longer makes the game stutter for several seconds."
+            },
+            {
+              "type": "changed",
               "area": "performance",
               "text": "Walking through a village is smoother: mission kiosks, dented trucks, shelves, lifts and home interiors cause fewer hitches."
             },
@@ -136,6 +151,21 @@
             }
           ],
           "fr": [
+            {
+              "type": "changed",
+              "area": "mining",
+              "text": "La roche des mines de village a un aspect brut et mat au lieu de poli, et les blocs tombés d'une paroi ont des arêtes vives et gardent sa couleur."
+            },
+            {
+              "type": "changed",
+              "area": "mining",
+              "text": "Dans les mines, un rocher coupé montre autant d'or qu'il en contient : plus il est riche, plus ses faces coupées sont dorées."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Descendre dans une mine déjà creusée ne fait plus saccader le jeu pendant plusieurs secondes."
+            },
             {
               "type": "changed",
               "area": "performance",

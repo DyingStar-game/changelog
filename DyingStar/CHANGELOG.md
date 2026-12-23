@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: Walking through a village is smoother: mission kiosks, dented trucks, shelves, lifts and home interiors cause fewer hitches.
 - **Performance**: Going down a mine full of cut rocks no longer drops the frame rate as much: the pieces are shaped in the background.
 - **Performance**: Rocks, crates and other loose objects lying still no longer all start moving when you come near: they stay at rest until something touches them.
 

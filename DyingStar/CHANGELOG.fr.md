@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : Marcher dans un village est plus fluide : les bornes de mission, les camions cabossés, les étagères, les élévateurs et les intérieurs des logements causent moins d'à-coups.
 - **Performances** : Descendre dans une mine pleine de rochers coupés fait moins chuter le nombre d'images par seconde : les morceaux sont taillés en arrière-plan.
 - **Performances** : Les rochers, caisses et autres objets posés au sol ne se remettent plus tous à bouger à ton approche : ils restent au repos tant que rien ne les touche.
 

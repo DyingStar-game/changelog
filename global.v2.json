@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T19:59:59.125441+00:00",
+  "generated_at": "2026-12-23T12:07:19.835200+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -105,12 +105,42 @@
         "entries": {
           "en": [
             {
+              "type": "changed",
+              "area": "performance",
+              "text": "Going down a mine full of cut rocks no longer drops the frame rate as much: the pieces are shaped in the background."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Rocks, crates and other loose objects lying still no longer all start moving when you come near: they stay at rest until something touches them."
+            },
+            {
+              "type": "fixed",
+              "area": "mining",
+              "text": "What lay on a rock that is picked up or cut now falls instead of staying in the air."
+            },
+            {
               "type": "fixed",
               "area": "social",
               "text": "The text chat and notifications reconnect on their own after a lost connection, instead of staying silent until the game is restarted."
             }
           ],
           "fr": [
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Descendre dans une mine pleine de rochers coupés fait moins chuter le nombre d'images par seconde : les morceaux sont taillés en arrière-plan."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Les rochers, caisses et autres objets posés au sol ne se remettent plus tous à bouger à ton approche : ils restent au repos tant que rien ne les touche."
+            },
+            {
+              "type": "fixed",
+              "area": "mining",
+              "text": "Ce qui reposait sur un rocher ramassé ou coupé tombe désormais au lieu de rester en l'air."
+            },
             {
               "type": "fixed",
               "area": "social",

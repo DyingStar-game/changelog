@@ -7,8 +7,14 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Changed
+
+- **Performances** : Descendre dans une mine pleine de rochers coupés fait moins chuter le nombre d'images par seconde : les morceaux sont taillés en arrière-plan.
+- **Performances** : Les rochers, caisses et autres objets posés au sol ne se remettent plus tous à bouger à ton approche : ils restent au repos tant que rien ne les touche.
+
 ### Fixed
 
+- **Minage** : Ce qui reposait sur un rocher ramassé ou coupé tombe désormais au lieu de rester en l'air.
 - **Social** : Le chat texte et les notifications se reconnectent tout seuls après une coupure, au lieu de rester muets jusqu'au redémarrage du jeu.
 
 ## [0.1.0-alpha.2] - 2026-12-22

@@ -7,8 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Performance**: Going down a mine full of cut rocks no longer drops the frame rate as much: the pieces are shaped in the background.
+- **Performance**: Rocks, crates and other loose objects lying still no longer all start moving when you come near: they stay at rest until something touches them.
+
 ### Fixed
 
+- **Mining**: What lay on a rock that is picked up or cut now falls instead of staying in the air.
 - **Social**: The text chat and notifications reconnect on their own after a lost connection, instead of staying silent until the game is restarted.
 
 ## [0.1.0-alpha.2] - 2026-12-22

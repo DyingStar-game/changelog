@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T12:14:41.716837+00:00",
+  "generated_at": "2026-12-23T21:12:15.729200+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -14586,8 +14586,20 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "fixed",
+              "area": "corporations",
+              "text": "The corporation payroll pays its members again, and says so when there is no one to pay."
+            }
+          ],
+          "fr": [
+            {
+              "type": "fixed",
+              "area": "corporations",
+              "text": "La paie de la corporation verse de nouveau leur salaire aux membres, et prévient quand il n'y a personne à payer."
+            }
+          ]
         }
       },
       "releases": [

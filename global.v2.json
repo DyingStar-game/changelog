@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T12:11:45.341155+00:00",
+  "generated_at": "2026-12-23T12:14:41.716837+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -136,6 +136,16 @@
             },
             {
               "type": "fixed",
+              "area": "planettech",
+              "text": "Railways, graded roads, bridges and the ground beside them are now the same for the server and every player, whatever order the map downloads in."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "No more bridges laid over whole ground after a start with nothing downloaded yet, and bridges that come late now appear for the players too."
+            },
+            {
+              "type": "fixed",
               "area": "performance",
               "text": "Walking through a village no longer freezes your character for a moment every two seconds."
             },
@@ -180,6 +190,16 @@
               "type": "changed",
               "area": "performance",
               "text": "Les rochers, caisses et autres objets posés au sol ne se remettent plus tous à bouger à ton approche : ils restent au repos tant que rien ne les touche."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Les voies ferrées, les routes en pente, les ponts et le sol qui les borde sont maintenant les mêmes pour le serveur et tous les joueurs, quel que soit l'ordre de téléchargement de la carte."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Plus de ponts posés sur un sol intact après un démarrage sans rien de téléchargé, et les ponts arrivés en retard apparaissent maintenant aussi chez les joueurs."
             },
             {
               "type": "fixed",

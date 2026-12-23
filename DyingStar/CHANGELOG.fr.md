@@ -18,6 +18,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **PlanetTech** : Les voies ferrées, les routes en pente, les ponts et le sol qui les borde sont maintenant les mêmes pour le serveur et tous les joueurs, quel que soit l'ordre de téléchargement de la carte.
+- **PlanetTech** : Plus de ponts posés sur un sol intact après un démarrage sans rien de téléchargé, et les ponts arrivés en retard apparaissent maintenant aussi chez les joueurs.
 - **Performances** : Marcher dans un village ne fige plus ton personnage un court instant toutes les deux secondes.
 - **Minage** : Ce qui reposait sur un rocher ramassé ou coupé tombe désormais au lieu de rester en l'air.
 - **Social** : Le chat texte et les notifications se reconnectent tout seuls après une coupure, au lieu de rester muets jusqu'au redémarrage du jeu.

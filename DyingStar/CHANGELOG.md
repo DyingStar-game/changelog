@@ -18,6 +18,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **PlanetTech**: Railways, graded roads, bridges and the ground beside them are now the same for the server and every player, whatever order the map downloads in.
+- **PlanetTech**: No more bridges laid over whole ground after a start with nothing downloaded yet, and bridges that come late now appear for the players too.
 - **Performance**: Walking through a village no longer freezes your character for a moment every two seconds.
 - **Mining**: What lay on a rock that is picked up or cut now falls instead of staying in the air.
 - **Social**: The text chat and notifications reconnect on their own after a lost connection, instead of staying silent until the game is restarted.

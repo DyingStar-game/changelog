@@ -18,6 +18,16 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Interface** : Le DataPad du poignet ne sonne plus en boucle pour une simple information, comme une arrivée lente dans le monde.
+- **Économie** : La paie de la corporation indique combien de membres ont été payés et pour quel montant, ou que personne n'a pu l'être.
+- **Interface** : Le créateur d'une mission est prévenu quand un joueur l'accepte, et les joueurs sont affichés par leur nom plutôt que par un code.
+- **Météo** : Les cheveux, les fumées et lueurs des volcans et les tourbillons s'effacent dans les mers de poussière et les tempêtes comme le reste.
+- **Interface** : L'écran du DataPad du poignet ne tremble plus et ne glisse plus pendant la lecture.
+- **Carte stellaire** : L'échelle, les marqueurs, la météo et le pointeur de la carte ne clignotent plus, et la carte ne ralentit plus le jeu.
+- **Carte stellaire** : La carte n'affiche plus de carré noir sous le joueur.
+- **Carte stellaire** : Le véhicule à réparer est orange sur la carte, avant et après l'acceptation de la mission, et « Localiser » centre la vue dessus.
+- **Carte stellaire** : Les vaisseaux ont leur icône sur la carte.
+- **Joueur** : La lampe frontale ne balance plus à chaque pas et à chaque virage : elle suit seulement le regard, avec une lente respiration.
 - **PlanetTech** : Les voies ferrées, les routes en pente, les ponts et le sol qui les borde sont maintenant les mêmes pour le serveur et tous les joueurs, quel que soit l'ordre de téléchargement de la carte.
 - **PlanetTech** : Plus de ponts posés sur un sol intact après un démarrage sans rien de téléchargé, et les ponts arrivés en retard apparaissent maintenant aussi chez les joueurs.
 - **Performances** : Marcher dans un village ne fige plus ton personnage un court instant toutes les deux secondes.

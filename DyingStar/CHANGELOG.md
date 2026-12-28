@@ -18,6 +18,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Interface**: The wrist DataPad no longer beeps in a loop for simple information, such as a slow arrival in the world.
+- **Economy**: The corporation payroll shows how many members were paid and how much, or that no one could be paid.
+- **Interface**: The creator of a mission is told when a player accepts it, and players are shown by name rather than by a code.
+- **Weather**: Hair, volcano smoke and glows, and dust devils fade into dust seas and storms like everything else.
+- **Interface**: The wrist DataPad's screen no longer shakes or slides while you read it.
+- **Star map**: The map's scale, markers, weather and pointer no longer flicker, and the map no longer slows the game down.
+- **Star map**: The map no longer shows a dark square under the player.
+- **Star map**: The vehicle to repair is orange on the map, before and after accepting the mission, and Locate centres on it.
+- **Star map**: Ships have their icon on the map.
+- **Player**: The head torch no longer swings with every step and turn: it only follows your view, with a slow breath.
 - **PlanetTech**: Railways, graded roads, bridges and the ground beside them are now the same for the server and every player, whatever order the map downloads in.
 - **PlanetTech**: No more bridges laid over whole ground after a start with nothing downloaded yet, and bridges that come late now appear for the players too.
 - **Performance**: Walking through a village no longer freezes your character for a moment every two seconds.

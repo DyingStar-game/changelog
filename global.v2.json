@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T21:12:15.729200+00:00",
+  "generated_at": "2026-12-28T16:55:40.853166+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -136,6 +136,56 @@
             },
             {
               "type": "fixed",
+              "area": "ui",
+              "text": "The wrist DataPad no longer beeps in a loop for simple information, such as a slow arrival in the world."
+            },
+            {
+              "type": "fixed",
+              "area": "economy",
+              "text": "The corporation payroll shows how many members were paid and how much, or that no one could be paid."
+            },
+            {
+              "type": "fixed",
+              "area": "ui",
+              "text": "The creator of a mission is told when a player accepts it, and players are shown by name rather than by a code."
+            },
+            {
+              "type": "fixed",
+              "area": "weather",
+              "text": "Hair, volcano smoke and glows, and dust devils fade into dust seas and storms like everything else."
+            },
+            {
+              "type": "fixed",
+              "area": "ui",
+              "text": "The wrist DataPad's screen no longer shakes or slides while you read it."
+            },
+            {
+              "type": "fixed",
+              "area": "star-map",
+              "text": "The map's scale, markers, weather and pointer no longer flicker, and the map no longer slows the game down."
+            },
+            {
+              "type": "fixed",
+              "area": "star-map",
+              "text": "The map no longer shows a dark square under the player."
+            },
+            {
+              "type": "fixed",
+              "area": "star-map",
+              "text": "The vehicle to repair is orange on the map, before and after accepting the mission, and Locate centres on it."
+            },
+            {
+              "type": "fixed",
+              "area": "star-map",
+              "text": "Ships have their icon on the map."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "The head torch no longer swings with every step and turn: it only follows your view, with a slow breath."
+            },
+            {
+              "type": "fixed",
               "area": "planettech",
               "text": "Railways, graded roads, bridges and the ground beside them are now the same for the server and every player, whatever order the map downloads in."
             },
@@ -190,6 +240,56 @@
               "type": "changed",
               "area": "performance",
               "text": "Les rochers, caisses et autres objets posés au sol ne se remettent plus tous à bouger à ton approche : ils restent au repos tant que rien ne les touche."
+            },
+            {
+              "type": "fixed",
+              "area": "ui",
+              "text": "Le DataPad du poignet ne sonne plus en boucle pour une simple information, comme une arrivée lente dans le monde."
+            },
+            {
+              "type": "fixed",
+              "area": "economy",
+              "text": "La paie de la corporation indique combien de membres ont été payés et pour quel montant, ou que personne n'a pu l'être."
+            },
+            {
+              "type": "fixed",
+              "area": "ui",
+              "text": "Le créateur d'une mission est prévenu quand un joueur l'accepte, et les joueurs sont affichés par leur nom plutôt que par un code."
+            },
+            {
+              "type": "fixed",
+              "area": "weather",
+              "text": "Les cheveux, les fumées et lueurs des volcans et les tourbillons s'effacent dans les mers de poussière et les tempêtes comme le reste."
+            },
+            {
+              "type": "fixed",
+              "area": "ui",
+              "text": "L'écran du DataPad du poignet ne tremble plus et ne glisse plus pendant la lecture."
+            },
+            {
+              "type": "fixed",
+              "area": "star-map",
+              "text": "L'échelle, les marqueurs, la météo et le pointeur de la carte ne clignotent plus, et la carte ne ralentit plus le jeu."
+            },
+            {
+              "type": "fixed",
+              "area": "star-map",
+              "text": "La carte n'affiche plus de carré noir sous le joueur."
+            },
+            {
+              "type": "fixed",
+              "area": "star-map",
+              "text": "Le véhicule à réparer est orange sur la carte, avant et après l'acceptation de la mission, et « Localiser » centre la vue dessus."
+            },
+            {
+              "type": "fixed",
+              "area": "star-map",
+              "text": "Les vaisseaux ont leur icône sur la carte."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "La lampe frontale ne balance plus à chaque pas et à chaque virage : elle suit seulement le regard, avec une lente respiration."
             },
             {
               "type": "fixed",

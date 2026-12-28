@@ -18,6 +18,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **PlanetTech** : Les rochers ne flottent plus au bord des routes et des voies ferrées creusées dans une pente : ils sont posés sur les parois de la tranchée.
+- **PlanetTech** : Les gros rochers ne débordent plus sur les routes.
 - **Interface** : Le DataPad du poignet ne sonne plus en boucle pour une simple information, comme une arrivée lente dans le monde.
 - **Économie** : La paie de la corporation indique combien de membres ont été payés et pour quel montant, ou que personne n'a pu l'être.
 - **Interface** : Le créateur d'une mission est prévenu quand un joueur l'accepte, et les joueurs sont affichés par leur nom plutôt que par un code.

@@ -18,6 +18,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **PlanetTech**: Rocks no longer float beside the roads and railways dug into a slope: they stand on the cutting's walls.
+- **PlanetTech**: Big rocks no longer lie across the roads.
 - **Interface**: The wrist DataPad no longer beeps in a loop for simple information, such as a slow arrival in the world.
 - **Economy**: The corporation payroll shows how many members were paid and how much, or that no one could be paid.
 - **Interface**: The creator of a mission is told when a player accepts it, and players are shown by name rather than by a code.

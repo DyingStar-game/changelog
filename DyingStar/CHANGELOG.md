@@ -7,6 +7,47 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Graphics**: Seen up close, hair and beards are drawn hair by hair: in the character creator, in mirrors and on the people next to you. A graphics option turns it off.
+- **Player**: Everyone has a complexion of their own: redness, shadows under the eyes and an uneven tone that change with age, skin tone and origin.
+- **Player**: New eye make-up in the character creator: eye shadow, a line over and under the eyes, mascara, and also a foundation and a blusher.
+- **Player**: New settings in the character creator: a rosier or paler complexion, blemishes, thread veins, scars and enlarged pores, dark brown, hazel and amber eyes, the density, thickness and tail of the eyebrows, and a grey of their own for the beard and the eyebrows.
+- **Player**: Before making a character from a photo, the game shows the sex and the age it reads on it, and you can correct them.
+- **Player**: Lips follow what is said, by voice or in a character's lines, and faces are never quite still.
+- **Player**: Characters stand on slopes, stairs and moving vehicles with both feet on the ground.
+- **Player**: Non-player characters and the shuttle's passengers look at whoever speaks or comes up to them.
+- **Player**: A character's hand goes to the door, button or console it uses.
+- **Vehicles**: Characters standing by a vehicle lift's railing rest a hand on it.
+
+### Changed
+
+- **Player**: A character made from a photo or the webcam now comes from the photo alone: nothing of the character open in the creator is kept.
+- **Player**: Characters made from a photo look more like it: face, complexion, lines, haircut, beard, eyebrows and make-up, also when the head is turned, the light is dim, or the person smiles or wears glasses. Making one takes about 15 seconds.
+- **Player**: Random faces look like real people: their features go together, and their eyebrows, hair, eyes and skin suit their age, sex and origin.
+- **Player**: In the character creator, changing the sex, the age or the origins keeps the same person instead of deforming their face.
+- **Player**: Characters met in the game, and players who never set their character, get a new face once. Saved characters keep their settings, and are drawn better.
+- **Graphics**: Hairstyles sit better on the head, with natural partings, hairlines, fringes, ponytails, coily hair, shaved sides and baldness.
+- **Graphics**: Eyebrows, eyelashes, beards and stubble have been redrawn from real portraits.
+- **Graphics**: Up close, skin shows its pores and its fine lines, and wrinkles differ from one person to the next and deepen when a face smiles or frowns.
+- **Player**: Facial expressions, eyes, eyelids, teeth and necks look more natural.
+- **Player**: The dimple of the chin looks like one, and shows from the first steps of its slider.
+- **Player**: Characters hold crates, drills and wrenches in their hands.
+
+### Fixed
+
+- **Graphics**: The lines, the pores and the folds of the skin are lit the right way up: they looked raised instead of hollow.
+- **Graphics**: The shaded side of a face is no longer orange, dark skins, lips and the whites of the eyes are no longer too red, and brown skins no longer look grey.
+- **Graphics**: White and fair hair no longer sparkles when the camera moves, and very short hair seen from a few metres is no longer a few black specks on a bare head.
+- **Graphics**: There is no white line along the ears and the cheeks any more when a light stands behind a character.
+- **Graphics**: Collars, sleeves and shorts no longer leave holes in the skin, and skin no longer shows through the cloth.
+- **Player**: Characters' feet no longer slide when they walk sideways, crouch, crawl or carry a crate.
+- **Player**: Seated characters' hands rest on their thighs instead of sinking into them.
+- **Player**: Your hair moves in the mirror as it does on your head, and eyelashes go down with the eyelids.
+- **Player**: Portraits straight from a phone come in upright: the game took them lying on their side, and found no face.
+- **Player**: In the character creator, Esc closes the photo window only, no longer the whole creator with it.
+- **Player**: In the character creator, random draws with the age locked give hair and skin of that age.
+
 ## [0.1.0-rc.1] - 2026-12-29
 
 ## [0.1.0-dev.202612290826] - 2026-12-29

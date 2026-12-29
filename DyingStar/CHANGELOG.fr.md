@@ -7,6 +7,47 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Added
+
+- **Graphismes** : De près, les cheveux et les barbes sont dessinés poil par poil : dans le créateur de personnage, dans les miroirs et sur les personnes à côté de toi. Une option graphique permet de le désactiver.
+- **Joueur** : Chacun a son propre teint : des rougeurs, des cernes et des nuances qui changent avec l'âge, la couleur de peau et l'origine.
+- **Joueur** : Nouveau maquillage des yeux dans le créateur de personnage : fard, trait au-dessus et au-dessous des yeux, mascara, et aussi un fond de teint et un blush.
+- **Joueur** : Nouveaux réglages dans le créateur de personnage : un teint plus ou moins rosé, des boutons, des petits vaisseaux, des cicatrices et des pores dilatés, des yeux marron foncé, noisette et ambre, la densité, l'épaisseur et la queue des sourcils, et un gris propre à la barbe et aux sourcils.
+- **Joueur** : Avant de créer un personnage d'après une photo, le jeu affiche le sexe et l'âge qu'il y lit, et tu peux les corriger.
+- **Joueur** : Les lèvres suivent ce qui est dit, à la voix ou dans les répliques des personnages, et les visages ne sont jamais tout à fait immobiles.
+- **Joueur** : Les personnages ont les deux pieds au sol dans les pentes, les escaliers et les véhicules en marche.
+- **Joueur** : Les personnages non joueurs et les passagers de la navette regardent qui parle ou s'approche d'eux.
+- **Joueur** : La main d'un personnage va à la porte, au bouton ou à la console qu'il utilise.
+- **Véhicules** : Un personnage arrêté près de la rampe d'un monte-véhicule y pose la main.
+
+### Changed
+
+- **Joueur** : Un personnage créé d'après une photo ou la webcam vient maintenant de la photo seule : rien du personnage ouvert dans le créateur n'est gardé.
+- **Joueur** : Les personnages créés d'après une photo lui ressemblent davantage : visage, teint, rides, coupe, barbe, sourcils et maquillage, même si la tête est tournée, la lumière faible, ou si la personne sourit ou porte des lunettes. La création prend une quinzaine de secondes.
+- **Joueur** : Les visages au hasard ressemblent à de vraies personnes : leurs traits vont ensemble, et leurs sourcils, leurs cheveux, leurs yeux et leur peau vont avec leur âge, leur sexe et leur origine.
+- **Joueur** : Dans le créateur de personnage, changer le sexe, l'âge ou les origines garde la même personne au lieu de déformer son visage.
+- **Joueur** : Les personnages rencontrés dans le jeu, et les joueurs qui n'ont jamais réglé le leur, changent de visage une fois. Les personnages enregistrés gardent leurs réglages, et sont mieux dessinés.
+- **Graphismes** : Les coiffures épousent mieux la tête, avec des raies, des implantations, des franges, des queues de cheval, des cheveux crépus, des tempes rasées et des calvities plus naturels.
+- **Graphismes** : Les sourcils, les cils, les barbes et les barbes de trois jours ont été redessinés d'après de vrais portraits.
+- **Graphismes** : De près, la peau montre ses pores et ses ridules, et les rides diffèrent d'une personne à l'autre et se creusent quand le visage sourit ou fronce les sourcils.
+- **Joueur** : Les expressions, les yeux, les paupières, les dents et les cous sont plus naturels.
+- **Joueur** : La fossette du menton en a l'air, et se voit dès les premiers crans de son curseur.
+- **Joueur** : Les personnages tiennent dans leurs mains les caisses, les perforateurs et les clés.
+
+### Fixed
+
+- **Graphismes** : Les rides, les pores et les plis de la peau sont éclairés dans le bon sens : ils semblaient en relief au lieu d'être creux.
+- **Graphismes** : Le côté à l'ombre d'un visage n'est plus orange, les peaux foncées, les lèvres et le blanc des yeux ne sont plus trop rouges, et les peaux brunes ne tirent plus sur le gris.
+- **Graphismes** : Les cheveux blancs et clairs ne scintillent plus quand la caméra bouge, et les cheveux très courts vus à quelques mètres ne sont plus quelques points noirs sur un crâne nu.
+- **Graphismes** : Il n'y a plus de ligne blanche le long des oreilles et des joues quand une lumière se trouve derrière un personnage.
+- **Graphismes** : Les cols, les manches et les shorts ne laissent plus de trous dans la peau, et la peau ne traverse plus le tissu.
+- **Joueur** : Les pieds des personnages ne glissent plus quand ils marchent de côté, accroupis, à plat ventre ou avec une caisse.
+- **Joueur** : Les mains des personnages assis reposent sur leurs cuisses au lieu de s'y enfoncer.
+- **Joueur** : Tes cheveux bougent dans le miroir comme sur ta tête, et les cils descendent avec les paupières.
+- **Joueur** : Les portraits venus d'un téléphone arrivent à l'endroit : le jeu les prenait couchés sur le côté, et n'y trouvait pas de visage.
+- **Joueur** : Dans le créateur de personnage, Échap ne ferme plus que la fenêtre de la photo, et non tout le créateur avec elle.
+- **Joueur** : Dans le créateur de personnage, un tirage au hasard à l'âge verrouillé donne des cheveux et une peau de cet âge.
+
 ## [0.1.0-rc.1] - 2026-12-29
 
 ## [0.1.0-dev.202612290826] - 2026-12-29

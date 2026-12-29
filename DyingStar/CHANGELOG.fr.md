@@ -28,6 +28,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **PlanetTech** : Les rochers et les plantes se posent jusqu'à vingt fois plus vite sur toutes les planètes : ils sont prêts plus tôt autour d'un joueur qui se déplace.
+- **PlanetTech** : Le serveur reste plus fluide quand des joueurs arrivent dans une zone que personne n'a encore visitée.
 - **PlanetTech** : Nova : les petits objets semés qu'on ne voit que de près sont dessinés par blocs plus petits.
 - **PlanetTech** : Le sol de Tarsis 3 est préparé plusieurs fois plus vite par le serveur, et il est identique au bit près sous Linux et Windows.
 - **PlanetTech** : Le sol des planètes se dessine plus vite quand l'occlusion ambiante ou les reflets d'écran sont allumés.

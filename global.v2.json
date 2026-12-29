@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T11:21:05.657111+00:00",
+  "generated_at": "2026-12-29T11:23:09.246060+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -183,6 +183,16 @@
               "type": "added",
               "area": "vehicles",
               "text": "Characters standing by a vehicle lift's railing rest a hand on it."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Rocks and plants are laid up to twenty times faster on every planet, so they are ready sooner around a player on the move."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "The server stays smoother when players reach an area nobody has visited yet."
             },
             {
               "type": "changed",
@@ -405,6 +415,16 @@
               "type": "added",
               "area": "vehicles",
               "text": "Un personnage arrêté près de la rampe d'un monte-véhicule y pose la main."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Les rochers et les plantes se posent jusqu'à vingt fois plus vite sur toutes les planètes : ils sont prêts plus tôt autour d'un joueur qui se déplace."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Le serveur reste plus fluide quand des joueurs arrivent dans une zone que personne n'a encore visitée."
             },
             {
               "type": "changed",

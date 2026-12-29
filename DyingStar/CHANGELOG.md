@@ -28,6 +28,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **PlanetTech**: Rocks and plants are laid up to twenty times faster on every planet, so they are ready sooner around a player on the move.
+- **PlanetTech**: The server stays smoother when players reach an area nobody has visited yet.
 - **PlanetTech**: Nova: small scattered objects seen from close only are drawn in smaller blocks.
 - **PlanetTech**: Tarsis 3's ground is prepared several times faster on the server, and is the same to the bit on Linux and Windows.
 - **PlanetTech**: The ground of the planets is drawn faster when ambient occlusion or screen-space reflections are on.

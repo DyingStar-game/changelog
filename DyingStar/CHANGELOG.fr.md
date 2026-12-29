@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **PlanetTech** : Canyons de Tarsis 3 : des parois en vraie roche brisée, avec des couches usées, des creux et des surplombs, solides pour les joueurs et les véhicules.
 - **PlanetTech** : Champs de cristaux de Tarsis 3 : un sol d'éclats laiteux et bleu-vert, des cristaux de quelques centimètres à 20 m, avec leur collision, qui virent au rouge et au violet quand l'étoile se couche.
 - **PlanetTech** : Nova : couleurs du soir pour la pierre d'un sol, qui suivent l'atmosphère de la planète, et bords plus doux pour ses plages.
 - **PlanetTech** : Plateaux de corindon de Tarsis 3 : roche en cristal brisé aux couleurs du sol, parois de canaux en relief et grands blocs, avec leur collision serveur.
@@ -28,6 +29,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **PlanetTech** : La roche d'un canyon est celle du sol qu'il coupe, au lieu des mêmes couches sur toute la planète.
 - **PlanetTech** : Les rochers et les plantes se posent jusqu'à vingt fois plus vite sur toutes les planètes : ils sont prêts plus tôt autour d'un joueur qui se déplace.
 - **PlanetTech** : Le serveur reste plus fluide quand des joueurs arrivent dans une zone que personne n'a encore visitée.
 - **PlanetTech** : Nova : les petits objets semés qu'on ne voit que de près sont dessinés par blocs plus petits.
@@ -47,6 +49,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **PlanetTech** : Au coucher du soleil, la lueur de l'étoile ne se voit plus devant la roche qui la cache.
 - **PlanetTech** : Grands massifs : le sol fin et sa collision sont maintenant là où se trouve le joueur, on ne traverse plus la montagne loin de son centre.
 - **PlanetTech** : Retour au sol plus fluide après un vol rapide, et plus de trous blancs le long des canaux.
 - **PlanetTech** : Les plateaux de corindon n'ont plus les pierres moyennes qui arrêtaient les véhicules : de petites pierres, et des gros blocs plus rares.

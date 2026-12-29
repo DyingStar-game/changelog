@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **PlanetTech**: Tarsis 3's canyons: walls of real broken rock, with worn beds, hollows and overhangs, solid for players and vehicles.
 - **PlanetTech**: Tarsis 3's crystal fields: a ground of milky and blue-green shards, crystals from a few centimetres to 20 m, with their collision, that turn red and purple as the star sets.
 - **PlanetTech**: Nova: evening colours for a ground's stone, following the planet's own atmosphere, and softer edges for its patches.
 - **PlanetTech**: Tarsis 3's corundum plateaus: broken crystal rock in the ground's own colours, canal walls in relief and great blocks, with their server collision.
@@ -28,6 +29,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **PlanetTech**: A canyon's rock is the one of the ground it is cut in, instead of the same beds all over the planet.
 - **PlanetTech**: Rocks and plants are laid up to twenty times faster on every planet, so they are ready sooner around a player on the move.
 - **PlanetTech**: The server stays smoother when players reach an area nobody has visited yet.
 - **PlanetTech**: Nova: small scattered objects seen from close only are drawn in smaller blocks.
@@ -47,6 +49,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **PlanetTech**: At sunset, the star's glow no longer shows in front of the rock that hides it.
 - **PlanetTech**: Large massifs: the fine ground and its collision are now where the player stands, one no longer walks through the mountain far from its centre.
 - **PlanetTech**: Smoother return to the ground after a fast flight, and no more white holes along the canals.
 - **PlanetTech**: The corundum plateaus no longer carry the medium boulders that stopped vehicles: small stones, and fewer great blocks.

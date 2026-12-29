@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T11:23:09.246060+00:00",
+  "generated_at": "2026-12-29T12:20:58.334944+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -107,6 +107,11 @@
             {
               "type": "added",
               "area": "planettech",
+              "text": "Tarsis 3's canyons: walls of real broken rock, with worn beds, hollows and overhangs, solid for players and vehicles."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
               "text": "Tarsis 3's crystal fields: a ground of milky and blue-green shards, crystals from a few centimetres to 20 m, with their collision, that turn red and purple as the star sets."
             },
             {
@@ -183,6 +188,11 @@
               "type": "added",
               "area": "vehicles",
               "text": "Characters standing by a vehicle lift's railing rest a hand on it."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "A canyon's rock is the one of the ground it is cut in, instead of the same beds all over the planet."
             },
             {
               "type": "changed",
@@ -267,6 +277,11 @@
             {
               "type": "fixed",
               "area": "planettech",
+              "text": "At sunset, the star's glow no longer shows in front of the rock that hides it."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
               "text": "Large massifs: the fine ground and its collision are now where the player stands, one no longer walks through the mountain far from its centre."
             },
             {
@@ -336,6 +351,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Canyons de Tarsis 3 : des parois en vraie roche brisée, avec des couches usées, des creux et des surplombs, solides pour les joueurs et les véhicules."
+            },
             {
               "type": "added",
               "area": "planettech",
@@ -419,6 +439,11 @@
             {
               "type": "changed",
               "area": "planettech",
+              "text": "La roche d'un canyon est celle du sol qu'il coupe, au lieu des mêmes couches sur toute la planète."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
               "text": "Les rochers et les plantes se posent jusqu'à vingt fois plus vite sur toutes les planètes : ils sont prêts plus tôt autour d'un joueur qui se déplace."
             },
             {
@@ -495,6 +520,11 @@
               "type": "changed",
               "area": "player",
               "text": "Les personnages tiennent dans leurs mains les caisses, les perforateurs et les clés."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Au coucher du soleil, la lueur de l'étoile ne se voit plus devant la roche qui la cache."
             },
             {
               "type": "fixed",

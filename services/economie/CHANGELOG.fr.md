@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-rc.1] - 2026-12-29
+
 ### Fixed
 
 - **Corporations** : La paie de la corporation verse de nouveau leur salaire aux membres, et prévient quand il n'y a personne à payer.

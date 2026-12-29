@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-rc.1] - 2026-12-29
+
 ### Fixed
 
 - **Corporations**: The corporation payroll pays its members again, and says so when there is no one to pay.

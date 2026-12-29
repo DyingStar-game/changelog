@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **PlanetTech**: Tarsis 3's corundum plateaus: broken crystal rock in the ground's own colours, canal walls in relief and great blocks, with their server collision.
+- **PlanetTech**: Mountains of giant crystals on the corundum plateaus, each in the colour of the plateau it stands on, with a worked passage from the plateau and to the grey rock.
+- **PlanetTech**: Tarsis 3's dust sea flows around the cliffs and stops at the coast; the inland canals are dry.
+- **PlanetTech**: Tarsis 3 from an orbit: currents in the dust sea, a blue rim, colour zones that blend into each other.
 - **Graphics**: Seen up close, hair and beards are drawn hair by hair: in the character creator, in mirrors and on the people next to you. A graphics option turns it off.
 - **Player**: Everyone has a complexion of their own: redness, shadows under the eyes and an uneven tone that change with age, skin tone and origin.
 - **Player**: New eye make-up in the character creator: eye shadow, a line over and under the eyes, mascara, and also a foundation and a blusher.
@@ -22,6 +26,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **PlanetTech**: Tarsis 3's ground is prepared several times faster on the server, and is the same to the bit on Linux and Windows.
+- **PlanetTech**: The ground of the planets is drawn faster when ambient occlusion or screen-space reflections are on.
 - **Player**: A character made from a photo or the webcam now comes from the photo alone: nothing of the character open in the creator is kept.
 - **Player**: Characters made from a photo look more like it: face, complexion, lines, haircut, beard, eyebrows and make-up, also when the head is turned, the light is dim, or the person smiles or wears glasses. Making one takes about 15 seconds.
 - **Player**: Random faces look like real people: their features go together, and their eyebrows, hair, eyes and skin suit their age, sex and origin.
@@ -36,6 +42,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **PlanetTech**: Large massifs: the fine ground and its collision are now where the player stands, one no longer walks through the mountain far from its centre.
+- **PlanetTech**: Smoother return to the ground after a fast flight, and no more white holes along the canals.
+- **PlanetTech**: The corundum plateaus no longer carry the medium boulders that stopped vehicles: small stones, and fewer great blocks.
 - **Graphics**: The lines, the pores and the folds of the skin are lit the right way up: they looked raised instead of hollow.
 - **Graphics**: The shaded side of a face is no longer orange, dark skins, lips and the whites of the eyes are no longer too red, and brown skins no longer look grey.
 - **Graphics**: White and fair hair no longer sparkles when the camera moves, and very short hair seen from a few metres is no longer a few black specks on a bare head.

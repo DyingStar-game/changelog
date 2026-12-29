@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T10:34:57.428924+00:00",
+  "generated_at": "2026-12-29T11:20:09.889684+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,26 @@
           "en": [
             {
               "type": "added",
+              "area": "planettech",
+              "text": "Tarsis 3's corundum plateaus: broken crystal rock in the ground's own colours, canal walls in relief and great blocks, with their server collision."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Mountains of giant crystals on the corundum plateaus, each in the colour of the plateau it stands on, with a worked passage from the plateau and to the grey rock."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Tarsis 3's dust sea flows around the cliffs and stops at the coast; the inland canals are dry."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Tarsis 3 from an orbit: currents in the dust sea, a blue rim, colour zones that blend into each other."
+            },
+            {
+              "type": "added",
               "area": "graphics",
               "text": "Seen up close, hair and beards are drawn hair by hair: in the character creator, in mirrors and on the people next to you. A graphics option turns it off."
             },
@@ -153,6 +173,16 @@
               "type": "added",
               "area": "vehicles",
               "text": "Characters standing by a vehicle lift's railing rest a hand on it."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Tarsis 3's ground is prepared several times faster on the server, and is the same to the bit on Linux and Windows."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "The ground of the planets is drawn faster when ambient occlusion or screen-space reflections are on."
             },
             {
               "type": "changed",
@@ -208,6 +238,21 @@
               "type": "changed",
               "area": "player",
               "text": "Characters hold crates, drills and wrenches in their hands."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Large massifs: the fine ground and its collision are now where the player stands, one no longer walks through the mountain far from its centre."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Smoother return to the ground after a fast flight, and no more white holes along the canals."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "The corundum plateaus no longer carry the medium boulders that stopped vehicles: small stones, and fewer great blocks."
             },
             {
               "type": "fixed",
@@ -268,6 +313,26 @@
           "fr": [
             {
               "type": "added",
+              "area": "planettech",
+              "text": "Plateaux de corindon de Tarsis 3 : roche en cristal brisé aux couleurs du sol, parois de canaux en relief et grands blocs, avec leur collision serveur."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Montagnes de cristaux géants sur les plateaux de corindon, chacune de la couleur du plateau qui la porte, avec un passage travaillé depuis le plateau et vers la roche grise."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "La mer de poussière de Tarsis 3 coule autour des falaises et s'arrête à la côte ; les canaux de l'intérieur sont secs."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Tarsis 3 vue d'orbite : des courants dans la mer de poussière, un bord bleu, des zones de couleur qui se fondent les unes dans les autres."
+            },
+            {
+              "type": "added",
               "area": "graphics",
               "text": "De près, les cheveux et les barbes sont dessinés poil par poil : dans le créateur de personnage, dans les miroirs et sur les personnes à côté de toi. Une option graphique permet de le désactiver."
             },
@@ -315,6 +380,16 @@
               "type": "added",
               "area": "vehicles",
               "text": "Un personnage arrêté près de la rampe d'un monte-véhicule y pose la main."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Le sol de Tarsis 3 est préparé plusieurs fois plus vite par le serveur, et il est identique au bit près sous Linux et Windows."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Le sol des planètes se dessine plus vite quand l'occlusion ambiante ou les reflets d'écran sont allumés."
             },
             {
               "type": "changed",
@@ -370,6 +445,21 @@
               "type": "changed",
               "area": "player",
               "text": "Les personnages tiennent dans leurs mains les caisses, les perforateurs et les clés."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Grands massifs : le sol fin et sa collision sont maintenant là où se trouve le joueur, on ne traverse plus la montagne loin de son centre."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Retour au sol plus fluide après un vol rapide, et plus de trous blancs le long des canaux."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Les plateaux de corindon n'ont plus les pierres moyennes qui arrêtaient les véhicules : de petites pierres, et des gros blocs plus rares."
             },
             {
               "type": "fixed",

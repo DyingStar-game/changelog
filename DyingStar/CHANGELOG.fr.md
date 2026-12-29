@@ -9,6 +9,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **PlanetTech** : Plateaux de corindon de Tarsis 3 : roche en cristal brisé aux couleurs du sol, parois de canaux en relief et grands blocs, avec leur collision serveur.
+- **PlanetTech** : Montagnes de cristaux géants sur les plateaux de corindon, chacune de la couleur du plateau qui la porte, avec un passage travaillé depuis le plateau et vers la roche grise.
+- **PlanetTech** : La mer de poussière de Tarsis 3 coule autour des falaises et s'arrête à la côte ; les canaux de l'intérieur sont secs.
+- **PlanetTech** : Tarsis 3 vue d'orbite : des courants dans la mer de poussière, un bord bleu, des zones de couleur qui se fondent les unes dans les autres.
 - **Graphismes** : De près, les cheveux et les barbes sont dessinés poil par poil : dans le créateur de personnage, dans les miroirs et sur les personnes à côté de toi. Une option graphique permet de le désactiver.
 - **Joueur** : Chacun a son propre teint : des rougeurs, des cernes et des nuances qui changent avec l'âge, la couleur de peau et l'origine.
 - **Joueur** : Nouveau maquillage des yeux dans le créateur de personnage : fard, trait au-dessus et au-dessous des yeux, mascara, et aussi un fond de teint et un blush.
@@ -22,6 +26,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **PlanetTech** : Le sol de Tarsis 3 est préparé plusieurs fois plus vite par le serveur, et il est identique au bit près sous Linux et Windows.
+- **PlanetTech** : Le sol des planètes se dessine plus vite quand l'occlusion ambiante ou les reflets d'écran sont allumés.
 - **Joueur** : Un personnage créé d'après une photo ou la webcam vient maintenant de la photo seule : rien du personnage ouvert dans le créateur n'est gardé.
 - **Joueur** : Les personnages créés d'après une photo lui ressemblent davantage : visage, teint, rides, coupe, barbe, sourcils et maquillage, même si la tête est tournée, la lumière faible, ou si la personne sourit ou porte des lunettes. La création prend une quinzaine de secondes.
 - **Joueur** : Les visages au hasard ressemblent à de vraies personnes : leurs traits vont ensemble, et leurs sourcils, leurs cheveux, leurs yeux et leur peau vont avec leur âge, leur sexe et leur origine.
@@ -36,6 +42,9 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **PlanetTech** : Grands massifs : le sol fin et sa collision sont maintenant là où se trouve le joueur, on ne traverse plus la montagne loin de son centre.
+- **PlanetTech** : Retour au sol plus fluide après un vol rapide, et plus de trous blancs le long des canaux.
+- **PlanetTech** : Les plateaux de corindon n'ont plus les pierres moyennes qui arrêtaient les véhicules : de petites pierres, et des gros blocs plus rares.
 - **Graphismes** : Les rides, les pores et les plis de la peau sont éclairés dans le bon sens : ils semblaient en relief au lieu d'être creux.
 - **Graphismes** : Le côté à l'ombre d'un visage n'est plus orange, les peaux foncées, les lèvres et le blanc des yeux ne sont plus trop rouges, et les peaux brunes ne tirent plus sur le gris.
 - **Graphismes** : Les cheveux blancs et clairs ne scintillent plus quand la caméra bouge, et les cheveux très courts vus à quelques mètres ne sont plus quelques points noirs sur un crâne nu.

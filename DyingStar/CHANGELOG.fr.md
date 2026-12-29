@@ -9,6 +9,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **PlanetTech** : Champs de cristaux de Tarsis 3 : un sol d'éclats laiteux et bleu-vert, des cristaux de quelques centimètres à 20 m, avec leur collision, qui virent au rouge et au violet quand l'étoile se couche.
+- **PlanetTech** : Nova : couleurs du soir pour la pierre d'un sol, qui suivent l'atmosphère de la planète, et bords plus doux pour ses plages.
 - **PlanetTech** : Plateaux de corindon de Tarsis 3 : roche en cristal brisé aux couleurs du sol, parois de canaux en relief et grands blocs, avec leur collision serveur.
 - **PlanetTech** : Montagnes de cristaux géants sur les plateaux de corindon, chacune de la couleur du plateau qui la porte, avec un passage travaillé depuis le plateau et vers la roche grise.
 - **PlanetTech** : La mer de poussière de Tarsis 3 coule autour des falaises et s'arrête à la côte ; les canaux de l'intérieur sont secs.
@@ -26,6 +28,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **PlanetTech** : Nova : les petits objets semés qu'on ne voit que de près sont dessinés par blocs plus petits.
 - **PlanetTech** : Le sol de Tarsis 3 est préparé plusieurs fois plus vite par le serveur, et il est identique au bit près sous Linux et Windows.
 - **PlanetTech** : Le sol des planètes se dessine plus vite quand l'occlusion ambiante ou les reflets d'écran sont allumés.
 - **Joueur** : Un personnage créé d'après une photo ou la webcam vient maintenant de la photo seule : rien du personnage ouvert dans le créateur n'est gardé.

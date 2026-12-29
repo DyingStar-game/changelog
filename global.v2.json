@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T11:20:09.889684+00:00",
+  "generated_at": "2026-12-29T11:21:05.657111+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -107,6 +107,16 @@
             {
               "type": "added",
               "area": "planettech",
+              "text": "Tarsis 3's crystal fields: a ground of milky and blue-green shards, crystals from a few centimetres to 20 m, with their collision, that turn red and purple as the star sets."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Nova: evening colours for a ground's stone, following the planet's own atmosphere, and softer edges for its patches."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
               "text": "Tarsis 3's corundum plateaus: broken crystal rock in the ground's own colours, canal walls in relief and great blocks, with their server collision."
             },
             {
@@ -173,6 +183,11 @@
               "type": "added",
               "area": "vehicles",
               "text": "Characters standing by a vehicle lift's railing rest a hand on it."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Nova: small scattered objects seen from close only are drawn in smaller blocks."
             },
             {
               "type": "changed",
@@ -314,6 +329,16 @@
             {
               "type": "added",
               "area": "planettech",
+              "text": "Champs de cristaux de Tarsis 3 : un sol d'éclats laiteux et bleu-vert, des cristaux de quelques centimètres à 20 m, avec leur collision, qui virent au rouge et au violet quand l'étoile se couche."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Nova : couleurs du soir pour la pierre d'un sol, qui suivent l'atmosphère de la planète, et bords plus doux pour ses plages."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
               "text": "Plateaux de corindon de Tarsis 3 : roche en cristal brisé aux couleurs du sol, parois de canaux en relief et grands blocs, avec leur collision serveur."
             },
             {
@@ -380,6 +405,11 @@
               "type": "added",
               "area": "vehicles",
               "text": "Un personnage arrêté près de la rampe d'un monte-véhicule y pose la main."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Nova : les petits objets semés qu'on ne voit que de près sont dessinés par blocs plus petits."
             },
             {
               "type": "changed",

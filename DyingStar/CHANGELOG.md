@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **PlanetTech**: Tarsis 3's crystal fields: a ground of milky and blue-green shards, crystals from a few centimetres to 20 m, with their collision, that turn red and purple as the star sets.
+- **PlanetTech**: Nova: evening colours for a ground's stone, following the planet's own atmosphere, and softer edges for its patches.
 - **PlanetTech**: Tarsis 3's corundum plateaus: broken crystal rock in the ground's own colours, canal walls in relief and great blocks, with their server collision.
 - **PlanetTech**: Mountains of giant crystals on the corundum plateaus, each in the colour of the plateau it stands on, with a worked passage from the plateau and to the grey rock.
 - **PlanetTech**: Tarsis 3's dust sea flows around the cliffs and stops at the coast; the inland canals are dry.
@@ -26,6 +28,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **PlanetTech**: Nova: small scattered objects seen from close only are drawn in smaller blocks.
 - **PlanetTech**: Tarsis 3's ground is prepared several times faster on the server, and is the same to the bit on Linux and Windows.
 - **PlanetTech**: The ground of the planets is drawn faster when ambient occlusion or screen-space reflections are on.
 - **Player**: A character made from a photo or the webcam now comes from the photo alone: nothing of the character open in the creator is kept.

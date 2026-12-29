@@ -29,6 +29,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Minage** : Casser la paroi d'une mine projette maintenant de vrais éclats de roche, de la poussière et des étincelles, et des gravats s'accumulent à son pied.
 - **PlanetTech** : La roche d'un canyon est celle du sol qu'il coupe, au lieu des mêmes couches sur toute la planète.
 - **PlanetTech** : Les rochers et les plantes se posent jusqu'à vingt fois plus vite sur toutes les planètes : ils sont prêts plus tôt autour d'un joueur qui se déplace.
 - **PlanetTech** : Le serveur reste plus fluide quand des joueurs arrivent dans une zone que personne n'a encore visitée.
@@ -49,6 +50,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Minage** : La foreuse ne s'enfonce plus dans la paroi qu'elle perce.
 - **PlanetTech** : Au coucher du soleil, la lueur de l'étoile ne se voit plus devant la roche qui la cache.
 - **PlanetTech** : Grands massifs : le sol fin et sa collision sont maintenant là où se trouve le joueur, on ne traverse plus la montagne loin de son centre.
 - **PlanetTech** : Retour au sol plus fluide après un vol rapide, et plus de trous blancs le long des canaux.

@@ -29,6 +29,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Mining**: Breaking a mine's wall now throws real chips of rock, dust and sparks, and rubble gathers at its foot.
 - **PlanetTech**: A canyon's rock is the one of the ground it is cut in, instead of the same beds all over the planet.
 - **PlanetTech**: Rocks and plants are laid up to twenty times faster on every planet, so they are ready sooner around a player on the move.
 - **PlanetTech**: The server stays smoother when players reach an area nobody has visited yet.
@@ -49,6 +50,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Mining**: The mining tool no longer sinks into the wall it drills.
 - **PlanetTech**: At sunset, the star's glow no longer shows in front of the rock that hides it.
 - **PlanetTech**: Large massifs: the fine ground and its collision are now where the player stands, one no longer walks through the mountain far from its centre.
 - **PlanetTech**: Smoother return to the ground after a fast flight, and no more white holes along the canals.

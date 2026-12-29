@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T12:20:58.334944+00:00",
+  "generated_at": "2026-12-29T12:21:45.725001+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -191,6 +191,11 @@
             },
             {
               "type": "changed",
+              "area": "mining",
+              "text": "Breaking a mine's wall now throws real chips of rock, dust and sparks, and rubble gathers at its foot."
+            },
+            {
+              "type": "changed",
               "area": "planettech",
               "text": "A canyon's rock is the one of the ground it is cut in, instead of the same beds all over the planet."
             },
@@ -273,6 +278,11 @@
               "type": "changed",
               "area": "player",
               "text": "Characters hold crates, drills and wrenches in their hands."
+            },
+            {
+              "type": "fixed",
+              "area": "mining",
+              "text": "The mining tool no longer sinks into the wall it drills."
             },
             {
               "type": "fixed",
@@ -438,6 +448,11 @@
             },
             {
               "type": "changed",
+              "area": "mining",
+              "text": "Casser la paroi d'une mine projette maintenant de vrais éclats de roche, de la poussière et des étincelles, et des gravats s'accumulent à son pied."
+            },
+            {
+              "type": "changed",
               "area": "planettech",
               "text": "La roche d'un canyon est celle du sol qu'il coupe, au lieu des mêmes couches sur toute la planète."
             },
@@ -520,6 +535,11 @@
               "type": "changed",
               "area": "player",
               "text": "Les personnages tiennent dans leurs mains les caisses, les perforateurs et les clés."
+            },
+            {
+              "type": "fixed",
+              "area": "mining",
+              "text": "La foreuse ne s'enfonce plus dans la paroi qu'elle perce."
             },
             {
               "type": "fixed",

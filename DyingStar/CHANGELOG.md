@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-dev.202612290826] - 2026-12-29
+
 ### Changed
 
 - **Mining**: The rock of the village mines looks raw and dull instead of polished, and the blocks that fall from a wall have sharp edges and keep its colour.

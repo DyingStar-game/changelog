@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T16:56:19.651991+00:00",
+  "generated_at": "2026-12-29T08:51:05.062265+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,243 +103,254 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "changed",
-              "area": "mining",
-              "text": "The rock of the village mines looks raw and dull instead of polished, and the blocks that fall from a wall have sharp edges and keep its colour."
-            },
-            {
-              "type": "changed",
-              "area": "mining",
-              "text": "In the mines, a cut rock shows as much gold as it holds: the richer the rock, the more gold on its cut faces."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Going down a mine that has already been dug no longer makes the game stutter for several seconds."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Walking through a village is smoother: mission kiosks, dented trucks, shelves, lifts and home interiors cause fewer hitches."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Going down a mine full of cut rocks no longer drops the frame rate as much: the pieces are shaped in the background."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Rocks, crates and other loose objects lying still no longer all start moving when you come near: they stay at rest until something touches them."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Rocks no longer float beside the roads and railways dug into a slope: they stand on the cutting's walls."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Big rocks no longer lie across the roads."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "The wrist DataPad no longer beeps in a loop for simple information, such as a slow arrival in the world."
-            },
-            {
-              "type": "fixed",
-              "area": "economy",
-              "text": "The corporation payroll shows how many members were paid and how much, or that no one could be paid."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "The creator of a mission is told when a player accepts it, and players are shown by name rather than by a code."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "Hair, volcano smoke and glows, and dust devils fade into dust seas and storms like everything else."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "The wrist DataPad's screen no longer shakes or slides while you read it."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "The map's scale, markers, weather and pointer no longer flicker, and the map no longer slows the game down."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "The map no longer shows a dark square under the player."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "The vehicle to repair is orange on the map, before and after accepting the mission, and Locate centres on it."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "Ships have their icon on the map."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "The head torch no longer swings with every step and turn: it only follows your view, with a slow breath."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Railways, graded roads, bridges and the ground beside them are now the same for the server and every player, whatever order the map downloads in."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "No more bridges laid over whole ground after a start with nothing downloaded yet, and bridges that come late now appear for the players too."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Walking through a village no longer freezes your character for a moment every two seconds."
-            },
-            {
-              "type": "fixed",
-              "area": "mining",
-              "text": "What lay on a rock that is picked up or cut now falls instead of staying in the air."
-            },
-            {
-              "type": "fixed",
-              "area": "social",
-              "text": "The text chat and notifications reconnect on their own after a lost connection, instead of staying silent until the game is restarted."
-            }
-          ],
-          "fr": [
-            {
-              "type": "changed",
-              "area": "mining",
-              "text": "La roche des mines de village a un aspect brut et mat au lieu de poli, et les blocs tombés d'une paroi ont des arêtes vives et gardent sa couleur."
-            },
-            {
-              "type": "changed",
-              "area": "mining",
-              "text": "Dans les mines, un rocher coupé montre autant d'or qu'il en contient : plus il est riche, plus ses faces coupées sont dorées."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Descendre dans une mine déjà creusée ne fait plus saccader le jeu pendant plusieurs secondes."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Marcher dans un village est plus fluide : les bornes de mission, les camions cabossés, les étagères, les élévateurs et les intérieurs des logements causent moins d'à-coups."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Descendre dans une mine pleine de rochers coupés fait moins chuter le nombre d'images par seconde : les morceaux sont taillés en arrière-plan."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Les rochers, caisses et autres objets posés au sol ne se remettent plus tous à bouger à ton approche : ils restent au repos tant que rien ne les touche."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Les rochers ne flottent plus au bord des routes et des voies ferrées creusées dans une pente : ils sont posés sur les parois de la tranchée."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Les gros rochers ne débordent plus sur les routes."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "Le DataPad du poignet ne sonne plus en boucle pour une simple information, comme une arrivée lente dans le monde."
-            },
-            {
-              "type": "fixed",
-              "area": "economy",
-              "text": "La paie de la corporation indique combien de membres ont été payés et pour quel montant, ou que personne n'a pu l'être."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "Le créateur d'une mission est prévenu quand un joueur l'accepte, et les joueurs sont affichés par leur nom plutôt que par un code."
-            },
-            {
-              "type": "fixed",
-              "area": "weather",
-              "text": "Les cheveux, les fumées et lueurs des volcans et les tourbillons s'effacent dans les mers de poussière et les tempêtes comme le reste."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "L'écran du DataPad du poignet ne tremble plus et ne glisse plus pendant la lecture."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "L'échelle, les marqueurs, la météo et le pointeur de la carte ne clignotent plus, et la carte ne ralentit plus le jeu."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "La carte n'affiche plus de carré noir sous le joueur."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "Le véhicule à réparer est orange sur la carte, avant et après l'acceptation de la mission, et « Localiser » centre la vue dessus."
-            },
-            {
-              "type": "fixed",
-              "area": "star-map",
-              "text": "Les vaisseaux ont leur icône sur la carte."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "La lampe frontale ne balance plus à chaque pas et à chaque virage : elle suit seulement le regard, avec une lente respiration."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Les voies ferrées, les routes en pente, les ponts et le sol qui les borde sont maintenant les mêmes pour le serveur et tous les joueurs, quel que soit l'ordre de téléchargement de la carte."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Plus de ponts posés sur un sol intact après un démarrage sans rien de téléchargé, et les ponts arrivés en retard apparaissent maintenant aussi chez les joueurs."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Marcher dans un village ne fige plus ton personnage un court instant toutes les deux secondes."
-            },
-            {
-              "type": "fixed",
-              "area": "mining",
-              "text": "Ce qui reposait sur un rocher ramassé ou coupé tombe désormais au lieu de rester en l'air."
-            },
-            {
-              "type": "fixed",
-              "area": "social",
-              "text": "Le chat texte et les notifications se reconnectent tout seuls après une coupure, au lieu de rester muets jusqu'au redémarrage du jeu."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.1.0-dev.202612290826",
+          "date": "2026-12-29",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "changed",
+                "area": "mining",
+                "text": "The rock of the village mines looks raw and dull instead of polished, and the blocks that fall from a wall have sharp edges and keep its colour."
+              },
+              {
+                "type": "changed",
+                "area": "mining",
+                "text": "In the mines, a cut rock shows as much gold as it holds: the richer the rock, the more gold on its cut faces."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Going down a mine that has already been dug no longer makes the game stutter for several seconds."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Walking through a village is smoother: mission kiosks, dented trucks, shelves, lifts and home interiors cause fewer hitches."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Going down a mine full of cut rocks no longer drops the frame rate as much: the pieces are shaped in the background."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Rocks, crates and other loose objects lying still no longer all start moving when you come near: they stay at rest until something touches them."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Rocks no longer float beside the roads and railways dug into a slope: they stand on the cutting's walls."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Big rocks no longer lie across the roads."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "The wrist DataPad no longer beeps in a loop for simple information, such as a slow arrival in the world."
+              },
+              {
+                "type": "fixed",
+                "area": "economy",
+                "text": "The corporation payroll shows how many members were paid and how much, or that no one could be paid."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "The creator of a mission is told when a player accepts it, and players are shown by name rather than by a code."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "Hair, volcano smoke and glows, and dust devils fade into dust seas and storms like everything else."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "The wrist DataPad's screen no longer shakes or slides while you read it."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "The map's scale, markers, weather and pointer no longer flicker, and the map no longer slows the game down."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "The map no longer shows a dark square under the player."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "The vehicle to repair is orange on the map, before and after accepting the mission, and Locate centres on it."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "Ships have their icon on the map."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "The head torch no longer swings with every step and turn: it only follows your view, with a slow breath."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Railways, graded roads, bridges and the ground beside them are now the same for the server and every player, whatever order the map downloads in."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "No more bridges laid over whole ground after a start with nothing downloaded yet, and bridges that come late now appear for the players too."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Walking through a village no longer freezes your character for a moment every two seconds."
+              },
+              {
+                "type": "fixed",
+                "area": "mining",
+                "text": "What lay on a rock that is picked up or cut now falls instead of staying in the air."
+              },
+              {
+                "type": "fixed",
+                "area": "social",
+                "text": "The text chat and notifications reconnect on their own after a lost connection, instead of staying silent until the game is restarted."
+              }
+            ],
+            "fr": [
+              {
+                "type": "changed",
+                "area": "mining",
+                "text": "La roche des mines de village a un aspect brut et mat au lieu de poli, et les blocs tombés d'une paroi ont des arêtes vives et gardent sa couleur."
+              },
+              {
+                "type": "changed",
+                "area": "mining",
+                "text": "Dans les mines, un rocher coupé montre autant d'or qu'il en contient : plus il est riche, plus ses faces coupées sont dorées."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Descendre dans une mine déjà creusée ne fait plus saccader le jeu pendant plusieurs secondes."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Marcher dans un village est plus fluide : les bornes de mission, les camions cabossés, les étagères, les élévateurs et les intérieurs des logements causent moins d'à-coups."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Descendre dans une mine pleine de rochers coupés fait moins chuter le nombre d'images par seconde : les morceaux sont taillés en arrière-plan."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Les rochers, caisses et autres objets posés au sol ne se remettent plus tous à bouger à ton approche : ils restent au repos tant que rien ne les touche."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Les rochers ne flottent plus au bord des routes et des voies ferrées creusées dans une pente : ils sont posés sur les parois de la tranchée."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Les gros rochers ne débordent plus sur les routes."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "Le DataPad du poignet ne sonne plus en boucle pour une simple information, comme une arrivée lente dans le monde."
+              },
+              {
+                "type": "fixed",
+                "area": "economy",
+                "text": "La paie de la corporation indique combien de membres ont été payés et pour quel montant, ou que personne n'a pu l'être."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "Le créateur d'une mission est prévenu quand un joueur l'accepte, et les joueurs sont affichés par leur nom plutôt que par un code."
+              },
+              {
+                "type": "fixed",
+                "area": "weather",
+                "text": "Les cheveux, les fumées et lueurs des volcans et les tourbillons s'effacent dans les mers de poussière et les tempêtes comme le reste."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "L'écran du DataPad du poignet ne tremble plus et ne glisse plus pendant la lecture."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "L'échelle, les marqueurs, la météo et le pointeur de la carte ne clignotent plus, et la carte ne ralentit plus le jeu."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "La carte n'affiche plus de carré noir sous le joueur."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "Le véhicule à réparer est orange sur la carte, avant et après l'acceptation de la mission, et « Localiser » centre la vue dessus."
+              },
+              {
+                "type": "fixed",
+                "area": "star-map",
+                "text": "Les vaisseaux ont leur icône sur la carte."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "La lampe frontale ne balance plus à chaque pas et à chaque virage : elle suit seulement le regard, avec une lente respiration."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Les voies ferrées, les routes en pente, les ponts et le sol qui les borde sont maintenant les mêmes pour le serveur et tous les joueurs, quel que soit l'ordre de téléchargement de la carte."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Plus de ponts posés sur un sol intact après un démarrage sans rien de téléchargé, et les ponts arrivés en retard apparaissent maintenant aussi chez les joueurs."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Marcher dans un village ne fige plus ton personnage un court instant toutes les deux secondes."
+              },
+              {
+                "type": "fixed",
+                "area": "mining",
+                "text": "Ce qui reposait sur un rocher ramassé ou coupé tombe désormais au lieu de rester en l'air."
+              },
+              {
+                "type": "fixed",
+                "area": "social",
+                "text": "Le chat texte et les notifications se reconnectent tout seuls après une coupure, au lieu de rester muets jusqu'au redémarrage du jeu."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0-alpha.2",
           "date": "2026-12-22",

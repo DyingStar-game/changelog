@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.1.0-dev.202612290826] - 2026-12-29
+
 ### Changed
 
 - **Minage** : La roche des mines de village a un aspect brut et mat au lieu de poli, et les blocs tombés d'une paroi ont des arêtes vives et gardent sa couleur.

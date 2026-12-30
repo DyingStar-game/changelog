@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T22:04:53.175652+00:00",
+  "generated_at": "2026-12-30T22:26:31.225801+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -104,6 +104,16 @@
         "url": null,
         "entries": {
           "en": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Eight kinds of Earth-like mountains with carved valleys, screes and wooded slopes."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Granite kopjes on the savanna, and limestone towers covered in plants in the jungle."
+            },
             {
               "type": "added",
               "area": "planettech",
@@ -436,6 +446,16 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Huit sortes de montagnes comme sur Terre, avec des vallées creusées, des éboulis et des pentes boisées."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Des kopjes de granite dans la savane, et des pitons de calcaire couverts de plantes dans la jungle."
+            },
             {
               "type": "added",
               "area": "planettech",

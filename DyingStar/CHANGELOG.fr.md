@@ -9,6 +9,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **PlanetTech** : Huit sortes de montagnes comme sur Terre, avec des vallées creusées, des éboulis et des pentes boisées.
+- **PlanetTech** : Des kopjes de granite dans la savane, et des pitons de calcaire couverts de plantes dans la jungle.
 - **PlanetTech** : Des fleuves qui descendent à la mer dans leur propre lit, avec des rapides, des cascades, de la brume et des arcs-en-ciel, et une grotte à trouver derrière l'eau.
 - **PlanetTech** : Des marais et des lacs turquoise, avec des racines, des îles et des feuilles qui flottent.
 - **PlanetTech** : Des océans avec de vraies vagues levées par le vent, de l'écume, des embruns, et des rouleaux qui déferlent sur des plages calculées.

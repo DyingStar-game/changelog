@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **PlanetTech**: Eight kinds of Earth-like mountains with carved valleys, screes and wooded slopes.
+- **PlanetTech**: Granite kopjes on the savanna, and limestone towers covered in plants in the jungle.
 - **PlanetTech**: Rivers that run down to the sea in beds of their own, with rapids, waterfalls, mist and rainbows, and a cave to find behind the water.
 - **PlanetTech**: Turquoise marshes and lakes, with roots, islands and floating leaves.
 - **PlanetTech**: Oceans with real waves raised by the wind, foam, spray, and surf that breaks on computed beaches.

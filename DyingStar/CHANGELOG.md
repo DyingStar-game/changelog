@@ -30,6 +30,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Performance**: Fewer hitches while the ground ahead of you is being fetched, and when you climb or descend fast.
 - **PlanetTech**: The sand desert's dunes have sharp winding crests and real slip faces, the same for players and for the server.
 - **Mining**: Breaking a mine's wall now throws real chips of rock, dust and sparks, and rubble gathers at its foot.
 - **PlanetTech**: A canyon's rock is the one of the ground it is cut in, instead of the same beds all over the planet.
@@ -52,6 +53,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Graphics**: Meadow, forest and lunar grounds are no longer nearly black in full sunlight.
+- **PlanetTech**: Heights are now right where the large faces of a planet's map meet.
+- **PlanetTech**: A damaged piece of the map is fetched again instead of leaving a bare patch of ground at every session.
 - **Mining**: The mining tool no longer sinks into the wall it drills.
 - **PlanetTech**: At sunset, the star's glow no longer shows in front of the rock that hides it.
 - **PlanetTech**: Large massifs: the fine ground and its collision are now where the player stands, one no longer walks through the mountain far from its centre.

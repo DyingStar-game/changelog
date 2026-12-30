@@ -30,6 +30,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Performances** : Moins d'à-coups pendant que le sol devant vous est récupéré, et quand vous montez ou descendez vite.
 - **PlanetTech** : Les dunes du désert de sable ont des crêtes fines et sinueuses et de vraies faces d'avalanche, les mêmes pour les joueurs et pour le serveur.
 - **Minage** : Casser la paroi d'une mine projette maintenant de vrais éclats de roche, de la poussière et des étincelles, et des gravats s'accumulent à son pied.
 - **PlanetTech** : La roche d'un canyon est celle du sol qu'il coupe, au lieu des mêmes couches sur toute la planète.
@@ -52,6 +53,9 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Graphismes** : Les sols de prairie, de forêt et de lune ne sont plus presque noirs en plein soleil.
+- **PlanetTech** : Les hauteurs sont maintenant justes là où les grandes faces de la carte d'une planète se rejoignent.
+- **PlanetTech** : Un morceau de carte abîmé est récupéré de nouveau, au lieu de laisser un sol nu à chaque partie.
 - **Minage** : La foreuse ne s'enfonce plus dans la paroi qu'elle perce.
 - **PlanetTech** : Au coucher du soleil, la lueur de l'étoile ne se voit plus devant la roche qui la cache.
 - **PlanetTech** : Grands massifs : le sol fin et sa collision sont maintenant là où se trouve le joueur, on ne traverse plus la montagne loin de son centre.

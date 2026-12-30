@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T12:14:31.048050+00:00",
+  "generated_at": "2026-12-30T13:15:48.360245+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -196,6 +196,11 @@
             },
             {
               "type": "changed",
+              "area": "performance",
+              "text": "Fewer hitches while the ground ahead of you is being fetched, and when you climb or descend fast."
+            },
+            {
+              "type": "changed",
               "area": "planettech",
               "text": "The sand desert's dunes have sharp winding crests and real slip faces, the same for players and for the server."
             },
@@ -288,6 +293,21 @@
               "type": "changed",
               "area": "player",
               "text": "Characters hold crates, drills and wrenches in their hands."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Meadow, forest and lunar grounds are no longer nearly black in full sunlight."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Heights are now right where the large faces of a planet's map meet."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "A damaged piece of the map is fetched again instead of leaving a bare patch of ground at every session."
             },
             {
               "type": "fixed",
@@ -463,6 +483,11 @@
             },
             {
               "type": "changed",
+              "area": "performance",
+              "text": "Moins d'à-coups pendant que le sol devant vous est récupéré, et quand vous montez ou descendez vite."
+            },
+            {
+              "type": "changed",
               "area": "planettech",
               "text": "Les dunes du désert de sable ont des crêtes fines et sinueuses et de vraies faces d'avalanche, les mêmes pour les joueurs et pour le serveur."
             },
@@ -555,6 +580,21 @@
               "type": "changed",
               "area": "player",
               "text": "Les personnages tiennent dans leurs mains les caisses, les perforateurs et les clés."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Les sols de prairie, de forêt et de lune ne sont plus presque noirs en plein soleil."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Les hauteurs sont maintenant justes là où les grandes faces de la carte d'une planète se rejoignent."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Un morceau de carte abîmé est récupéré de nouveau, au lieu de laisser un sol nu à chaque partie."
             },
             {
               "type": "fixed",

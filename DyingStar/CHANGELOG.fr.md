@@ -9,6 +9,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **PlanetTech** : Une jungle dense, une forêt tempérée aux couleurs d'automne avec ses clairières, et des savanes et des prairies en vrais brins d'herbe qui plient sous le vent.
+- **PlanetTech** : Des plages de sable avec du bois flotté, de l'herbe de dune et des cocotiers.
 - **PlanetTech** : Huit sortes de montagnes comme sur Terre, avec des vallées creusées, des éboulis et des pentes boisées.
 - **PlanetTech** : Des kopjes de granite dans la savane, et des pitons de calcaire couverts de plantes dans la jungle.
 - **PlanetTech** : Des fleuves qui descendent à la mer dans leur propre lit, avec des rapides, des cascades, de la brume et des arcs-en-ciel, et une grotte à trouver derrière l'eau.

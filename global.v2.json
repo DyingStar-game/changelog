@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T22:26:31.225801+00:00",
+  "generated_at": "2026-12-30T22:33:11.763909+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -104,6 +104,16 @@
         "url": null,
         "entries": {
           "en": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "A dense jungle, an autumn-coloured temperate forest with clearings, and savannas and meadows of real blades of grass that bend in the wind."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Sandy beaches with driftwood, dune grass and coconut trees."
+            },
             {
               "type": "added",
               "area": "planettech",
@@ -446,6 +456,16 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Une jungle dense, une forêt tempérée aux couleurs d'automne avec ses clairières, et des savanes et des prairies en vrais brins d'herbe qui plient sous le vent."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Des plages de sable avec du bois flotté, de l'herbe de dune et des cocotiers."
+            },
             {
               "type": "added",
               "area": "planettech",

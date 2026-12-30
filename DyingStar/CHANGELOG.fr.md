@@ -9,6 +9,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **PlanetTech** : Des fleuves qui descendent à la mer dans leur propre lit, avec des rapides, des cascades, de la brume et des arcs-en-ciel, et une grotte à trouver derrière l'eau.
+- **PlanetTech** : Des marais et des lacs turquoise, avec des racines, des îles et des feuilles qui flottent.
 - **PlanetTech** : Des océans avec de vraies vagues levées par le vent, de l'écume, des embruns, et des rouleaux qui déferlent sur des plages calculées.
 - **Joueur** : On peut marcher dans l'eau, nager sur les vagues et plonger, avec la lumière de la surface au-dessus de soi.
 - **Objets** : Les caisses, les véhicules et les vaisseaux flottent, dérivent, se remplissent d'eau et coulent.

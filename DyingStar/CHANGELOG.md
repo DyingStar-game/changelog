@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **PlanetTech**: Rivers that run down to the sea in beds of their own, with rapids, waterfalls, mist and rainbows, and a cave to find behind the water.
+- **PlanetTech**: Turquoise marshes and lakes, with roots, islands and floating leaves.
 - **PlanetTech**: Oceans with real waves raised by the wind, foam, spray, and surf that breaks on computed beaches.
 - **Player**: You can wade, swim on the waves and dive, with the light of the surface above you.
 - **Props**: Crates, vehicles and ships float, drift, fill with water and sink.

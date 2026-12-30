@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T22:02:45.277945+00:00",
+  "generated_at": "2026-12-30T22:04:53.175652+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -104,6 +104,16 @@
         "url": null,
         "entries": {
           "en": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Rivers that run down to the sea in beds of their own, with rapids, waterfalls, mist and rainbows, and a cave to find behind the water."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Turquoise marshes and lakes, with roots, islands and floating leaves."
+            },
             {
               "type": "added",
               "area": "planettech",
@@ -426,6 +436,16 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Des fleuves qui descendent à la mer dans leur propre lit, avec des rapides, des cascades, de la brume et des arcs-en-ciel, et une grotte à trouver derrière l'eau."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Des marais et des lacs turquoise, avec des racines, des îles et des feuilles qui flottent."
+            },
             {
               "type": "added",
               "area": "planettech",

@@ -7,8 +7,6 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
-## [0.1.0] - 2026-12-30
-
 ### Added
 
 - **PlanetTech** : Désert de sable de Tarsis 3 : un nouveau sable crème ridé par le vent, avec des cristaux dans les creux, qui devient pourpre le soir et luit faiblement la nuit.
@@ -70,6 +68,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 - **Joueur** : Les portraits venus d'un téléphone arrivent à l'endroit : le jeu les prenait couchés sur le côté, et n'y trouvait pas de visage.
 - **Joueur** : Dans le créateur de personnage, Échap ne ferme plus que la fenêtre de la photo, et non tout le créateur avec elle.
 - **Joueur** : Dans le créateur de personnage, un tirage au hasard à l'âge verrouillé donne des cheveux et une peau de cet âge.
+
+## [0.1.0] - 2026-12-30
 
 ## [0.1.0-rc.1] - 2026-12-29
 

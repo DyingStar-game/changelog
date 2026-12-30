@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T13:15:48.360245+00:00",
+  "generated_at": "2026-12-30T17:17:28.346306+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,16 @@
           "en": [
             {
               "type": "added",
+              "area": "weather",
+              "text": "Planets with water have real weather: volumetric clouds you can fly through, rain, thunderstorms with lightning, and sunbeams between the clouds."
+            },
+            {
+              "type": "added",
+              "area": "weather",
+              "text": "A rare giant cyclone, visible from orbit, with a calm eye. Its wind pushes walkers, vehicles and ships."
+            },
+            {
+              "type": "added",
               "area": "planettech",
               "text": "Tarsis 3's sand desert: a new cream sand rippled by the wind, with crystals in the hollows, that turns purple in the evening and glows faintly at night."
             },
@@ -193,6 +203,11 @@
               "type": "added",
               "area": "vehicles",
               "text": "Characters standing by a vehicle lift's railing rest a hand on it."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "The system's star is drawn from its real size and temperature, the same from the ground, from orbit and up close."
             },
             {
               "type": "changed",
@@ -393,6 +408,16 @@
           "fr": [
             {
               "type": "added",
+              "area": "weather",
+              "text": "Les planètes qui ont de l'eau ont une vraie météo : des nuages en volume que l'on traverse, de la pluie, des orages avec leurs éclairs, et des rayons de soleil entre les nuages."
+            },
+            {
+              "type": "added",
+              "area": "weather",
+              "text": "Un cyclone géant et rare, visible depuis l'orbite, avec un œil calme. Son vent pousse les marcheurs, les véhicules et les vaisseaux."
+            },
+            {
+              "type": "added",
               "area": "planettech",
               "text": "Désert de sable de Tarsis 3 : un nouveau sable crème ridé par le vent, avec des cristaux dans les creux, qui devient pourpre le soir et luit faiblement la nuit."
             },
@@ -480,6 +505,11 @@
               "type": "added",
               "area": "vehicles",
               "text": "Un personnage arrêté près de la rampe d'un monte-véhicule y pose la main."
+            },
+            {
+              "type": "changed",
+              "area": "graphics",
+              "text": "L'étoile du système est dessinée d'après sa vraie taille et sa vraie température, la même depuis le sol, depuis l'orbite et de tout près."
             },
             {
               "type": "changed",

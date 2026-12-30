@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Weather**: Planets with water have real weather: volumetric clouds you can fly through, rain, thunderstorms with lightning, and sunbeams between the clouds.
+- **Weather**: A rare giant cyclone, visible from orbit, with a calm eye. Its wind pushes walkers, vehicles and ships.
 - **PlanetTech**: Tarsis 3's sand desert: a new cream sand rippled by the wind, with crystals in the hollows, that turns purple in the evening and glows faintly at night.
 - **PlanetTech**: Tarsis 3's canyons: walls of real broken rock, with worn beds, hollows and overhangs, solid for players and vehicles.
 - **PlanetTech**: Tarsis 3's crystal fields: a ground of milky and blue-green shards, crystals from a few centimetres to 20 m, with their collision, that turn red and purple as the star sets.
@@ -30,6 +32,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Graphics**: The system's star is drawn from its real size and temperature, the same from the ground, from orbit and up close.
 - **Performance**: Fewer hitches while the ground ahead of you is being fetched, and when you climb or descend fast.
 - **PlanetTech**: The sand desert's dunes have sharp winding crests and real slip faces, the same for players and for the server.
 - **Mining**: Breaking a mine's wall now throws real chips of rock, dust and sparks, and rubble gathers at its foot.

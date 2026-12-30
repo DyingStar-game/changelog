@@ -9,6 +9,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **Météo** : Les planètes qui ont de l'eau ont une vraie météo : des nuages en volume que l'on traverse, de la pluie, des orages avec leurs éclairs, et des rayons de soleil entre les nuages.
+- **Météo** : Un cyclone géant et rare, visible depuis l'orbite, avec un œil calme. Son vent pousse les marcheurs, les véhicules et les vaisseaux.
 - **PlanetTech** : Désert de sable de Tarsis 3 : un nouveau sable crème ridé par le vent, avec des cristaux dans les creux, qui devient pourpre le soir et luit faiblement la nuit.
 - **PlanetTech** : Canyons de Tarsis 3 : des parois en vraie roche brisée, avec des couches usées, des creux et des surplombs, solides pour les joueurs et les véhicules.
 - **PlanetTech** : Champs de cristaux de Tarsis 3 : un sol d'éclats laiteux et bleu-vert, des cristaux de quelques centimètres à 20 m, avec leur collision, qui virent au rouge et au violet quand l'étoile se couche.
@@ -30,6 +32,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Graphismes** : L'étoile du système est dessinée d'après sa vraie taille et sa vraie température, la même depuis le sol, depuis l'orbite et de tout près.
 - **Performances** : Moins d'à-coups pendant que le sol devant vous est récupéré, et quand vous montez ou descendez vite.
 - **PlanetTech** : Les dunes du désert de sable ont des crêtes fines et sinueuses et de vraies faces d'avalanche, les mêmes pour les joueurs et pour le serveur.
 - **Minage** : Casser la paroi d'une mine projette maintenant de vrais éclats de roche, de la poussière et des étincelles, et des gravats s'accumulent à son pied.

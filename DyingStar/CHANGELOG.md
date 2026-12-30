@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **PlanetTech**: Tarsis 4 is a living planet: oceans, rivers, jungle, savanna, forests, mountains and real weather.
+- **Interface**: The teleporter lists the sights of Tarsis 4: waterfalls, marshes, lakes, forests, coast and mountains.
 - **PlanetTech**: A dense jungle, an autumn-coloured temperate forest with clearings, and savannas and meadows of real blades of grass that bend in the wind.
 - **PlanetTech**: Sandy beaches with driftwood, dune grass and coconut trees.
 - **PlanetTech**: Eight kinds of Earth-like mountains with carved valleys, screes and wooded slopes.
@@ -65,6 +67,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Interface**: A teleporter trip to a mountain now ends on its rock instead of under it.
 - **Graphics**: The ground of the planets is drawn as fast as before again: it had slowed down with the latest terrain changes.
 - **Graphics**: Meadow, forest and lunar grounds are no longer nearly black in full sunlight.
 - **PlanetTech**: Heights are now right where the large faces of a planet's map meet.

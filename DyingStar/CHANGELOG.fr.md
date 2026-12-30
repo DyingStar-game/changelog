@@ -9,6 +9,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **PlanetTech** : Tarsis 4 est une planète vivante : océans, fleuves, jungle, savane, forêts, montagnes et une vraie météo.
+- **Interface** : Le téléporteur propose les beaux endroits de Tarsis 4 : cascades, marais, lacs, forêts, côte et montagnes.
 - **PlanetTech** : Une jungle dense, une forêt tempérée aux couleurs d'automne avec ses clairières, et des savanes et des prairies en vrais brins d'herbe qui plient sous le vent.
 - **PlanetTech** : Des plages de sable avec du bois flotté, de l'herbe de dune et des cocotiers.
 - **PlanetTech** : Huit sortes de montagnes comme sur Terre, avec des vallées creusées, des éboulis et des pentes boisées.
@@ -65,6 +67,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Interface** : Un trajet en téléporteur vers une montagne arrive maintenant sur sa roche, et non dessous.
 - **Graphismes** : Le sol des planètes s'affiche de nouveau aussi vite qu'avant : il avait ralenti avec les derniers changements du terrain.
 - **Graphismes** : Les sols de prairie, de forêt et de lune ne sont plus presque noirs en plein soleil.
 - **PlanetTech** : Les hauteurs sont maintenant justes là où les grandes faces de la carte d'une planète se rejoignent.

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T22:33:11.763909+00:00",
+  "generated_at": "2026-12-30T22:36:12.394990+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -104,6 +104,16 @@
         "url": null,
         "entries": {
           "en": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Tarsis 4 is a living planet: oceans, rivers, jungle, savanna, forests, mountains and real weather."
+            },
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "The teleporter lists the sights of Tarsis 4: waterfalls, marshes, lakes, forests, coast and mountains."
+            },
             {
               "type": "added",
               "area": "planettech",
@@ -356,6 +366,11 @@
             },
             {
               "type": "fixed",
+              "area": "ui",
+              "text": "A teleporter trip to a mountain now ends on its rock instead of under it."
+            },
+            {
+              "type": "fixed",
               "area": "graphics",
               "text": "The ground of the planets is drawn as fast as before again: it had slowed down with the latest terrain changes."
             },
@@ -456,6 +471,16 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Tarsis 4 est une planète vivante : océans, fleuves, jungle, savane, forêts, montagnes et une vraie météo."
+            },
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "Le téléporteur propose les beaux endroits de Tarsis 4 : cascades, marais, lacs, forêts, côte et montagnes."
+            },
             {
               "type": "added",
               "area": "planettech",
@@ -705,6 +730,11 @@
               "type": "changed",
               "area": "player",
               "text": "Les personnages tiennent dans leurs mains les caisses, les perforateurs et les clés."
+            },
+            {
+              "type": "fixed",
+              "area": "ui",
+              "text": "Un trajet en téléporteur vers une montagne arrive maintenant sur sa roche, et non dessous."
             },
             {
               "type": "fixed",

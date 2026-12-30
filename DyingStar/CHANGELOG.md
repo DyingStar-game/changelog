@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Vehicles**: Hard crashes crush a vehicle's body around what it hit, and its wheels, doors and collisions follow.
+- **Vehicles**: Doors torn off in a crash fall to the ground, and broken windows burst into pieces.
 - **PlanetTech**: Tarsis 4 is a living planet: oceans, rivers, jungle, savanna, forests, mountains and real weather.
 - **Interface**: The teleporter lists the sights of Tarsis 4: waterfalls, marshes, lakes, forests, coast and mountains.
 - **PlanetTech**: A dense jungle, an autumn-coloured temperate forest with clearings, and savannas and meadows of real blades of grass that bend in the wind.

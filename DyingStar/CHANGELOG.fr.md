@@ -9,6 +9,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **Véhicules** : Les gros chocs écrasent la carrosserie d'un véhicule autour de ce qu'il a percuté, et ses roues, ses portes et ses collisions suivent.
+- **Véhicules** : Les portes arrachées dans un accident tombent au sol, et les vitres cassées volent en éclats.
 - **PlanetTech** : Tarsis 4 est une planète vivante : océans, fleuves, jungle, savane, forêts, montagnes et une vraie météo.
 - **Interface** : Le téléporteur propose les beaux endroits de Tarsis 4 : cascades, marais, lacs, forêts, côte et montagnes.
 - **PlanetTech** : Une jungle dense, une forêt tempérée aux couleurs d'automne avec ses clairières, et des savanes et des prairies en vrais brins d'herbe qui plient sous le vent.

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T22:36:12.394990+00:00",
+  "generated_at": "2026-12-30T22:40:46.995748+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -104,6 +104,16 @@
         "url": null,
         "entries": {
           "en": [
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "Hard crashes crush a vehicle's body around what it hit, and its wheels, doors and collisions follow."
+            },
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "Doors torn off in a crash fall to the ground, and broken windows burst into pieces."
+            },
             {
               "type": "added",
               "area": "planettech",
@@ -471,6 +481,16 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "Les gros chocs écrasent la carrosserie d'un véhicule autour de ce qu'il a percuté, et ses roues, ses portes et ses collisions suivent."
+            },
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "Les portes arrachées dans un accident tombent au sol, et les vitres cassées volent en éclats."
+            },
             {
               "type": "added",
               "area": "planettech",

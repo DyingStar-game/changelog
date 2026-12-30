@@ -9,6 +9,9 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **PlanetTech** : Des océans avec de vraies vagues levées par le vent, de l'écume, des embruns, et des rouleaux qui déferlent sur des plages calculées.
+- **Joueur** : On peut marcher dans l'eau, nager sur les vagues et plonger, avec la lumière de la surface au-dessus de soi.
+- **Objets** : Les caisses, les véhicules et les vaisseaux flottent, dérivent, se remplissent d'eau et coulent.
 - **Météo** : Les planètes qui ont de l'eau ont une vraie météo : des nuages en volume que l'on traverse, de la pluie, des orages avec leurs éclairs, et des rayons de soleil entre les nuages.
 - **Météo** : Un cyclone géant et rare, visible depuis l'orbite, avec un œil calme. Son vent pousse les marcheurs, les véhicules et les vaisseaux.
 - **PlanetTech** : Désert de sable de Tarsis 3 : un nouveau sable crème ridé par le vent, avec des cristaux dans les creux, qui devient pourpre le soir et luit faiblement la nuit.
@@ -56,6 +59,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Graphismes** : Le sol des planètes s'affiche de nouveau aussi vite qu'avant : il avait ralenti avec les derniers changements du terrain.
 - **Graphismes** : Les sols de prairie, de forêt et de lune ne sont plus presque noirs en plein soleil.
 - **PlanetTech** : Les hauteurs sont maintenant justes là où les grandes faces de la carte d'une planète se rejoignent.
 - **PlanetTech** : Un morceau de carte abîmé est récupéré de nouveau, au lieu de laisser un sol nu à chaque partie.

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T17:17:28.346306+00:00",
+  "generated_at": "2026-12-30T22:02:45.277945+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -104,6 +104,21 @@
         "url": null,
         "entries": {
           "en": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Oceans with real waves raised by the wind, foam, spray, and surf that breaks on computed beaches."
+            },
+            {
+              "type": "added",
+              "area": "player",
+              "text": "You can wade, swim on the waves and dive, with the light of the surface above you."
+            },
+            {
+              "type": "added",
+              "area": "props",
+              "text": "Crates, vehicles and ships float, drift, fill with water and sink."
+            },
             {
               "type": "added",
               "area": "weather",
@@ -312,6 +327,11 @@
             {
               "type": "fixed",
               "area": "graphics",
+              "text": "The ground of the planets is drawn as fast as before again: it had slowed down with the latest terrain changes."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
               "text": "Meadow, forest and lunar grounds are no longer nearly black in full sunlight."
             },
             {
@@ -406,6 +426,21 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Des océans avec de vraies vagues levées par le vent, de l'écume, des embruns, et des rouleaux qui déferlent sur des plages calculées."
+            },
+            {
+              "type": "added",
+              "area": "player",
+              "text": "On peut marcher dans l'eau, nager sur les vagues et plonger, avec la lumière de la surface au-dessus de soi."
+            },
+            {
+              "type": "added",
+              "area": "props",
+              "text": "Les caisses, les véhicules et les vaisseaux flottent, dérivent, se remplissent d'eau et coulent."
+            },
             {
               "type": "added",
               "area": "weather",
@@ -610,6 +645,11 @@
               "type": "changed",
               "area": "player",
               "text": "Les personnages tiennent dans leurs mains les caisses, les perforateurs et les clés."
+            },
+            {
+              "type": "fixed",
+              "area": "graphics",
+              "text": "Le sol des planètes s'affiche de nouveau aussi vite qu'avant : il avait ralenti avec les derniers changements du terrain."
             },
             {
               "type": "fixed",

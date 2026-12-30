@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **PlanetTech**: Oceans with real waves raised by the wind, foam, spray, and surf that breaks on computed beaches.
+- **Player**: You can wade, swim on the waves and dive, with the light of the surface above you.
+- **Props**: Crates, vehicles and ships float, drift, fill with water and sink.
 - **Weather**: Planets with water have real weather: volumetric clouds you can fly through, rain, thunderstorms with lightning, and sunbeams between the clouds.
 - **Weather**: A rare giant cyclone, visible from orbit, with a calm eye. Its wind pushes walkers, vehicles and ships.
 - **PlanetTech**: Tarsis 3's sand desert: a new cream sand rippled by the wind, with crystals in the hollows, that turns purple in the evening and glows faintly at night.
@@ -56,6 +59,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Graphics**: The ground of the planets is drawn as fast as before again: it had slowed down with the latest terrain changes.
 - **Graphics**: Meadow, forest and lunar grounds are no longer nearly black in full sunlight.
 - **PlanetTech**: Heights are now right where the large faces of a planet's map meet.
 - **PlanetTech**: A damaged piece of the map is fetched again instead of leaving a bare patch of ground at every session.

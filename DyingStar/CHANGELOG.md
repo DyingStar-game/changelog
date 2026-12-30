@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **PlanetTech**: Tarsis 3's sand desert: a new cream sand rippled by the wind, with crystals in the hollows, that turns purple in the evening and glows faintly at night.
 - **PlanetTech**: Tarsis 3's canyons: walls of real broken rock, with worn beds, hollows and overhangs, solid for players and vehicles.
 - **PlanetTech**: Tarsis 3's crystal fields: a ground of milky and blue-green shards, crystals from a few centimetres to 20 m, with their collision, that turn red and purple as the star sets.
 - **PlanetTech**: Nova: evening colours for a ground's stone, following the planet's own atmosphere, and softer edges for its patches.
@@ -29,6 +30,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **PlanetTech**: The sand desert's dunes have sharp winding crests and real slip faces, the same for players and for the server.
 - **Mining**: Breaking a mine's wall now throws real chips of rock, dust and sparks, and rubble gathers at its foot.
 - **PlanetTech**: A canyon's rock is the one of the ground it is cut in, instead of the same beds all over the planet.
 - **PlanetTech**: Rocks and plants are laid up to twenty times faster on every planet, so they are ready sooner around a player on the move.

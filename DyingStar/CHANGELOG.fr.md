@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **PlanetTech** : Désert de sable de Tarsis 3 : un nouveau sable crème ridé par le vent, avec des cristaux dans les creux, qui devient pourpre le soir et luit faiblement la nuit.
 - **PlanetTech** : Canyons de Tarsis 3 : des parois en vraie roche brisée, avec des couches usées, des creux et des surplombs, solides pour les joueurs et les véhicules.
 - **PlanetTech** : Champs de cristaux de Tarsis 3 : un sol d'éclats laiteux et bleu-vert, des cristaux de quelques centimètres à 20 m, avec leur collision, qui virent au rouge et au violet quand l'étoile se couche.
 - **PlanetTech** : Nova : couleurs du soir pour la pierre d'un sol, qui suivent l'atmosphère de la planète, et bords plus doux pour ses plages.
@@ -29,6 +30,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **PlanetTech** : Les dunes du désert de sable ont des crêtes fines et sinueuses et de vraies faces d'avalanche, les mêmes pour les joueurs et pour le serveur.
 - **Minage** : Casser la paroi d'une mine projette maintenant de vrais éclats de roche, de la poussière et des étincelles, et des gravats s'accumulent à son pied.
 - **PlanetTech** : La roche d'un canyon est celle du sol qu'il coupe, au lieu des mêmes couches sur toute la planète.
 - **PlanetTech** : Les rochers et les plantes se posent jusqu'à vingt fois plus vite sur toutes les planètes : ils sont prêts plus tôt autour d'un joueur qui se déplace.

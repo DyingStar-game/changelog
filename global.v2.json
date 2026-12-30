@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T12:21:45.725001+00:00",
+  "generated_at": "2026-12-30T10:44:50.857682+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -107,6 +107,11 @@
             {
               "type": "added",
               "area": "planettech",
+              "text": "Tarsis 3's sand desert: a new cream sand rippled by the wind, with crystals in the hollows, that turns purple in the evening and glows faintly at night."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
               "text": "Tarsis 3's canyons: walls of real broken rock, with worn beds, hollows and overhangs, solid for players and vehicles."
             },
             {
@@ -188,6 +193,11 @@
               "type": "added",
               "area": "vehicles",
               "text": "Characters standing by a vehicle lift's railing rest a hand on it."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "The sand desert's dunes have sharp winding crests and real slip faces, the same for players and for the server."
             },
             {
               "type": "changed",
@@ -364,6 +374,11 @@
             {
               "type": "added",
               "area": "planettech",
+              "text": "Désert de sable de Tarsis 3 : un nouveau sable crème ridé par le vent, avec des cristaux dans les creux, qui devient pourpre le soir et luit faiblement la nuit."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
               "text": "Canyons de Tarsis 3 : des parois en vraie roche brisée, avec des couches usées, des creux et des surplombs, solides pour les joueurs et les véhicules."
             },
             {
@@ -445,6 +460,11 @@
               "type": "added",
               "area": "vehicles",
               "text": "Un personnage arrêté près de la rampe d'un monte-véhicule y pose la main."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Les dunes du désert de sable ont des crêtes fines et sinueuses et de vraies faces d'avalanche, les mêmes pour les joueurs et pour le serveur."
             },
             {
               "type": "changed",

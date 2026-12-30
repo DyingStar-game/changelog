@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-30
+
 ### Added
 
 - **PlanetTech**: Tarsis 3's sand desert: a new cream sand rippled by the wind, with crystals in the hollows, that turns purple in the evening and glows faintly at night.

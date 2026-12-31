@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.2.0-dev.202612311735] - 2026-12-31
+
 ### Added
 
 - **Interface** : Le téléporteur propose 18 beaux endroits de Tarsis 3 : montagnes colorées, champs de cristaux, canyons et dunes.

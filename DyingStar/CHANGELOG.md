@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0-dev.202612311735] - 2026-12-31
+
 ### Added
 
 - **Interface**: The teleporter lists 18 sights of Tarsis 3: coloured mountains, crystal fields, canyons and dunes.

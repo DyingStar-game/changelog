@@ -36,6 +36,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **PlanetTech**: Tarsis 3's biomes melt into each other over hundreds of metres, in patches, with no line nor step in the ground.
 - **PlanetTech**: The floor of the plateau's canals takes the colour of the corundum around it.
 - **Player**: Characters walk with a stride filmed by the team, which gets longer as they go faster.
 - **Player**: Characters carry crates with their fingers under the bottom edge.
@@ -52,6 +53,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **PlanetTech**: The wall that ends a canal of the corundum plateau is made of the canal's rock.
+- **PlanetTech**: Nova's game view opens again.
 - **Player**: Characters no longer stoop when they turn on the spot, and a fast turn no longer twists one of their legs.
 - **Player**: The feet of a character who stops walking no longer jump.
 - **Mining**: The ore put in a crusher or a refinery is no longer lost when the server restarts.

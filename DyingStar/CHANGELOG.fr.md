@@ -36,6 +36,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **PlanetTech** : Les biomes de Tarsis 3 se fondent les uns dans les autres sur des centaines de mètres, par taches, sans ligne ni marche dans le sol.
 - **PlanetTech** : Le sol des canaux du plateau prend la couleur du corindon qui l'entoure.
 - **Joueur** : Les personnages marchent avec une foulée filmée par l'équipe, qui s'allonge quand ils vont plus vite.
 - **Joueur** : Les personnages portent les caisses avec les doigts sous le bord inférieur.
@@ -52,6 +53,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **PlanetTech** : Le mur qui ferme un canal du plateau de corindon est fait de la roche du canal.
+- **PlanetTech** : La vue du jeu de Nova s'ouvre de nouveau.
 - **Joueur** : Les personnages ne se voûtent plus quand ils tournent sur place, et un demi-tour rapide ne leur tord plus une jambe.
 - **Joueur** : Les pieds d'un personnage qui s'arrête de marcher ne sautent plus.
 - **Minage** : Le minerai mis dans un concasseur ou une raffinerie n'est plus perdu quand le serveur redémarre.

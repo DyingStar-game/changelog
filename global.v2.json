@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T15:27:15.822443+00:00",
+  "generated_at": "2026-12-31T16:42:19.950752+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -227,6 +227,11 @@
             {
               "type": "changed",
               "area": "planettech",
+              "text": "Tarsis 3's biomes melt into each other over hundreds of metres, in patches, with no line nor step in the ground."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
               "text": "The floor of the plateau's canals takes the colour of the corundum around it."
             },
             {
@@ -288,6 +293,16 @@
               "type": "changed",
               "area": "social",
               "text": "A line is heard by those near you; the chat on the left is a shout that carries further."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "The wall that ends a canal of the corundum plateau is made of the canal's rock."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Nova's game view opens again."
             },
             {
               "type": "fixed",
@@ -439,6 +454,11 @@
             {
               "type": "changed",
               "area": "planettech",
+              "text": "Les biomes de Tarsis 3 se fondent les uns dans les autres sur des centaines de mètres, par taches, sans ligne ni marche dans le sol."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
               "text": "Le sol des canaux du plateau prend la couleur du corindon qui l'entoure."
             },
             {
@@ -500,6 +520,16 @@
               "type": "changed",
               "area": "social",
               "text": "Une phrase s'entend tout près de vous ; le chat de gauche est un cri qui porte plus loin."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Le mur qui ferme un canal du plateau de corindon est fait de la roche du canal."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "La vue du jeu de Nova s'ouvre de nouveau."
             },
             {
               "type": "fixed",

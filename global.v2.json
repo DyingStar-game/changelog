@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T13:08:15.814916+00:00",
+  "generated_at": "2026-12-31T15:24:47.936061+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,21 @@
           "en": [
             {
               "type": "added",
+              "area": "player",
+              "text": "When you stand still with a crate at your feet, your character bends down to pick it up, and lays it back on the ground the same way. Moving ends the gesture at once."
+            },
+            {
+              "type": "added",
+              "area": "player",
+              "text": "New emote, \"Now we are free\": your character walks by itself and you steer with the mouse."
+            },
+            {
+              "type": "added",
+              "area": "player",
+              "text": "Characters who stand still look to one side or the other, put a hand behind their head or fold their arms, with moves filmed by the team."
+            },
+            {
+              "type": "added",
               "area": "social",
               "text": "Villages can have laws: bad parking, damage or theft may cost you credits or reputation."
             },
@@ -206,6 +221,26 @@
             },
             {
               "type": "changed",
+              "area": "player",
+              "text": "Characters walk with a stride filmed by the team, which gets longer as they go faster."
+            },
+            {
+              "type": "changed",
+              "area": "player",
+              "text": "Characters carry crates with their fingers under the bottom edge."
+            },
+            {
+              "type": "changed",
+              "area": "props",
+              "text": "A crate is laid down the way you hold it, or lined up with the crate next to it."
+            },
+            {
+              "type": "changed",
+              "area": "ui",
+              "text": "\"Yes\" and \"No\" are now at the bottom of the emote wheel."
+            },
+            {
+              "type": "changed",
               "area": "economy",
               "text": "Where the law punishes it, a depot buys a stolen crate, at the seller's risk."
             },
@@ -246,6 +281,16 @@
             },
             {
               "type": "fixed",
+              "area": "player",
+              "text": "Characters no longer stoop when they turn on the spot, and a fast turn no longer twists one of their legs."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "The feet of a character who stops walking no longer jump."
+            },
+            {
+              "type": "fixed",
               "area": "mining",
               "text": "The ore put in a crusher or a refinery is no longer lost when the server restarts."
             },
@@ -261,6 +306,21 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "player",
+              "text": "Quand tu es immobile avec une caisse à tes pieds, ton personnage se baisse pour la prendre, et la repose au sol de la même façon. Bouger arrête aussitôt le geste."
+            },
+            {
+              "type": "added",
+              "area": "player",
+              "text": "Nouvelle émote, « Now we are free » : ton personnage marche tout seul et tu le diriges à la souris."
+            },
+            {
+              "type": "added",
+              "area": "player",
+              "text": "Les personnages immobiles regardent d'un côté ou de l'autre, passent une main derrière la tête ou croisent les bras, avec des mouvements filmés par l'équipe."
+            },
             {
               "type": "added",
               "area": "social",
@@ -363,6 +423,26 @@
             },
             {
               "type": "changed",
+              "area": "player",
+              "text": "Les personnages marchent avec une foulée filmée par l'équipe, qui s'allonge quand ils vont plus vite."
+            },
+            {
+              "type": "changed",
+              "area": "player",
+              "text": "Les personnages portent les caisses avec les doigts sous le bord inférieur."
+            },
+            {
+              "type": "changed",
+              "area": "props",
+              "text": "Une caisse se pose dans le sens où tu la tiens, ou alignée sur la caisse voisine."
+            },
+            {
+              "type": "changed",
+              "area": "ui",
+              "text": "« Oui » et « Non » sont maintenant en bas de la roue des émotes."
+            },
+            {
+              "type": "changed",
               "area": "economy",
               "text": "Là où la loi le punit, un dépôt achète une caisse volée, aux risques du vendeur."
             },
@@ -400,6 +480,16 @@
               "type": "changed",
               "area": "social",
               "text": "Une phrase s'entend tout près de vous ; le chat de gauche est un cri qui porte plus loin."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Les personnages ne se voûtent plus quand ils tournent sur place, et un demi-tour rapide ne leur tord plus une jambe."
+            },
+            {
+              "type": "fixed",
+              "area": "player",
+              "text": "Les pieds d'un personnage qui s'arrête de marcher ne sautent plus."
             },
             {
               "type": "fixed",

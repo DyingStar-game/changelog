@@ -9,6 +9,9 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **Joueur** : Quand tu es immobile avec une caisse à tes pieds, ton personnage se baisse pour la prendre, et la repose au sol de la même façon. Bouger arrête aussitôt le geste.
+- **Joueur** : Nouvelle émote, « Now we are free » : ton personnage marche tout seul et tu le diriges à la souris.
+- **Joueur** : Les personnages immobiles regardent d'un côté ou de l'autre, passent une main derrière la tête ou croisent les bras, avec des mouvements filmés par l'équipe.
 - **Social** : Les villages peuvent avoir des lois : mal se garer, casser ou voler peut vous coûter des crédits ou de la réputation.
 - **Interface** : La tablette a une page Lois : celles du village où vous êtes, et vos propres infractions.
 - **Interface** : Un avertissement vous dit ce qui ne va pas, le temps qu'il vous reste pour y remédier et ce que cela coûtera.
@@ -32,6 +35,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Joueur** : Les personnages marchent avec une foulée filmée par l'équipe, qui s'allonge quand ils vont plus vite.
+- **Joueur** : Les personnages portent les caisses avec les doigts sous le bord inférieur.
+- **Objets** : Une caisse se pose dans le sens où tu la tiens, ou alignée sur la caisse voisine.
+- **Interface** : « Oui » et « Non » sont maintenant en bas de la roue des émotes.
 - **Économie** : Là où la loi le punit, un dépôt achète une caisse volée, aux risques du vendeur.
 - **Bâtiments** : Là où la loi le punit, on peut utiliser les meubles d'un autre chez lui, après un avertissement.
 - **Audio** : Les voix sonnent comme l'endroit où vous êtes : murs, grottes, mines, cabines de véhicule et air raréfié les modifient.
@@ -43,6 +50,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Joueur** : Les personnages ne se voûtent plus quand ils tournent sur place, et un demi-tour rapide ne leur tord plus une jambe.
+- **Joueur** : Les pieds d'un personnage qui s'arrête de marcher ne sautent plus.
 - **Minage** : Le minerai mis dans un concasseur ou une raffinerie n'est plus perdu quand le serveur redémarre.
 - **Audio** : Deux joueurs qui se connectent au même moment ne risquent plus de ne jamais s'entendre.
 - **Audio** : Les voix arrivent bien plus vite, et ne sont plus perdues pour de bon quand des joueurs se séparent puis se retrouvent.

@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Player**: When you stand still with a crate at your feet, your character bends down to pick it up, and lays it back on the ground the same way. Moving ends the gesture at once.
+- **Player**: New emote, "Now we are free": your character walks by itself and you steer with the mouse.
+- **Player**: Characters who stand still look to one side or the other, put a hand behind their head or fold their arms, with moves filmed by the team.
 - **Social**: Villages can have laws: bad parking, damage or theft may cost you credits or reputation.
 - **Interface**: The tablet has a Laws page: the laws of the village you are in, and your own offences.
 - **Interface**: A warning tells you what is wrong, how long you have to put it right and what it will cost.
@@ -32,6 +35,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Player**: Characters walk with a stride filmed by the team, which gets longer as they go faster.
+- **Player**: Characters carry crates with their fingers under the bottom edge.
+- **Props**: A crate is laid down the way you hold it, or lined up with the crate next to it.
+- **Interface**: "Yes" and "No" are now at the bottom of the emote wheel.
 - **Economy**: Where the law punishes it, a depot buys a stolen crate, at the seller's risk.
 - **Buildings**: Where the law punishes it, you can use the furniture of somebody else's home, after a warning.
 - **Audio**: Voices sound like the place you are in: walls, caves, mines, vehicle cabs and thin air change them.
@@ -43,6 +50,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Player**: Characters no longer stoop when they turn on the spot, and a fast turn no longer twists one of their legs.
+- **Player**: The feet of a character who stops walking no longer jump.
 - **Mining**: The ore put in a crusher or a refinery is no longer lost when the server restarts.
 - **Audio**: Two players who log in at the same moment no longer risk never hearing each other.
 - **Audio**: Voices arrive much sooner after they are spoken, and are no longer lost for good when players part and meet again.

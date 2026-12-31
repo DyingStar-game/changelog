@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0-dev.202612311736] - 2026-12-31
+
 ### Changed
 
 - **Connection**: A suspended or banned player is put out of the game, and told why and until when.

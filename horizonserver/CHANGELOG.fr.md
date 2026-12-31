@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.2.0-dev.202612311736] - 2026-12-31
+
 ### Changed
 
 - **Connexion** : Un joueur suspendu ou banni est sorti du jeu, et sait pourquoi et jusqu'à quand.

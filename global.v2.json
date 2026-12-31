@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T17:36:11.540587+00:00",
+  "generated_at": "2026-12-31T17:41:01.054420+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -14604,23 +14604,34 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "changed",
-              "area": "connection",
-              "text": "A suspended or banned player is put out of the game, and told why and until when."
-            }
-          ],
-          "fr": [
-            {
-              "type": "changed",
-              "area": "connection",
-              "text": "Un joueur suspendu ou banni est sorti du jeu, et sait pourquoi et jusqu'à quand."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.2.0-dev.202612311736",
+          "date": "2026-12-31",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "changed",
+                "area": "connection",
+                "text": "A suspended or banned player is put out of the game, and told why and until when."
+              }
+            ],
+            "fr": [
+              {
+                "type": "changed",
+                "area": "connection",
+                "text": "Un joueur suspendu ou banni est sorti du jeu, et sait pourquoi et jusqu'à quand."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0",
           "date": "2026-12-30",

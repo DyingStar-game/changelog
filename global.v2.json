@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T22:40:46.995748+00:00",
+  "generated_at": "2026-12-31T02:17:37.755782+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,763 +103,774 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "Hard crashes crush a vehicle's body around what it hit, and its wheels, doors and collisions follow."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "Doors torn off in a crash fall to the ground, and broken windows burst into pieces."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Tarsis 4 is a living planet: oceans, rivers, jungle, savanna, forests, mountains and real weather."
-            },
-            {
-              "type": "added",
-              "area": "ui",
-              "text": "The teleporter lists the sights of Tarsis 4: waterfalls, marshes, lakes, forests, coast and mountains."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "A dense jungle, an autumn-coloured temperate forest with clearings, and savannas and meadows of real blades of grass that bend in the wind."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Sandy beaches with driftwood, dune grass and coconut trees."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Eight kinds of Earth-like mountains with carved valleys, screes and wooded slopes."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Granite kopjes on the savanna, and limestone towers covered in plants in the jungle."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Rivers that run down to the sea in beds of their own, with rapids, waterfalls, mist and rainbows, and a cave to find behind the water."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Turquoise marshes and lakes, with roots, islands and floating leaves."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Oceans with real waves raised by the wind, foam, spray, and surf that breaks on computed beaches."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "You can wade, swim on the waves and dive, with the light of the surface above you."
-            },
-            {
-              "type": "added",
-              "area": "props",
-              "text": "Crates, vehicles and ships float, drift, fill with water and sink."
-            },
-            {
-              "type": "added",
-              "area": "weather",
-              "text": "Planets with water have real weather: volumetric clouds you can fly through, rain, thunderstorms with lightning, and sunbeams between the clouds."
-            },
-            {
-              "type": "added",
-              "area": "weather",
-              "text": "A rare giant cyclone, visible from orbit, with a calm eye. Its wind pushes walkers, vehicles and ships."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Tarsis 3's sand desert: a new cream sand rippled by the wind, with crystals in the hollows, that turns purple in the evening and glows faintly at night."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Tarsis 3's canyons: walls of real broken rock, with worn beds, hollows and overhangs, solid for players and vehicles."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Tarsis 3's crystal fields: a ground of milky and blue-green shards, crystals from a few centimetres to 20 m, with their collision, that turn red and purple as the star sets."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Nova: evening colours for a ground's stone, following the planet's own atmosphere, and softer edges for its patches."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Tarsis 3's corundum plateaus: broken crystal rock in the ground's own colours, canal walls in relief and great blocks, with their server collision."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Mountains of giant crystals on the corundum plateaus, each in the colour of the plateau it stands on, with a worked passage from the plateau and to the grey rock."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Tarsis 3's dust sea flows around the cliffs and stops at the coast; the inland canals are dry."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Tarsis 3 from an orbit: currents in the dust sea, a blue rim, colour zones that blend into each other."
-            },
-            {
-              "type": "added",
-              "area": "graphics",
-              "text": "Seen up close, hair and beards are drawn hair by hair: in the character creator, in mirrors and on the people next to you. A graphics option turns it off."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "Everyone has a complexion of their own: redness, shadows under the eyes and an uneven tone that change with age, skin tone and origin."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "New eye make-up in the character creator: eye shadow, a line over and under the eyes, mascara, and also a foundation and a blusher."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "New settings in the character creator: a rosier or paler complexion, blemishes, thread veins, scars and enlarged pores, dark brown, hazel and amber eyes, the density, thickness and tail of the eyebrows, and a grey of their own for the beard and the eyebrows."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "Before making a character from a photo, the game shows the sex and the age it reads on it, and you can correct them."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "Lips follow what is said, by voice or in a character's lines, and faces are never quite still."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "Characters stand on slopes, stairs and moving vehicles with both feet on the ground."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "Non-player characters and the shuttle's passengers look at whoever speaks or comes up to them."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "A character's hand goes to the door, button or console it uses."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "Characters standing by a vehicle lift's railing rest a hand on it."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "The system's star is drawn from its real size and temperature, the same from the ground, from orbit and up close."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Fewer hitches while the ground ahead of you is being fetched, and when you climb or descend fast."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "The sand desert's dunes have sharp winding crests and real slip faces, the same for players and for the server."
-            },
-            {
-              "type": "changed",
-              "area": "mining",
-              "text": "Breaking a mine's wall now throws real chips of rock, dust and sparks, and rubble gathers at its foot."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "A canyon's rock is the one of the ground it is cut in, instead of the same beds all over the planet."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "Rocks and plants are laid up to twenty times faster on every planet, so they are ready sooner around a player on the move."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "The server stays smoother when players reach an area nobody has visited yet."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "Nova: small scattered objects seen from close only are drawn in smaller blocks."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "Tarsis 3's ground is prepared several times faster on the server, and is the same to the bit on Linux and Windows."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "The ground of the planets is drawn faster when ambient occlusion or screen-space reflections are on."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "A character made from a photo or the webcam now comes from the photo alone: nothing of the character open in the creator is kept."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "Characters made from a photo look more like it: face, complexion, lines, haircut, beard, eyebrows and make-up, also when the head is turned, the light is dim, or the person smiles or wears glasses. Making one takes about 15 seconds."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "Random faces look like real people: their features go together, and their eyebrows, hair, eyes and skin suit their age, sex and origin."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "In the character creator, changing the sex, the age or the origins keeps the same person instead of deforming their face."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "Characters met in the game, and players who never set their character, get a new face once. Saved characters keep their settings, and are drawn better."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "Hairstyles sit better on the head, with natural partings, hairlines, fringes, ponytails, coily hair, shaved sides and baldness."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "Eyebrows, eyelashes, beards and stubble have been redrawn from real portraits."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "Up close, skin shows its pores and its fine lines, and wrinkles differ from one person to the next and deepen when a face smiles or frowns."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "Facial expressions, eyes, eyelids, teeth and necks look more natural."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "The dimple of the chin looks like one, and shows from the first steps of its slider."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "Characters hold crates, drills and wrenches in their hands."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "A teleporter trip to a mountain now ends on its rock instead of under it."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "The ground of the planets is drawn as fast as before again: it had slowed down with the latest terrain changes."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Meadow, forest and lunar grounds are no longer nearly black in full sunlight."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Heights are now right where the large faces of a planet's map meet."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "A damaged piece of the map is fetched again instead of leaving a bare patch of ground at every session."
-            },
-            {
-              "type": "fixed",
-              "area": "mining",
-              "text": "The mining tool no longer sinks into the wall it drills."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "At sunset, the star's glow no longer shows in front of the rock that hides it."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Large massifs: the fine ground and its collision are now where the player stands, one no longer walks through the mountain far from its centre."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Smoother return to the ground after a fast flight, and no more white holes along the canals."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "The corundum plateaus no longer carry the medium boulders that stopped vehicles: small stones, and fewer great blocks."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "The lines, the pores and the folds of the skin are lit the right way up: they looked raised instead of hollow."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "The shaded side of a face is no longer orange, dark skins, lips and the whites of the eyes are no longer too red, and brown skins no longer look grey."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "White and fair hair no longer sparkles when the camera moves, and very short hair seen from a few metres is no longer a few black specks on a bare head."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "There is no white line along the ears and the cheeks any more when a light stands behind a character."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Collars, sleeves and shorts no longer leave holes in the skin, and skin no longer shows through the cloth."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Characters' feet no longer slide when they walk sideways, crouch, crawl or carry a crate."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Seated characters' hands rest on their thighs instead of sinking into them."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Your hair moves in the mirror as it does on your head, and eyelashes go down with the eyelids."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Portraits straight from a phone come in upright: the game took them lying on their side, and found no face."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "In the character creator, Esc closes the photo window only, no longer the whole creator with it."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "In the character creator, random draws with the age locked give hair and skin of that age."
-            }
-          ],
-          "fr": [
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "Les gros chocs écrasent la carrosserie d'un véhicule autour de ce qu'il a percuté, et ses roues, ses portes et ses collisions suivent."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "Les portes arrachées dans un accident tombent au sol, et les vitres cassées volent en éclats."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Tarsis 4 est une planète vivante : océans, fleuves, jungle, savane, forêts, montagnes et une vraie météo."
-            },
-            {
-              "type": "added",
-              "area": "ui",
-              "text": "Le téléporteur propose les beaux endroits de Tarsis 4 : cascades, marais, lacs, forêts, côte et montagnes."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Une jungle dense, une forêt tempérée aux couleurs d'automne avec ses clairières, et des savanes et des prairies en vrais brins d'herbe qui plient sous le vent."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Des plages de sable avec du bois flotté, de l'herbe de dune et des cocotiers."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Huit sortes de montagnes comme sur Terre, avec des vallées creusées, des éboulis et des pentes boisées."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Des kopjes de granite dans la savane, et des pitons de calcaire couverts de plantes dans la jungle."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Des fleuves qui descendent à la mer dans leur propre lit, avec des rapides, des cascades, de la brume et des arcs-en-ciel, et une grotte à trouver derrière l'eau."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Des marais et des lacs turquoise, avec des racines, des îles et des feuilles qui flottent."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Des océans avec de vraies vagues levées par le vent, de l'écume, des embruns, et des rouleaux qui déferlent sur des plages calculées."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "On peut marcher dans l'eau, nager sur les vagues et plonger, avec la lumière de la surface au-dessus de soi."
-            },
-            {
-              "type": "added",
-              "area": "props",
-              "text": "Les caisses, les véhicules et les vaisseaux flottent, dérivent, se remplissent d'eau et coulent."
-            },
-            {
-              "type": "added",
-              "area": "weather",
-              "text": "Les planètes qui ont de l'eau ont une vraie météo : des nuages en volume que l'on traverse, de la pluie, des orages avec leurs éclairs, et des rayons de soleil entre les nuages."
-            },
-            {
-              "type": "added",
-              "area": "weather",
-              "text": "Un cyclone géant et rare, visible depuis l'orbite, avec un œil calme. Son vent pousse les marcheurs, les véhicules et les vaisseaux."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Désert de sable de Tarsis 3 : un nouveau sable crème ridé par le vent, avec des cristaux dans les creux, qui devient pourpre le soir et luit faiblement la nuit."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Canyons de Tarsis 3 : des parois en vraie roche brisée, avec des couches usées, des creux et des surplombs, solides pour les joueurs et les véhicules."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Champs de cristaux de Tarsis 3 : un sol d'éclats laiteux et bleu-vert, des cristaux de quelques centimètres à 20 m, avec leur collision, qui virent au rouge et au violet quand l'étoile se couche."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Nova : couleurs du soir pour la pierre d'un sol, qui suivent l'atmosphère de la planète, et bords plus doux pour ses plages."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Plateaux de corindon de Tarsis 3 : roche en cristal brisé aux couleurs du sol, parois de canaux en relief et grands blocs, avec leur collision serveur."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Montagnes de cristaux géants sur les plateaux de corindon, chacune de la couleur du plateau qui la porte, avec un passage travaillé depuis le plateau et vers la roche grise."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "La mer de poussière de Tarsis 3 coule autour des falaises et s'arrête à la côte ; les canaux de l'intérieur sont secs."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Tarsis 3 vue d'orbite : des courants dans la mer de poussière, un bord bleu, des zones de couleur qui se fondent les unes dans les autres."
-            },
-            {
-              "type": "added",
-              "area": "graphics",
-              "text": "De près, les cheveux et les barbes sont dessinés poil par poil : dans le créateur de personnage, dans les miroirs et sur les personnes à côté de toi. Une option graphique permet de le désactiver."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "Chacun a son propre teint : des rougeurs, des cernes et des nuances qui changent avec l'âge, la couleur de peau et l'origine."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "Nouveau maquillage des yeux dans le créateur de personnage : fard, trait au-dessus et au-dessous des yeux, mascara, et aussi un fond de teint et un blush."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "Nouveaux réglages dans le créateur de personnage : un teint plus ou moins rosé, des boutons, des petits vaisseaux, des cicatrices et des pores dilatés, des yeux marron foncé, noisette et ambre, la densité, l'épaisseur et la queue des sourcils, et un gris propre à la barbe et aux sourcils."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "Avant de créer un personnage d'après une photo, le jeu affiche le sexe et l'âge qu'il y lit, et tu peux les corriger."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "Les lèvres suivent ce qui est dit, à la voix ou dans les répliques des personnages, et les visages ne sont jamais tout à fait immobiles."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "Les personnages ont les deux pieds au sol dans les pentes, les escaliers et les véhicules en marche."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "Les personnages non joueurs et les passagers de la navette regardent qui parle ou s'approche d'eux."
-            },
-            {
-              "type": "added",
-              "area": "player",
-              "text": "La main d'un personnage va à la porte, au bouton ou à la console qu'il utilise."
-            },
-            {
-              "type": "added",
-              "area": "vehicles",
-              "text": "Un personnage arrêté près de la rampe d'un monte-véhicule y pose la main."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "L'étoile du système est dessinée d'après sa vraie taille et sa vraie température, la même depuis le sol, depuis l'orbite et de tout près."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Moins d'à-coups pendant que le sol devant vous est récupéré, et quand vous montez ou descendez vite."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "Les dunes du désert de sable ont des crêtes fines et sinueuses et de vraies faces d'avalanche, les mêmes pour les joueurs et pour le serveur."
-            },
-            {
-              "type": "changed",
-              "area": "mining",
-              "text": "Casser la paroi d'une mine projette maintenant de vrais éclats de roche, de la poussière et des étincelles, et des gravats s'accumulent à son pied."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "La roche d'un canyon est celle du sol qu'il coupe, au lieu des mêmes couches sur toute la planète."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "Les rochers et les plantes se posent jusqu'à vingt fois plus vite sur toutes les planètes : ils sont prêts plus tôt autour d'un joueur qui se déplace."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "Le serveur reste plus fluide quand des joueurs arrivent dans une zone que personne n'a encore visitée."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "Nova : les petits objets semés qu'on ne voit que de près sont dessinés par blocs plus petits."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "Le sol de Tarsis 3 est préparé plusieurs fois plus vite par le serveur, et il est identique au bit près sous Linux et Windows."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "Le sol des planètes se dessine plus vite quand l'occlusion ambiante ou les reflets d'écran sont allumés."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "Un personnage créé d'après une photo ou la webcam vient maintenant de la photo seule : rien du personnage ouvert dans le créateur n'est gardé."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "Les personnages créés d'après une photo lui ressemblent davantage : visage, teint, rides, coupe, barbe, sourcils et maquillage, même si la tête est tournée, la lumière faible, ou si la personne sourit ou porte des lunettes. La création prend une quinzaine de secondes."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "Les visages au hasard ressemblent à de vraies personnes : leurs traits vont ensemble, et leurs sourcils, leurs cheveux, leurs yeux et leur peau vont avec leur âge, leur sexe et leur origine."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "Dans le créateur de personnage, changer le sexe, l'âge ou les origines garde la même personne au lieu de déformer son visage."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "Les personnages rencontrés dans le jeu, et les joueurs qui n'ont jamais réglé le leur, changent de visage une fois. Les personnages enregistrés gardent leurs réglages, et sont mieux dessinés."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "Les coiffures épousent mieux la tête, avec des raies, des implantations, des franges, des queues de cheval, des cheveux crépus, des tempes rasées et des calvities plus naturels."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "Les sourcils, les cils, les barbes et les barbes de trois jours ont été redessinés d'après de vrais portraits."
-            },
-            {
-              "type": "changed",
-              "area": "graphics",
-              "text": "De près, la peau montre ses pores et ses ridules, et les rides diffèrent d'une personne à l'autre et se creusent quand le visage sourit ou fronce les sourcils."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "Les expressions, les yeux, les paupières, les dents et les cous sont plus naturels."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "La fossette du menton en a l'air, et se voit dès les premiers crans de son curseur."
-            },
-            {
-              "type": "changed",
-              "area": "player",
-              "text": "Les personnages tiennent dans leurs mains les caisses, les perforateurs et les clés."
-            },
-            {
-              "type": "fixed",
-              "area": "ui",
-              "text": "Un trajet en téléporteur vers une montagne arrive maintenant sur sa roche, et non dessous."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Le sol des planètes s'affiche de nouveau aussi vite qu'avant : il avait ralenti avec les derniers changements du terrain."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Les sols de prairie, de forêt et de lune ne sont plus presque noirs en plein soleil."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Les hauteurs sont maintenant justes là où les grandes faces de la carte d'une planète se rejoignent."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Un morceau de carte abîmé est récupéré de nouveau, au lieu de laisser un sol nu à chaque partie."
-            },
-            {
-              "type": "fixed",
-              "area": "mining",
-              "text": "La foreuse ne s'enfonce plus dans la paroi qu'elle perce."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Au coucher du soleil, la lueur de l'étoile ne se voit plus devant la roche qui la cache."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Grands massifs : le sol fin et sa collision sont maintenant là où se trouve le joueur, on ne traverse plus la montagne loin de son centre."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Retour au sol plus fluide après un vol rapide, et plus de trous blancs le long des canaux."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Les plateaux de corindon n'ont plus les pierres moyennes qui arrêtaient les véhicules : de petites pierres, et des gros blocs plus rares."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Les rides, les pores et les plis de la peau sont éclairés dans le bon sens : ils semblaient en relief au lieu d'être creux."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Le côté à l'ombre d'un visage n'est plus orange, les peaux foncées, les lèvres et le blanc des yeux ne sont plus trop rouges, et les peaux brunes ne tirent plus sur le gris."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Les cheveux blancs et clairs ne scintillent plus quand la caméra bouge, et les cheveux très courts vus à quelques mètres ne sont plus quelques points noirs sur un crâne nu."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Il n'y a plus de ligne blanche le long des oreilles et des joues quand une lumière se trouve derrière un personnage."
-            },
-            {
-              "type": "fixed",
-              "area": "graphics",
-              "text": "Les cols, les manches et les shorts ne laissent plus de trous dans la peau, et la peau ne traverse plus le tissu."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Les pieds des personnages ne glissent plus quand ils marchent de côté, accroupis, à plat ventre ou avec une caisse."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Les mains des personnages assis reposent sur leurs cuisses au lieu de s'y enfoncer."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Tes cheveux bougent dans le miroir comme sur ta tête, et les cils descendent avec les paupières."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Les portraits venus d'un téléphone arrivent à l'endroit : le jeu les prenait couchés sur le côté, et n'y trouvait pas de visage."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Dans le créateur de personnage, Échap ne ferme plus que la fenêtre de la photo, et non tout le créateur avec elle."
-            },
-            {
-              "type": "fixed",
-              "area": "player",
-              "text": "Dans le créateur de personnage, un tirage au hasard à l'âge verrouillé donne des cheveux et une peau de cet âge."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.2.0-dev.202612310147",
+          "date": "2026-12-31",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "Hard crashes crush a vehicle's body around what it hit, and its wheels, doors and collisions follow."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "Doors torn off in a crash fall to the ground, and broken windows burst into pieces."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Tarsis 4 is a living planet: oceans, rivers, jungle, savanna, forests, mountains and real weather."
+              },
+              {
+                "type": "added",
+                "area": "ui",
+                "text": "The teleporter lists the sights of Tarsis 4: waterfalls, marshes, lakes, forests, coast and mountains."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "A dense jungle, an autumn-coloured temperate forest with clearings, and savannas and meadows of real blades of grass that bend in the wind."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Sandy beaches with driftwood, dune grass and coconut trees."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Eight kinds of Earth-like mountains with carved valleys, screes and wooded slopes."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Granite kopjes on the savanna, and limestone towers covered in plants in the jungle."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Rivers that run down to the sea in beds of their own, with rapids, waterfalls, mist and rainbows, and a cave to find behind the water."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Turquoise marshes and lakes, with roots, islands and floating leaves."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Oceans with real waves raised by the wind, foam, spray, and surf that breaks on computed beaches."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "You can wade, swim on the waves and dive, with the light of the surface above you."
+              },
+              {
+                "type": "added",
+                "area": "props",
+                "text": "Crates, vehicles and ships float, drift, fill with water and sink."
+              },
+              {
+                "type": "added",
+                "area": "weather",
+                "text": "Planets with water have real weather: volumetric clouds you can fly through, rain, thunderstorms with lightning, and sunbeams between the clouds."
+              },
+              {
+                "type": "added",
+                "area": "weather",
+                "text": "A rare giant cyclone, visible from orbit, with a calm eye. Its wind pushes walkers, vehicles and ships."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Tarsis 3's sand desert: a new cream sand rippled by the wind, with crystals in the hollows, that turns purple in the evening and glows faintly at night."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Tarsis 3's canyons: walls of real broken rock, with worn beds, hollows and overhangs, solid for players and vehicles."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Tarsis 3's crystal fields: a ground of milky and blue-green shards, crystals from a few centimetres to 20 m, with their collision, that turn red and purple as the star sets."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Nova: evening colours for a ground's stone, following the planet's own atmosphere, and softer edges for its patches."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Tarsis 3's corundum plateaus: broken crystal rock in the ground's own colours, canal walls in relief and great blocks, with their server collision."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Mountains of giant crystals on the corundum plateaus, each in the colour of the plateau it stands on, with a worked passage from the plateau and to the grey rock."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Tarsis 3's dust sea flows around the cliffs and stops at the coast; the inland canals are dry."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Tarsis 3 from an orbit: currents in the dust sea, a blue rim, colour zones that blend into each other."
+              },
+              {
+                "type": "added",
+                "area": "graphics",
+                "text": "Seen up close, hair and beards are drawn hair by hair: in the character creator, in mirrors and on the people next to you. A graphics option turns it off."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "Everyone has a complexion of their own: redness, shadows under the eyes and an uneven tone that change with age, skin tone and origin."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "New eye make-up in the character creator: eye shadow, a line over and under the eyes, mascara, and also a foundation and a blusher."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "New settings in the character creator: a rosier or paler complexion, blemishes, thread veins, scars and enlarged pores, dark brown, hazel and amber eyes, the density, thickness and tail of the eyebrows, and a grey of their own for the beard and the eyebrows."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "Before making a character from a photo, the game shows the sex and the age it reads on it, and you can correct them."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "Lips follow what is said, by voice or in a character's lines, and faces are never quite still."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "Characters stand on slopes, stairs and moving vehicles with both feet on the ground."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "Non-player characters and the shuttle's passengers look at whoever speaks or comes up to them."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "A character's hand goes to the door, button or console it uses."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "Characters standing by a vehicle lift's railing rest a hand on it."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "The system's star is drawn from its real size and temperature, the same from the ground, from orbit and up close."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Fewer hitches while the ground ahead of you is being fetched, and when you climb or descend fast."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "The sand desert's dunes have sharp winding crests and real slip faces, the same for players and for the server."
+              },
+              {
+                "type": "changed",
+                "area": "mining",
+                "text": "Breaking a mine's wall now throws real chips of rock, dust and sparks, and rubble gathers at its foot."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "A canyon's rock is the one of the ground it is cut in, instead of the same beds all over the planet."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "Rocks and plants are laid up to twenty times faster on every planet, so they are ready sooner around a player on the move."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "The server stays smoother when players reach an area nobody has visited yet."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "Nova: small scattered objects seen from close only are drawn in smaller blocks."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "Tarsis 3's ground is prepared several times faster on the server, and is the same to the bit on Linux and Windows."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "The ground of the planets is drawn faster when ambient occlusion or screen-space reflections are on."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "A character made from a photo or the webcam now comes from the photo alone: nothing of the character open in the creator is kept."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "Characters made from a photo look more like it: face, complexion, lines, haircut, beard, eyebrows and make-up, also when the head is turned, the light is dim, or the person smiles or wears glasses. Making one takes about 15 seconds."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "Random faces look like real people: their features go together, and their eyebrows, hair, eyes and skin suit their age, sex and origin."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "In the character creator, changing the sex, the age or the origins keeps the same person instead of deforming their face."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "Characters met in the game, and players who never set their character, get a new face once. Saved characters keep their settings, and are drawn better."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "Hairstyles sit better on the head, with natural partings, hairlines, fringes, ponytails, coily hair, shaved sides and baldness."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "Eyebrows, eyelashes, beards and stubble have been redrawn from real portraits."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "Up close, skin shows its pores and its fine lines, and wrinkles differ from one person to the next and deepen when a face smiles or frowns."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "Facial expressions, eyes, eyelids, teeth and necks look more natural."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "The dimple of the chin looks like one, and shows from the first steps of its slider."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "Characters hold crates, drills and wrenches in their hands."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "A teleporter trip to a mountain now ends on its rock instead of under it."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "The ground of the planets is drawn as fast as before again: it had slowed down with the latest terrain changes."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Meadow, forest and lunar grounds are no longer nearly black in full sunlight."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Heights are now right where the large faces of a planet's map meet."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "A damaged piece of the map is fetched again instead of leaving a bare patch of ground at every session."
+              },
+              {
+                "type": "fixed",
+                "area": "mining",
+                "text": "The mining tool no longer sinks into the wall it drills."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "At sunset, the star's glow no longer shows in front of the rock that hides it."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Large massifs: the fine ground and its collision are now where the player stands, one no longer walks through the mountain far from its centre."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Smoother return to the ground after a fast flight, and no more white holes along the canals."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "The corundum plateaus no longer carry the medium boulders that stopped vehicles: small stones, and fewer great blocks."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "The lines, the pores and the folds of the skin are lit the right way up: they looked raised instead of hollow."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "The shaded side of a face is no longer orange, dark skins, lips and the whites of the eyes are no longer too red, and brown skins no longer look grey."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "White and fair hair no longer sparkles when the camera moves, and very short hair seen from a few metres is no longer a few black specks on a bare head."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "There is no white line along the ears and the cheeks any more when a light stands behind a character."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Collars, sleeves and shorts no longer leave holes in the skin, and skin no longer shows through the cloth."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Characters' feet no longer slide when they walk sideways, crouch, crawl or carry a crate."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Seated characters' hands rest on their thighs instead of sinking into them."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Your hair moves in the mirror as it does on your head, and eyelashes go down with the eyelids."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Portraits straight from a phone come in upright: the game took them lying on their side, and found no face."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "In the character creator, Esc closes the photo window only, no longer the whole creator with it."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "In the character creator, random draws with the age locked give hair and skin of that age."
+              }
+            ],
+            "fr": [
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "Les gros chocs écrasent la carrosserie d'un véhicule autour de ce qu'il a percuté, et ses roues, ses portes et ses collisions suivent."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "Les portes arrachées dans un accident tombent au sol, et les vitres cassées volent en éclats."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Tarsis 4 est une planète vivante : océans, fleuves, jungle, savane, forêts, montagnes et une vraie météo."
+              },
+              {
+                "type": "added",
+                "area": "ui",
+                "text": "Le téléporteur propose les beaux endroits de Tarsis 4 : cascades, marais, lacs, forêts, côte et montagnes."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Une jungle dense, une forêt tempérée aux couleurs d'automne avec ses clairières, et des savanes et des prairies en vrais brins d'herbe qui plient sous le vent."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Des plages de sable avec du bois flotté, de l'herbe de dune et des cocotiers."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Huit sortes de montagnes comme sur Terre, avec des vallées creusées, des éboulis et des pentes boisées."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Des kopjes de granite dans la savane, et des pitons de calcaire couverts de plantes dans la jungle."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Des fleuves qui descendent à la mer dans leur propre lit, avec des rapides, des cascades, de la brume et des arcs-en-ciel, et une grotte à trouver derrière l'eau."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Des marais et des lacs turquoise, avec des racines, des îles et des feuilles qui flottent."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Des océans avec de vraies vagues levées par le vent, de l'écume, des embruns, et des rouleaux qui déferlent sur des plages calculées."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "On peut marcher dans l'eau, nager sur les vagues et plonger, avec la lumière de la surface au-dessus de soi."
+              },
+              {
+                "type": "added",
+                "area": "props",
+                "text": "Les caisses, les véhicules et les vaisseaux flottent, dérivent, se remplissent d'eau et coulent."
+              },
+              {
+                "type": "added",
+                "area": "weather",
+                "text": "Les planètes qui ont de l'eau ont une vraie météo : des nuages en volume que l'on traverse, de la pluie, des orages avec leurs éclairs, et des rayons de soleil entre les nuages."
+              },
+              {
+                "type": "added",
+                "area": "weather",
+                "text": "Un cyclone géant et rare, visible depuis l'orbite, avec un œil calme. Son vent pousse les marcheurs, les véhicules et les vaisseaux."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Désert de sable de Tarsis 3 : un nouveau sable crème ridé par le vent, avec des cristaux dans les creux, qui devient pourpre le soir et luit faiblement la nuit."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Canyons de Tarsis 3 : des parois en vraie roche brisée, avec des couches usées, des creux et des surplombs, solides pour les joueurs et les véhicules."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Champs de cristaux de Tarsis 3 : un sol d'éclats laiteux et bleu-vert, des cristaux de quelques centimètres à 20 m, avec leur collision, qui virent au rouge et au violet quand l'étoile se couche."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Nova : couleurs du soir pour la pierre d'un sol, qui suivent l'atmosphère de la planète, et bords plus doux pour ses plages."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Plateaux de corindon de Tarsis 3 : roche en cristal brisé aux couleurs du sol, parois de canaux en relief et grands blocs, avec leur collision serveur."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Montagnes de cristaux géants sur les plateaux de corindon, chacune de la couleur du plateau qui la porte, avec un passage travaillé depuis le plateau et vers la roche grise."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "La mer de poussière de Tarsis 3 coule autour des falaises et s'arrête à la côte ; les canaux de l'intérieur sont secs."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Tarsis 3 vue d'orbite : des courants dans la mer de poussière, un bord bleu, des zones de couleur qui se fondent les unes dans les autres."
+              },
+              {
+                "type": "added",
+                "area": "graphics",
+                "text": "De près, les cheveux et les barbes sont dessinés poil par poil : dans le créateur de personnage, dans les miroirs et sur les personnes à côté de toi. Une option graphique permet de le désactiver."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "Chacun a son propre teint : des rougeurs, des cernes et des nuances qui changent avec l'âge, la couleur de peau et l'origine."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "Nouveau maquillage des yeux dans le créateur de personnage : fard, trait au-dessus et au-dessous des yeux, mascara, et aussi un fond de teint et un blush."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "Nouveaux réglages dans le créateur de personnage : un teint plus ou moins rosé, des boutons, des petits vaisseaux, des cicatrices et des pores dilatés, des yeux marron foncé, noisette et ambre, la densité, l'épaisseur et la queue des sourcils, et un gris propre à la barbe et aux sourcils."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "Avant de créer un personnage d'après une photo, le jeu affiche le sexe et l'âge qu'il y lit, et tu peux les corriger."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "Les lèvres suivent ce qui est dit, à la voix ou dans les répliques des personnages, et les visages ne sont jamais tout à fait immobiles."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "Les personnages ont les deux pieds au sol dans les pentes, les escaliers et les véhicules en marche."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "Les personnages non joueurs et les passagers de la navette regardent qui parle ou s'approche d'eux."
+              },
+              {
+                "type": "added",
+                "area": "player",
+                "text": "La main d'un personnage va à la porte, au bouton ou à la console qu'il utilise."
+              },
+              {
+                "type": "added",
+                "area": "vehicles",
+                "text": "Un personnage arrêté près de la rampe d'un monte-véhicule y pose la main."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "L'étoile du système est dessinée d'après sa vraie taille et sa vraie température, la même depuis le sol, depuis l'orbite et de tout près."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Moins d'à-coups pendant que le sol devant vous est récupéré, et quand vous montez ou descendez vite."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "Les dunes du désert de sable ont des crêtes fines et sinueuses et de vraies faces d'avalanche, les mêmes pour les joueurs et pour le serveur."
+              },
+              {
+                "type": "changed",
+                "area": "mining",
+                "text": "Casser la paroi d'une mine projette maintenant de vrais éclats de roche, de la poussière et des étincelles, et des gravats s'accumulent à son pied."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "La roche d'un canyon est celle du sol qu'il coupe, au lieu des mêmes couches sur toute la planète."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "Les rochers et les plantes se posent jusqu'à vingt fois plus vite sur toutes les planètes : ils sont prêts plus tôt autour d'un joueur qui se déplace."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "Le serveur reste plus fluide quand des joueurs arrivent dans une zone que personne n'a encore visitée."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "Nova : les petits objets semés qu'on ne voit que de près sont dessinés par blocs plus petits."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "Le sol de Tarsis 3 est préparé plusieurs fois plus vite par le serveur, et il est identique au bit près sous Linux et Windows."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "Le sol des planètes se dessine plus vite quand l'occlusion ambiante ou les reflets d'écran sont allumés."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "Un personnage créé d'après une photo ou la webcam vient maintenant de la photo seule : rien du personnage ouvert dans le créateur n'est gardé."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "Les personnages créés d'après une photo lui ressemblent davantage : visage, teint, rides, coupe, barbe, sourcils et maquillage, même si la tête est tournée, la lumière faible, ou si la personne sourit ou porte des lunettes. La création prend une quinzaine de secondes."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "Les visages au hasard ressemblent à de vraies personnes : leurs traits vont ensemble, et leurs sourcils, leurs cheveux, leurs yeux et leur peau vont avec leur âge, leur sexe et leur origine."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "Dans le créateur de personnage, changer le sexe, l'âge ou les origines garde la même personne au lieu de déformer son visage."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "Les personnages rencontrés dans le jeu, et les joueurs qui n'ont jamais réglé le leur, changent de visage une fois. Les personnages enregistrés gardent leurs réglages, et sont mieux dessinés."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "Les coiffures épousent mieux la tête, avec des raies, des implantations, des franges, des queues de cheval, des cheveux crépus, des tempes rasées et des calvities plus naturels."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "Les sourcils, les cils, les barbes et les barbes de trois jours ont été redessinés d'après de vrais portraits."
+              },
+              {
+                "type": "changed",
+                "area": "graphics",
+                "text": "De près, la peau montre ses pores et ses ridules, et les rides diffèrent d'une personne à l'autre et se creusent quand le visage sourit ou fronce les sourcils."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "Les expressions, les yeux, les paupières, les dents et les cous sont plus naturels."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "La fossette du menton en a l'air, et se voit dès les premiers crans de son curseur."
+              },
+              {
+                "type": "changed",
+                "area": "player",
+                "text": "Les personnages tiennent dans leurs mains les caisses, les perforateurs et les clés."
+              },
+              {
+                "type": "fixed",
+                "area": "ui",
+                "text": "Un trajet en téléporteur vers une montagne arrive maintenant sur sa roche, et non dessous."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Le sol des planètes s'affiche de nouveau aussi vite qu'avant : il avait ralenti avec les derniers changements du terrain."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Les sols de prairie, de forêt et de lune ne sont plus presque noirs en plein soleil."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Les hauteurs sont maintenant justes là où les grandes faces de la carte d'une planète se rejoignent."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Un morceau de carte abîmé est récupéré de nouveau, au lieu de laisser un sol nu à chaque partie."
+              },
+              {
+                "type": "fixed",
+                "area": "mining",
+                "text": "La foreuse ne s'enfonce plus dans la paroi qu'elle perce."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Au coucher du soleil, la lueur de l'étoile ne se voit plus devant la roche qui la cache."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Grands massifs : le sol fin et sa collision sont maintenant là où se trouve le joueur, on ne traverse plus la montagne loin de son centre."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Retour au sol plus fluide après un vol rapide, et plus de trous blancs le long des canaux."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Les plateaux de corindon n'ont plus les pierres moyennes qui arrêtaient les véhicules : de petites pierres, et des gros blocs plus rares."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Les rides, les pores et les plis de la peau sont éclairés dans le bon sens : ils semblaient en relief au lieu d'être creux."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Le côté à l'ombre d'un visage n'est plus orange, les peaux foncées, les lèvres et le blanc des yeux ne sont plus trop rouges, et les peaux brunes ne tirent plus sur le gris."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Les cheveux blancs et clairs ne scintillent plus quand la caméra bouge, et les cheveux très courts vus à quelques mètres ne sont plus quelques points noirs sur un crâne nu."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Il n'y a plus de ligne blanche le long des oreilles et des joues quand une lumière se trouve derrière un personnage."
+              },
+              {
+                "type": "fixed",
+                "area": "graphics",
+                "text": "Les cols, les manches et les shorts ne laissent plus de trous dans la peau, et la peau ne traverse plus le tissu."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Les pieds des personnages ne glissent plus quand ils marchent de côté, accroupis, à plat ventre ou avec une caisse."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Les mains des personnages assis reposent sur leurs cuisses au lieu de s'y enfoncer."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Tes cheveux bougent dans le miroir comme sur ta tête, et les cils descendent avec les paupières."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Les portraits venus d'un téléphone arrivent à l'endroit : le jeu les prenait couchés sur le côté, et n'y trouvait pas de visage."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Dans le créateur de personnage, Échap ne ferme plus que la fenêtre de la photo, et non tout le créateur avec elle."
+              },
+              {
+                "type": "fixed",
+                "area": "player",
+                "text": "Dans le créateur de personnage, un tirage au hasard à l'âge verrouillé donne des cheveux et une peau de cet âge."
+              }
+            ]
+          }
+        },
         {
           "version": "0.1.0",
           "date": "2026-12-30",

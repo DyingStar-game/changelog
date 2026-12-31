@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0-dev.202612310147] - 2026-12-31
+
 ### Added
 
 - **Vehicles**: Hard crashes crush a vehicle's body around what it hit, and its wheels, doors and collisions follow.

@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.2.0-dev.202612310147] - 2026-12-31
+
 ### Added
 
 - **Véhicules** : Les gros chocs écrasent la carrosserie d'un véhicule autour de ce qu'il a percuté, et ses roues, ses portes et ses collisions suivent.

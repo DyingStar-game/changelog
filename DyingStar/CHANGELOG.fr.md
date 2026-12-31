@@ -9,6 +9,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **Audio** : Chuchoter, parler ou crier : une touche change la portée de votre voix, et des ondes à côté du micro la montrent.
+- **Audio** : Coupez la voix d'un joueur pour vous seul en le regardant ; les joueurs que vous avez bloqués sont muets aussi.
+- **Audio** : Appelez un contact depuis le DataPad, quelle que soit la distance.
+- **Interface** : Si vous appartenez à plusieurs corporations, choisissez dans le DataPad celle du chat.
 - **Bâtiments** : Les villages sont habités : les gens travaillent, flânent, rentrent la nuit et courent s'abriter d'une tempête.
 - **Bâtiments** : Convois de réfugiés : des habitants quittent un village à pied, d'autres arrivent et font la queue pour s'inscrire.
 - **Bâtiments** : Les gardes d'ARES patrouillent dans les villages et contrôlent les papiers.
@@ -20,8 +24,16 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Audio** : Les voix sonnent comme l'endroit où vous êtes : murs, grottes, mines, cabines de véhicule et air raréfié les modifient.
+- **Audio** : Les pas, portes, outils, caisses, moteurs et machines sont étouffés par les murs et résonnent dans le lieu où ils se trouvent.
+- **Audio** : Un joueur sanctionné perd sa voix en jeu jusqu'à la fin de la sanction.
+- **Commandes** : La clé de réparation suit la touche que vous avez choisie au lieu de toujours utiliser le clic gauche.
 - **Social** : Les gens restent des inconnus tant qu'ils n'ont pas dit leur nom, et plus aucun nom ne flotte au-dessus des têtes.
 - **Social** : Une phrase s'entend tout près de vous ; le chat de gauche est un cri qui porte plus loin.
+
+### Fixed
+
+- **Audio** : Les voix arrivent bien plus vite, et ne sont plus perdues pour de bon quand des joueurs se séparent puis se retrouvent.
 
 ## [0.2.0-dev.202612310147] - 2026-12-31
 

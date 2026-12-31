@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Audio**: Whisper, speak or shout: one key changes how far your voice carries, and waves beside the microphone show it.
+- **Audio**: Silence a player for yourself by looking at them; the players you blocked are silent too.
+- **Audio**: Call a contact from the DataPad, however far they are.
+- **Interface**: If you belong to several corporations, choose in the DataPad which one the chat uses.
 - **Buildings**: Villages are inhabited: people work, stroll, go home at night and run for shelter from a storm.
 - **Buildings**: Refugee convoys: some people leave a village on foot, others arrive and queue to register.
 - **Buildings**: ARES guards patrol the villages and check papers.
@@ -20,8 +24,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Audio**: Voices sound like the place you are in: walls, caves, mines, vehicle cabs and thin air change them.
+- **Audio**: Steps, doors, tools, crates, engines and machines are muffled by walls and ring in the place they are in.
+- **Audio**: A player under a sanction loses their voice in game until it ends.
+- **Controls**: The repair wrench follows the key you chose instead of always the left mouse button.
 - **Social**: People stay strangers until they tell you their name, and no name floats over heads any more.
 - **Social**: A line is heard by those near you; the chat on the left is a shout that carries further.
+
+### Fixed
+
+- **Audio**: Voices arrive much sooner after they are spoken, and are no longer lost for good when players part and meet again.
 
 ## [0.2.0-dev.202612310147] - 2026-12-31
 

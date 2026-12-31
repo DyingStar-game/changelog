@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T12:21:22.896337+00:00",
+  "generated_at": "2026-12-31T12:27:18.516655+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,26 @@
           "en": [
             {
               "type": "added",
+              "area": "audio",
+              "text": "Whisper, speak or shout: one key changes how far your voice carries, and waves beside the microphone show it."
+            },
+            {
+              "type": "added",
+              "area": "audio",
+              "text": "Silence a player for yourself by looking at them; the players you blocked are silent too."
+            },
+            {
+              "type": "added",
+              "area": "audio",
+              "text": "Call a contact from the DataPad, however far they are."
+            },
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "If you belong to several corporations, choose in the DataPad which one the chat uses."
+            },
+            {
+              "type": "added",
               "area": "buildings",
               "text": "Villages are inhabited: people work, stroll, go home at night and run for shelter from a storm."
             },
@@ -146,6 +166,26 @@
             },
             {
               "type": "changed",
+              "area": "audio",
+              "text": "Voices sound like the place you are in: walls, caves, mines, vehicle cabs and thin air change them."
+            },
+            {
+              "type": "changed",
+              "area": "audio",
+              "text": "Steps, doors, tools, crates, engines and machines are muffled by walls and ring in the place they are in."
+            },
+            {
+              "type": "changed",
+              "area": "audio",
+              "text": "A player under a sanction loses their voice in game until it ends."
+            },
+            {
+              "type": "changed",
+              "area": "controls",
+              "text": "The repair wrench follows the key you chose instead of always the left mouse button."
+            },
+            {
+              "type": "changed",
               "area": "social",
               "text": "People stay strangers until they tell you their name, and no name floats over heads any more."
             },
@@ -153,9 +193,34 @@
               "type": "changed",
               "area": "social",
               "text": "A line is heard by those near you; the chat on the left is a shout that carries further."
+            },
+            {
+              "type": "fixed",
+              "area": "audio",
+              "text": "Voices arrive much sooner after they are spoken, and are no longer lost for good when players part and meet again."
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "audio",
+              "text": "Chuchoter, parler ou crier : une touche change la portée de votre voix, et des ondes à côté du micro la montrent."
+            },
+            {
+              "type": "added",
+              "area": "audio",
+              "text": "Coupez la voix d'un joueur pour vous seul en le regardant ; les joueurs que vous avez bloqués sont muets aussi."
+            },
+            {
+              "type": "added",
+              "area": "audio",
+              "text": "Appelez un contact depuis le DataPad, quelle que soit la distance."
+            },
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "Si vous appartenez à plusieurs corporations, choisissez dans le DataPad celle du chat."
+            },
             {
               "type": "added",
               "area": "buildings",
@@ -198,6 +263,26 @@
             },
             {
               "type": "changed",
+              "area": "audio",
+              "text": "Les voix sonnent comme l'endroit où vous êtes : murs, grottes, mines, cabines de véhicule et air raréfié les modifient."
+            },
+            {
+              "type": "changed",
+              "area": "audio",
+              "text": "Les pas, portes, outils, caisses, moteurs et machines sont étouffés par les murs et résonnent dans le lieu où ils se trouvent."
+            },
+            {
+              "type": "changed",
+              "area": "audio",
+              "text": "Un joueur sanctionné perd sa voix en jeu jusqu'à la fin de la sanction."
+            },
+            {
+              "type": "changed",
+              "area": "controls",
+              "text": "La clé de réparation suit la touche que vous avez choisie au lieu de toujours utiliser le clic gauche."
+            },
+            {
+              "type": "changed",
               "area": "social",
               "text": "Les gens restent des inconnus tant qu'ils n'ont pas dit leur nom, et plus aucun nom ne flotte au-dessus des têtes."
             },
@@ -205,6 +290,11 @@
               "type": "changed",
               "area": "social",
               "text": "Une phrase s'entend tout près de vous ; le chat de gauche est un cri qui porte plus loin."
+            },
+            {
+              "type": "fixed",
+              "area": "audio",
+              "text": "Les voix arrivent bien plus vite, et ne sont plus perdues pour de bon quand des joueurs se séparent puis se retrouvent."
             }
           ]
         }

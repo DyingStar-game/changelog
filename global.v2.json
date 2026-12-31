@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T12:14:43.338075+00:00",
+  "generated_at": "2026-12-31T12:21:22.896337+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,8 +103,110 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "added",
+              "area": "buildings",
+              "text": "Villages are inhabited: people work, stroll, go home at night and run for shelter from a storm."
+            },
+            {
+              "type": "added",
+              "area": "buildings",
+              "text": "Refugee convoys: some people leave a village on foot, others arrive and queue to register."
+            },
+            {
+              "type": "added",
+              "area": "buildings",
+              "text": "ARES guards patrol the villages and check papers."
+            },
+            {
+              "type": "added",
+              "area": "social",
+              "text": "Speak to anyone you look at: they answer, remember you and introduce their relatives."
+            },
+            {
+              "type": "added",
+              "area": "social",
+              "text": "Villagers tell the real news of their village."
+            },
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "What people say is shown in subtitles, with ready-made answers to pick with the mouse or the arrows."
+            },
+            {
+              "type": "added",
+              "area": "audio",
+              "text": "People mumble as they speak, and crowds can be heard."
+            },
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "Trucks drive through the villages."
+            },
+            {
+              "type": "changed",
+              "area": "social",
+              "text": "People stay strangers until they tell you their name, and no name floats over heads any more."
+            },
+            {
+              "type": "changed",
+              "area": "social",
+              "text": "A line is heard by those near you; the chat on the left is a shout that carries further."
+            }
+          ],
+          "fr": [
+            {
+              "type": "added",
+              "area": "buildings",
+              "text": "Les villages sont habités : les gens travaillent, flânent, rentrent la nuit et courent s'abriter d'une tempête."
+            },
+            {
+              "type": "added",
+              "area": "buildings",
+              "text": "Convois de réfugiés : des habitants quittent un village à pied, d'autres arrivent et font la queue pour s'inscrire."
+            },
+            {
+              "type": "added",
+              "area": "buildings",
+              "text": "Les gardes d'ARES patrouillent dans les villages et contrôlent les papiers."
+            },
+            {
+              "type": "added",
+              "area": "social",
+              "text": "Parlez à toute personne que vous regardez : elle répond, se souvient de vous et parle de ses proches."
+            },
+            {
+              "type": "added",
+              "area": "social",
+              "text": "Les habitants racontent les vraies nouvelles de leur village."
+            },
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "Les paroles s'affichent en sous-titres, avec des réponses toutes prêtes à choisir à la souris ou aux flèches."
+            },
+            {
+              "type": "added",
+              "area": "audio",
+              "text": "Les gens marmonnent en parlant, et les foules s'entendent."
+            },
+            {
+              "type": "added",
+              "area": "vehicles",
+              "text": "Des camions circulent dans les villages."
+            },
+            {
+              "type": "changed",
+              "area": "social",
+              "text": "Les gens restent des inconnus tant qu'ils n'ont pas dit leur nom, et plus aucun nom ne flotte au-dessus des têtes."
+            },
+            {
+              "type": "changed",
+              "area": "social",
+              "text": "Une phrase s'entend tout près de vous ; le chat de gauche est un cri qui porte plus loin."
+            }
+          ]
         }
       },
       "releases": [

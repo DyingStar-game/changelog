@@ -7,6 +7,22 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Added
+
+- **Bâtiments** : Les villages sont habités : les gens travaillent, flânent, rentrent la nuit et courent s'abriter d'une tempête.
+- **Bâtiments** : Convois de réfugiés : des habitants quittent un village à pied, d'autres arrivent et font la queue pour s'inscrire.
+- **Bâtiments** : Les gardes d'ARES patrouillent dans les villages et contrôlent les papiers.
+- **Social** : Parlez à toute personne que vous regardez : elle répond, se souvient de vous et parle de ses proches.
+- **Social** : Les habitants racontent les vraies nouvelles de leur village.
+- **Interface** : Les paroles s'affichent en sous-titres, avec des réponses toutes prêtes à choisir à la souris ou aux flèches.
+- **Audio** : Les gens marmonnent en parlant, et les foules s'entendent.
+- **Véhicules** : Des camions circulent dans les villages.
+
+### Changed
+
+- **Social** : Les gens restent des inconnus tant qu'ils n'ont pas dit leur nom, et plus aucun nom ne flotte au-dessus des têtes.
+- **Social** : Une phrase s'entend tout près de vous ; le chat de gauche est un cri qui porte plus loin.
+
 ## [0.2.0-dev.202612310147] - 2026-12-31
 
 ### Added

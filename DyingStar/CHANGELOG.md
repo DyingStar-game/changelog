@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Buildings**: Villages are inhabited: people work, stroll, go home at night and run for shelter from a storm.
+- **Buildings**: Refugee convoys: some people leave a village on foot, others arrive and queue to register.
+- **Buildings**: ARES guards patrol the villages and check papers.
+- **Social**: Speak to anyone you look at: they answer, remember you and introduce their relatives.
+- **Social**: Villagers tell the real news of their village.
+- **Interface**: What people say is shown in subtitles, with ready-made answers to pick with the mouse or the arrows.
+- **Audio**: People mumble as they speak, and crowds can be heard.
+- **Vehicles**: Trucks drive through the villages.
+
+### Changed
+
+- **Social**: People stay strangers until they tell you their name, and no name floats over heads any more.
+- **Social**: A line is heard by those near you; the chat on the left is a shout that carries further.
+
 ## [0.2.0-dev.202612310147] - 2026-12-31
 
 ### Added

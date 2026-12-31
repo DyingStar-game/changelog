@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T15:24:47.936061+00:00",
+  "generated_at": "2026-12-31T15:27:15.822443+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -104,6 +104,11 @@
         "url": null,
         "entries": {
           "en": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Fallen corundum lies at the foot of the canals' walls on Tarsis 3's plateau: a heap to climb, with broken blocks and stones on it."
+            },
             {
               "type": "added",
               "area": "player",
@@ -221,6 +226,11 @@
             },
             {
               "type": "changed",
+              "area": "planettech",
+              "text": "The floor of the plateau's canals takes the colour of the corundum around it."
+            },
+            {
+              "type": "changed",
               "area": "player",
               "text": "Characters walk with a stride filmed by the team, which gets longer as they go faster."
             },
@@ -306,6 +316,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Du corindon éboulé s'entasse au pied des parois des canaux du plateau de Tarsis 3 : un talus que l'on peut gravir, avec ses blocs et ses pierres."
+            },
             {
               "type": "added",
               "area": "player",
@@ -420,6 +435,11 @@
               "type": "added",
               "area": "vehicles",
               "text": "Des camions circulent dans les villages."
+            },
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Le sol des canaux du plateau prend la couleur du corindon qui l'entoure."
             },
             {
               "type": "changed",

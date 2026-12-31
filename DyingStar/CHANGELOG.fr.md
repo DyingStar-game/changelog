@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **PlanetTech** : Du corindon éboulé s'entasse au pied des parois des canaux du plateau de Tarsis 3 : un talus que l'on peut gravir, avec ses blocs et ses pierres.
 - **Joueur** : Quand tu es immobile avec une caisse à tes pieds, ton personnage se baisse pour la prendre, et la repose au sol de la même façon. Bouger arrête aussitôt le geste.
 - **Joueur** : Nouvelle émote, « Now we are free » : ton personnage marche tout seul et tu le diriges à la souris.
 - **Joueur** : Les personnages immobiles regardent d'un côté ou de l'autre, passent une main derrière la tête ou croisent les bras, avec des mouvements filmés par l'équipe.
@@ -35,6 +36,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **PlanetTech** : Le sol des canaux du plateau prend la couleur du corindon qui l'entoure.
 - **Joueur** : Les personnages marchent avec une foulée filmée par l'équipe, qui s'allonge quand ils vont plus vite.
 - **Joueur** : Les personnages portent les caisses avec les doigts sous le bord inférieur.
 - **Objets** : Une caisse se pose dans le sens où tu la tiens, ou alignée sur la caisse voisine.

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T13:00:09.746555+00:00",
+  "generated_at": "2026-12-31T13:08:15.814916+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -16379,8 +16379,40 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "added",
+              "area": "supply",
+              "text": "The narration team can offer missions written by hand: go to a village, bring goods or carry them from one village to another"
+            },
+            {
+              "type": "added",
+              "area": "supply",
+              "text": "A village can suddenly run out of a good, until it is delivered again"
+            },
+            {
+              "type": "added",
+              "area": "maintenance",
+              "text": "The narration team can plan inspections and breakdowns in the villages"
+            }
+          ],
+          "fr": [
+            {
+              "type": "added",
+              "area": "supply",
+              "text": "L'équipe de narration peut proposer des missions écrites à la main : aller dans un village, livrer des marchandises ou les transporter d'un village à l'autre"
+            },
+            {
+              "type": "added",
+              "area": "supply",
+              "text": "Un village peut soudain manquer d'un bien, jusqu'à ce qu'il soit livré de nouveau"
+            },
+            {
+              "type": "added",
+              "area": "maintenance",
+              "text": "L'équipe de narration peut prévoir des inspections et des pannes dans les villages"
+            }
+          ]
         }
       },
       "releases": [

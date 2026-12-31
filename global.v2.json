@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T02:17:37.755782+00:00",
+  "generated_at": "2026-12-31T12:14:43.338075+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -15968,8 +15968,40 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "added",
+              "area": "organizations",
+              "text": "Companies of the world exist from the start, with an inhabitant at their head or a vacant seat."
+            },
+            {
+              "type": "added",
+              "area": "organizations",
+              "text": "Inhabitants may hold the offices of a village."
+            },
+            {
+              "type": "added",
+              "area": "profile",
+              "text": "The people you met keep their name for you: strangers only stay strangers until they introduce themselves."
+            }
+          ],
+          "fr": [
+            {
+              "type": "added",
+              "area": "organizations",
+              "text": "Les entreprises du monde existent dès le départ, avec un habitant à leur tête ou un siège vacant."
+            },
+            {
+              "type": "added",
+              "area": "organizations",
+              "text": "Des habitants peuvent occuper les fonctions d'un village."
+            },
+            {
+              "type": "added",
+              "area": "profile",
+              "text": "Les personnes rencontrées gardent leur nom pour vous : elles ne restent des inconnues que jusqu'à ce qu'elles se présentent."
+            }
+          ]
         }
       },
       "releases": [

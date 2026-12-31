@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T12:59:39.032724+00:00",
+  "generated_at": "2026-12-31T13:00:09.746555+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -246,6 +246,11 @@
             },
             {
               "type": "fixed",
+              "area": "mining",
+              "text": "The ore put in a crusher or a refinery is no longer lost when the server restarts."
+            },
+            {
+              "type": "fixed",
               "area": "audio",
               "text": "Two players who log in at the same moment no longer risk never hearing each other."
             },
@@ -395,6 +400,11 @@
               "type": "changed",
               "area": "social",
               "text": "Une phrase s'entend tout près de vous ; le chat de gauche est un cri qui porte plus loin."
+            },
+            {
+              "type": "fixed",
+              "area": "mining",
+              "text": "Le minerai mis dans un concasseur ou une raffinerie n'est plus perdu quand le serveur redémarre."
             },
             {
               "type": "fixed",

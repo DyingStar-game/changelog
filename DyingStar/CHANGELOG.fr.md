@@ -43,6 +43,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Minage** : Le minerai mis dans un concasseur ou une raffinerie n'est plus perdu quand le serveur redémarre.
 - **Audio** : Deux joueurs qui se connectent au même moment ne risquent plus de ne jamais s'entendre.
 - **Audio** : Les voix arrivent bien plus vite, et ne sont plus perdues pour de bon quand des joueurs se séparent puis se retrouvent.
 

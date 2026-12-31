@@ -43,6 +43,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Mining**: The ore put in a crusher or a refinery is no longer lost when the server restarts.
 - **Audio**: Two players who log in at the same moment no longer risk never hearing each other.
 - **Audio**: Voices arrive much sooner after they are spoken, and are no longer lost for good when players part and meet again.
 

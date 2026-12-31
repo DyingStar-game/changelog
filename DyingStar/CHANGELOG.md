@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Audio**: Two radios on the DataPad: hold a key to speak to your squad or to your corporation's command, wherever they are.
+- **Audio**: Tune each radio to the channel you want, including those your corporation makes for its ranks.
 - **Audio**: Whisper, speak or shout: one key changes how far your voice carries, and waves beside the microphone show it.
 - **Audio**: Silence a player for yourself by looking at them; the players you blocked are silent too.
 - **Audio**: Call a contact from the DataPad, however far they are.
@@ -33,6 +35,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Audio**: Two players who log in at the same moment no longer risk never hearing each other.
 - **Audio**: Voices arrive much sooner after they are spoken, and are no longer lost for good when players part and meet again.
 
 ## [0.2.0-dev.202612310147] - 2026-12-31

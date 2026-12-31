@@ -9,6 +9,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **Audio** : Deux radios dans le DataPad : maintenez une touche pour parler à votre escouade ou au commandement de votre corporation, où qu'ils soient.
+- **Audio** : Réglez chaque radio sur le canal de votre choix, y compris ceux que votre corporation crée pour ses grades.
 - **Audio** : Chuchoter, parler ou crier : une touche change la portée de votre voix, et des ondes à côté du micro la montrent.
 - **Audio** : Coupez la voix d'un joueur pour vous seul en le regardant ; les joueurs que vous avez bloqués sont muets aussi.
 - **Audio** : Appelez un contact depuis le DataPad, quelle que soit la distance.
@@ -33,6 +35,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Audio** : Deux joueurs qui se connectent au même moment ne risquent plus de ne jamais s'entendre.
 - **Audio** : Les voix arrivent bien plus vite, et ne sont plus perdues pour de bon quand des joueurs se séparent puis se retrouvent.
 
 ## [0.2.0-dev.202612310147] - 2026-12-31

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T12:27:18.516655+00:00",
+  "generated_at": "2026-12-31T12:29:09.842890+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -107,6 +107,16 @@
             {
               "type": "added",
               "area": "audio",
+              "text": "Two radios on the DataPad: hold a key to speak to your squad or to your corporation's command, wherever they are."
+            },
+            {
+              "type": "added",
+              "area": "audio",
+              "text": "Tune each radio to the channel you want, including those your corporation makes for its ranks."
+            },
+            {
+              "type": "added",
+              "area": "audio",
               "text": "Whisper, speak or shout: one key changes how far your voice carries, and waves beside the microphone show it."
             },
             {
@@ -197,10 +207,25 @@
             {
               "type": "fixed",
               "area": "audio",
+              "text": "Two players who log in at the same moment no longer risk never hearing each other."
+            },
+            {
+              "type": "fixed",
+              "area": "audio",
               "text": "Voices arrive much sooner after they are spoken, and are no longer lost for good when players part and meet again."
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "audio",
+              "text": "Deux radios dans le DataPad : maintenez une touche pour parler à votre escouade ou au commandement de votre corporation, où qu'ils soient."
+            },
+            {
+              "type": "added",
+              "area": "audio",
+              "text": "Réglez chaque radio sur le canal de votre choix, y compris ceux que votre corporation crée pour ses grades."
+            },
             {
               "type": "added",
               "area": "audio",
@@ -290,6 +315,11 @@
               "type": "changed",
               "area": "social",
               "text": "Une phrase s'entend tout près de vous ; le chat de gauche est un cri qui porte plus loin."
+            },
+            {
+              "type": "fixed",
+              "area": "audio",
+              "text": "Deux joueurs qui se connectent au même moment ne risquent plus de ne jamais s'entendre."
             },
             {
               "type": "fixed",

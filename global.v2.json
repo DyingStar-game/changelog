@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T16:42:19.950752+00:00",
+  "generated_at": "2026-12-31T17:16:24.306986+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -104,6 +104,11 @@
         "url": null,
         "entries": {
           "en": [
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "The teleporter lists 18 sights of Tarsis 3: coloured mountains, crystal fields, canyons and dunes."
+            },
             {
               "type": "added",
               "area": "planettech",
@@ -331,6 +336,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "Le téléporteur propose 18 beaux endroits de Tarsis 3 : montagnes colorées, champs de cristaux, canyons et dunes."
+            },
             {
               "type": "added",
               "area": "planettech",

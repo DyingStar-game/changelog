@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Interface**: The teleporter lists 18 sights of Tarsis 3: coloured mountains, crystal fields, canyons and dunes.
 - **PlanetTech**: Fallen corundum lies at the foot of the canals' walls on Tarsis 3's plateau: a heap to climb, with broken blocks and stones on it.
 - **Player**: When you stand still with a crate at your feet, your character bends down to pick it up, and lays it back on the ground the same way. Moving ends the gesture at once.
 - **Player**: New emote, "Now we are free": your character walks by itself and you steer with the mouse.

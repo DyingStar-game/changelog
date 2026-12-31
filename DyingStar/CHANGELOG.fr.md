@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **Interface** : Le téléporteur propose 18 beaux endroits de Tarsis 3 : montagnes colorées, champs de cristaux, canyons et dunes.
 - **PlanetTech** : Du corindon éboulé s'entasse au pied des parois des canaux du plateau de Tarsis 3 : un talus que l'on peut gravir, avec ses blocs et ses pierres.
 - **Joueur** : Quand tu es immobile avec une caisse à tes pieds, ton personnage se baisse pour la prendre, et la repose au sol de la même façon. Bouger arrête aussitôt le geste.
 - **Joueur** : Nouvelle émote, « Now we are free » : ton personnage marche tout seul et tu le diriges à la souris.

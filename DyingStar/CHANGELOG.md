@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Social**: Villages can have laws: bad parking, damage or theft may cost you credits or reputation.
+- **Interface**: The tablet has a Laws page: the laws of the village you are in, and your own offences.
+- **Interface**: A warning tells you what is wrong, how long you have to put it right and what it will cost.
+- **Props**: Somebody else's crate can be stolen, after a warning. Put it back in time and it costs you nothing.
+- **Props**: Stolen goods are pointed out before you pick them up.
+- **Economy**: Bringing back a stolen or abandoned crate can earn you a reward.
 - **Audio**: Two radios on the DataPad: hold a key to speak to your squad or to your corporation's command, wherever they are.
 - **Audio**: Tune each radio to the channel you want, including those your corporation makes for its ranks.
 - **Audio**: Whisper, speak or shout: one key changes how far your voice carries, and waves beside the microphone show it.
@@ -26,6 +32,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Economy**: Where the law punishes it, a depot buys a stolen crate, at the seller's risk.
+- **Buildings**: Where the law punishes it, you can use the furniture of somebody else's home, after a warning.
 - **Audio**: Voices sound like the place you are in: walls, caves, mines, vehicle cabs and thin air change them.
 - **Audio**: Steps, doors, tools, crates, engines and machines are muffled by walls and ring in the place they are in.
 - **Audio**: A player under a sanction loses their voice in game until it ends.

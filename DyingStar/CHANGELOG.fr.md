@@ -9,6 +9,12 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **Social** : Les villages peuvent avoir des lois : mal se garer, casser ou voler peut vous coûter des crédits ou de la réputation.
+- **Interface** : La tablette a une page Lois : celles du village où vous êtes, et vos propres infractions.
+- **Interface** : Un avertissement vous dit ce qui ne va pas, le temps qu'il vous reste pour y remédier et ce que cela coûtera.
+- **Objets** : On peut voler la caisse de quelqu'un, après un avertissement. Remise à temps, elle ne vous coûte rien.
+- **Objets** : Une marchandise volée est signalée avant que vous la ramassiez.
+- **Économie** : Rapporter une caisse volée ou abandonnée peut vous valoir une récompense.
 - **Audio** : Deux radios dans le DataPad : maintenez une touche pour parler à votre escouade ou au commandement de votre corporation, où qu'ils soient.
 - **Audio** : Réglez chaque radio sur le canal de votre choix, y compris ceux que votre corporation crée pour ses grades.
 - **Audio** : Chuchoter, parler ou crier : une touche change la portée de votre voix, et des ondes à côté du micro la montrent.
@@ -26,6 +32,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Changed
 
+- **Économie** : Là où la loi le punit, un dépôt achète une caisse volée, aux risques du vendeur.
+- **Bâtiments** : Là où la loi le punit, on peut utiliser les meubles d'un autre chez lui, après un avertissement.
 - **Audio** : Les voix sonnent comme l'endroit où vous êtes : murs, grottes, mines, cabines de véhicule et air raréfié les modifient.
 - **Audio** : Les pas, portes, outils, caisses, moteurs et machines sont étouffés par les murs et résonnent dans le lieu où ils se trouvent.
 - **Audio** : Un joueur sanctionné perd sa voix en jeu jusqu'à la fin de la sanction.

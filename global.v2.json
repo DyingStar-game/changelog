@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T12:29:09.842890+00:00",
+  "generated_at": "2026-12-31T12:59:39.032724+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,6 +106,36 @@
           "en": [
             {
               "type": "added",
+              "area": "social",
+              "text": "Villages can have laws: bad parking, damage or theft may cost you credits or reputation."
+            },
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "The tablet has a Laws page: the laws of the village you are in, and your own offences."
+            },
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "A warning tells you what is wrong, how long you have to put it right and what it will cost."
+            },
+            {
+              "type": "added",
+              "area": "props",
+              "text": "Somebody else's crate can be stolen, after a warning. Put it back in time and it costs you nothing."
+            },
+            {
+              "type": "added",
+              "area": "props",
+              "text": "Stolen goods are pointed out before you pick them up."
+            },
+            {
+              "type": "added",
+              "area": "economy",
+              "text": "Bringing back a stolen or abandoned crate can earn you a reward."
+            },
+            {
+              "type": "added",
               "area": "audio",
               "text": "Two radios on the DataPad: hold a key to speak to your squad or to your corporation's command, wherever they are."
             },
@@ -176,6 +206,16 @@
             },
             {
               "type": "changed",
+              "area": "economy",
+              "text": "Where the law punishes it, a depot buys a stolen crate, at the seller's risk."
+            },
+            {
+              "type": "changed",
+              "area": "buildings",
+              "text": "Where the law punishes it, you can use the furniture of somebody else's home, after a warning."
+            },
+            {
+              "type": "changed",
               "area": "audio",
               "text": "Voices sound like the place you are in: walls, caves, mines, vehicle cabs and thin air change them."
             },
@@ -216,6 +256,36 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "social",
+              "text": "Les villages peuvent avoir des lois : mal se garer, casser ou voler peut vous coûter des crédits ou de la réputation."
+            },
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "La tablette a une page Lois : celles du village où vous êtes, et vos propres infractions."
+            },
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "Un avertissement vous dit ce qui ne va pas, le temps qu'il vous reste pour y remédier et ce que cela coûtera."
+            },
+            {
+              "type": "added",
+              "area": "props",
+              "text": "On peut voler la caisse de quelqu'un, après un avertissement. Remise à temps, elle ne vous coûte rien."
+            },
+            {
+              "type": "added",
+              "area": "props",
+              "text": "Une marchandise volée est signalée avant que vous la ramassiez."
+            },
+            {
+              "type": "added",
+              "area": "economy",
+              "text": "Rapporter une caisse volée ou abandonnée peut vous valoir une récompense."
+            },
             {
               "type": "added",
               "area": "audio",
@@ -285,6 +355,16 @@
               "type": "added",
               "area": "vehicles",
               "text": "Des camions circulent dans les villages."
+            },
+            {
+              "type": "changed",
+              "area": "economy",
+              "text": "Là où la loi le punit, un dépôt achète une caisse volée, aux risques du vendeur."
+            },
+            {
+              "type": "changed",
+              "area": "buildings",
+              "text": "Là où la loi le punit, on peut utiliser les meubles d'un autre chez lui, après un avertissement."
             },
             {
               "type": "changed",

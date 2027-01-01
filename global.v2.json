@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T05:46:48.971091+00:00",
+  "generated_at": "2027-01-01T05:50:55.491821+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -16713,12 +16713,22 @@
         "entries": {
           "en": [
             {
+              "type": "changed",
+              "area": "download",
+              "text": "Game updates only download what changed since the installed version, even several versions behind.\nThe full download remains for a first installation, or when most of the game changed."
+            },
+            {
               "type": "fixed",
               "area": "download",
               "text": "\"Clear cache\" clears the game data of the universe on screen again, all of it: shaders, terrain, downloaded tiles and graphics pipelines, never your settings."
             }
           ],
           "fr": [
+            {
+              "type": "changed",
+              "area": "download",
+              "text": "Les mises à jour du jeu ne téléchargent que ce qui a changé depuis la version installée, même avec plusieurs versions de retard.\nLe téléchargement complet reste nécessaire pour une première installation, ou quand la plus grande partie du jeu a changé."
+            },
             {
               "type": "fixed",
               "area": "download",

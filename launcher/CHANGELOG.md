@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Download and install**: Game updates only download what changed since the installed version, even several versions behind.
+  The full download remains for a first installation, or when most of the game changed.
+
 ### Fixed
 
 - **Download and install**: "Clear cache" clears the game data of the universe on screen again, all of it: shaders, terrain, downloaded tiles and graphics pipelines, never your settings.

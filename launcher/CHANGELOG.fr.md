@@ -7,6 +7,11 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Changed
+
+- **Téléchargement et installation** : Les mises à jour du jeu ne téléchargent que ce qui a changé depuis la version installée, même avec plusieurs versions de retard.
+  Le téléchargement complet reste nécessaire pour une première installation, ou quand la plus grande partie du jeu a changé.
+
 ### Fixed
 
 - **Téléchargement et installation** : « Vider le cache » vide de nouveau les données du jeu de l'univers affiché, en entier : shaders, terrain, tuiles téléchargées et pipelines graphiques, jamais vos réglages.

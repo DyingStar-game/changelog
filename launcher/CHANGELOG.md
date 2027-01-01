@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.0] - 2027-01-01
+
 ### Changed
 
 - **Download and install**: Game updates only download what changed since the installed version, even several versions behind.
@@ -164,7 +166,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial open-source Electron launcher: auth, game install/update, server status, lore, social UI (mock)
 
-[unreleased]: https://github.com/DyingStar-game/launcher/compare/v1.3.0...HEAD
+[unreleased]: https://github.com/DyingStar-game/launcher/compare/v1.4.0...HEAD
+[1.4.0]: https://github.com/DyingStar-game/launcher/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/DyingStar-game/launcher/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/DyingStar-game/launcher/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/DyingStar-game/launcher/compare/v1.0.1...v1.1.0

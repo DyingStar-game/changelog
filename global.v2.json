@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T05:50:55.491821+00:00",
+  "generated_at": "2027-01-01T06:19:53.923122+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -16709,35 +16709,46 @@
         }
       },
       "unreleased": {
-        "url": "https://github.com/DyingStar-game/launcher/compare/v1.3.0...HEAD",
+        "url": "https://github.com/DyingStar-game/launcher/compare/v1.4.0...HEAD",
         "entries": {
-          "en": [
-            {
-              "type": "changed",
-              "area": "download",
-              "text": "Game updates only download what changed since the installed version, even several versions behind.\nThe full download remains for a first installation, or when most of the game changed."
-            },
-            {
-              "type": "fixed",
-              "area": "download",
-              "text": "\"Clear cache\" clears the game data of the universe on screen again, all of it: shaders, terrain, downloaded tiles and graphics pipelines, never your settings."
-            }
-          ],
-          "fr": [
-            {
-              "type": "changed",
-              "area": "download",
-              "text": "Les mises à jour du jeu ne téléchargent que ce qui a changé depuis la version installée, même avec plusieurs versions de retard.\nLe téléchargement complet reste nécessaire pour une première installation, ou quand la plus grande partie du jeu a changé."
-            },
-            {
-              "type": "fixed",
-              "area": "download",
-              "text": "« Vider le cache » vide de nouveau les données du jeu de l'univers affiché, en entier : shaders, terrain, tuiles téléchargées et pipelines graphiques, jamais vos réglages."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "1.4.0",
+          "date": "2027-01-01",
+          "yanked": false,
+          "dev": false,
+          "url": "https://github.com/DyingStar-game/launcher/compare/v1.3.0...v1.4.0",
+          "entries": {
+            "en": [
+              {
+                "type": "changed",
+                "area": "download",
+                "text": "Game updates only download what changed since the installed version, even several versions behind.\nThe full download remains for a first installation, or when most of the game changed."
+              },
+              {
+                "type": "fixed",
+                "area": "download",
+                "text": "\"Clear cache\" clears the game data of the universe on screen again, all of it: shaders, terrain, downloaded tiles and graphics pipelines, never your settings."
+              }
+            ],
+            "fr": [
+              {
+                "type": "changed",
+                "area": "download",
+                "text": "Les mises à jour du jeu ne téléchargent que ce qui a changé depuis la version installée, même avec plusieurs versions de retard.\nLe téléchargement complet reste nécessaire pour une première installation, ou quand la plus grande partie du jeu a changé."
+              },
+              {
+                "type": "fixed",
+                "area": "download",
+                "text": "« Vider le cache » vide de nouveau les données du jeu de l'univers affiché, en entier : shaders, terrain, tuiles téléchargées et pipelines graphiques, jamais vos réglages."
+              }
+            ]
+          }
+        },
         {
           "version": "1.3.0",
           "date": "2026-12-19",

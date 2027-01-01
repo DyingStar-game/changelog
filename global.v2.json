@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T13:13:38.280243+00:00",
+  "generated_at": "2027-01-01T13:14:44.847327+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -112,6 +112,11 @@
             {
               "type": "fixed",
               "area": "planettech",
+              "text": "The forest no longer stays black once a storm has passed, or in the morning while a moon is still up."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
               "text": "Rocks take up to five times less video memory, and the game no longer keeps the rocks and plants of the planet you left: a help for cards of 6 GB."
             }
           ],
@@ -120,6 +125,11 @@
               "type": "added",
               "area": "ui",
               "text": "La page Crédits cite Quaternius, à qui l'on doit une partie des animations des personnages."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "La forêt ne reste plus noire une fois l'orage passé, ni le matin quand une lune est encore levée."
             },
             {
               "type": "fixed",

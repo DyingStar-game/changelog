@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **PlanetTech**: The forest no longer stays black once a storm has passed, or in the morning while a moon is still up.
 - **PlanetTech**: Rocks take up to five times less video memory, and the game no longer keeps the rocks and plants of the planet you left: a help for cards of 6 GB.
 
 ## [0.2.0-dev.202612311735] - 2026-12-31

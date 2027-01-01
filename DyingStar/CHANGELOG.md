@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **Buildings**: The game no longer crashes when you leave a village and another one appears, after a teleport for example.
+
 ## [0.2.0-dev.202701011321] - 2027-01-01
 
 ### Added

@@ -7,6 +7,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Fixed
+
+- **Bâtiments** : Le jeu ne plante plus quand on quitte un village et qu'un autre apparaît, après une téléportation par exemple.
+
 ## [0.2.0-dev.202701011321] - 2027-01-01
 
 ### Added

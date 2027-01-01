@@ -9,6 +9,9 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Fixed
 
+- **Véhicules** : Quand vous prenez le téléporteur en véhicule vers un endroit géré par un autre serveur, vous et vos passagers arrivez assis à bord, au lieu de voir le véhicule partir sans vous.
+- **Bâtiments** : Le téléporteur peut vous emmener dans une station spatiale gérée par un autre serveur.
+- **Bâtiments** : Le téléporteur vous dépose toujours devant celui du village, et non plus dans le dépôt quand personne n'est à proximité du village.
 - **Bâtiments** : Le jeu ne plante plus quand on quitte un village et qu'un autre apparaît, après une téléportation par exemple.
 
 ## [0.2.0-dev.202701011321] - 2027-01-01

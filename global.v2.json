@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T20:51:56.692495+00:00",
+  "generated_at": "2027-01-01T21:39:27.757470+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -106,11 +106,41 @@
           "en": [
             {
               "type": "fixed",
+              "area": "vehicles",
+              "text": "When you take the teleporter in a vehicle to a place another server runs, you and your passengers arrive seated in it, instead of the vehicle leaving without you."
+            },
+            {
+              "type": "fixed",
+              "area": "buildings",
+              "text": "The teleporter can take you to a space station that another server runs."
+            },
+            {
+              "type": "fixed",
+              "area": "buildings",
+              "text": "The teleporter always sets you down in front of the village's teleporter, no longer inside its depot when nobody is near the village."
+            },
+            {
+              "type": "fixed",
               "area": "buildings",
               "text": "The game no longer crashes when you leave a village and another one appears, after a teleport for example."
             }
           ],
           "fr": [
+            {
+              "type": "fixed",
+              "area": "vehicles",
+              "text": "Quand vous prenez le téléporteur en véhicule vers un endroit géré par un autre serveur, vous et vos passagers arrivez assis à bord, au lieu de voir le véhicule partir sans vous."
+            },
+            {
+              "type": "fixed",
+              "area": "buildings",
+              "text": "Le téléporteur peut vous emmener dans une station spatiale gérée par un autre serveur."
+            },
+            {
+              "type": "fixed",
+              "area": "buildings",
+              "text": "Le téléporteur vous dépose toujours devant celui du village, et non plus dans le dépôt quand personne n'est à proximité du village."
+            },
             {
               "type": "fixed",
               "area": "buildings",

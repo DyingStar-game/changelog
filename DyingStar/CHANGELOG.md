@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Vehicles**: When you take the teleporter in a vehicle to a place another server runs, you and your passengers arrive seated in it, instead of the vehicle leaving without you.
+- **Buildings**: The teleporter can take you to a space station that another server runs.
+- **Buildings**: The teleporter always sets you down in front of the village's teleporter, no longer inside its depot when nobody is near the village.
 - **Buildings**: The game no longer crashes when you leave a village and another one appears, after a teleport for example.
 
 ## [0.2.0-dev.202701011321] - 2027-01-01

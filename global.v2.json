@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T13:21:21.628805+00:00",
+  "generated_at": "2027-01-01T13:42:18.555869+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,63 +103,74 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "added",
-              "area": "ui",
-              "text": "The Credits page names Quaternius, who made part of the characters' animations."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "The first launch, and the first one after an update, prepares many more effects: it takes a few minutes longer, and the count on the loading screen is now exact."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "The game no longer freezes for several seconds the first time you come across a river, a jungle or other scenery."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "The forest no longer stays black once a storm has passed, or in the morning while a moon is still up."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Rocks take up to five times less video memory, and the game no longer keeps the rocks and plants of the planet you left: a help for cards of 6 GB."
-            }
-          ],
-          "fr": [
-            {
-              "type": "added",
-              "area": "ui",
-              "text": "La page Crédits cite Quaternius, à qui l'on doit une partie des animations des personnages."
-            },
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Le premier lancement, et celui qui suit une mise à jour, prépare beaucoup plus d'effets : il dure quelques minutes de plus, et le compteur de l'écran de chargement est maintenant exact."
-            },
-            {
-              "type": "fixed",
-              "area": "performance",
-              "text": "Le jeu ne se fige plus plusieurs secondes la première fois que vous croisez une rivière, une jungle ou d'autres décors."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "La forêt ne reste plus noire une fois l'orage passé, ni le matin quand une lune est encore levée."
-            },
-            {
-              "type": "fixed",
-              "area": "planettech",
-              "text": "Les rochers prennent jusqu'à cinq fois moins de mémoire vidéo, et le jeu ne garde plus les rochers et les plantes de la planète que vous quittez : un coup de pouce pour les cartes de 6 Go."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.2.0-dev.202701011321",
+          "date": "2027-01-01",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "added",
+                "area": "ui",
+                "text": "The Credits page names Quaternius, who made part of the characters' animations."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "The first launch, and the first one after an update, prepares many more effects: it takes a few minutes longer, and the count on the loading screen is now exact."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "The game no longer freezes for several seconds the first time you come across a river, a jungle or other scenery."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "The forest no longer stays black once a storm has passed, or in the morning while a moon is still up."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Rocks take up to five times less video memory, and the game no longer keeps the rocks and plants of the planet you left: a help for cards of 6 GB."
+              }
+            ],
+            "fr": [
+              {
+                "type": "added",
+                "area": "ui",
+                "text": "La page Crédits cite Quaternius, à qui l'on doit une partie des animations des personnages."
+              },
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Le premier lancement, et celui qui suit une mise à jour, prépare beaucoup plus d'effets : il dure quelques minutes de plus, et le compteur de l'écran de chargement est maintenant exact."
+              },
+              {
+                "type": "fixed",
+                "area": "performance",
+                "text": "Le jeu ne se fige plus plusieurs secondes la première fois que vous croisez une rivière, une jungle ou d'autres décors."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "La forêt ne reste plus noire une fois l'orage passé, ni le matin quand une lune est encore levée."
+              },
+              {
+                "type": "fixed",
+                "area": "planettech",
+                "text": "Les rochers prennent jusqu'à cinq fois moins de mémoire vidéo, et le jeu ne garde plus les rochers et les plantes de la planète que vous quittez : un coup de pouce pour les cartes de 6 Go."
+              }
+            ]
+          }
+        },
         {
           "version": "0.2.0-dev.202612311735",
           "date": "2026-12-31",

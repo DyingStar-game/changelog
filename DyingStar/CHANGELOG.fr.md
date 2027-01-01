@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.2.0-dev.202701011321] - 2027-01-01
+
 ### Added
 
 - **Interface** : La page Crédits cite Quaternius, à qui l'on doit une partie des animations des personnages.

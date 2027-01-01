@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0-dev.202701011321] - 2027-01-01
+
 ### Added
 
 - **Interface**: The Credits page names Quaternius, who made part of the characters' animations.

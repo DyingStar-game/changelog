@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **Server meshing**: The teleporter takes you where you asked, even when another server runs that place, instead of bringing you back to where you left from.
+
 ## [0.2.0-dev.202612311736] - 2026-12-31
 
 ### Changed

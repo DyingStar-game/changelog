@@ -7,6 +7,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Fixed
+
+- **Maillage de serveurs** : Le téléporteur vous emmène bien à l'endroit choisi, même si un autre serveur s'en occupe, au lieu de vous ramener à votre point de départ.
+
 ## [0.2.0-dev.202612311736] - 2026-12-31
 
 ### Changed

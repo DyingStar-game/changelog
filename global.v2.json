@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T06:19:53.923122+00:00",
+  "generated_at": "2027-01-01T06:55:02.657791+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,8 +103,20 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "The Credits page names Quaternius, who made part of the characters' animations."
+            }
+          ],
+          "fr": [
+            {
+              "type": "added",
+              "area": "ui",
+              "text": "La page Crédits cite Quaternius, à qui l'on doit une partie des animations des personnages."
+            }
+          ]
         }
       },
       "releases": [

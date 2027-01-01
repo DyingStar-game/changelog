@@ -11,8 +11,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **Interface**: The Credits page names Quaternius, who made part of the characters' animations.
 
+### Changed
+
+- **Performance**: The first launch, and the first one after an update, prepares many more effects: it takes a few minutes longer, and the count on the loading screen is now exact.
+
 ### Fixed
 
+- **Performance**: The game no longer freezes for several seconds the first time you come across a river, a jungle or other scenery.
 - **PlanetTech**: The forest no longer stays black once a storm has passed, or in the morning while a moon is still up.
 - **PlanetTech**: Rocks take up to five times less video memory, and the game no longer keeps the rocks and plants of the planet you left: a help for cards of 6 GB.
 

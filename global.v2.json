@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T13:14:44.847327+00:00",
+  "generated_at": "2027-01-01T13:21:21.628805+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -110,6 +110,16 @@
               "text": "The Credits page names Quaternius, who made part of the characters' animations."
             },
             {
+              "type": "changed",
+              "area": "performance",
+              "text": "The first launch, and the first one after an update, prepares many more effects: it takes a few minutes longer, and the count on the loading screen is now exact."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "The game no longer freezes for several seconds the first time you come across a river, a jungle or other scenery."
+            },
+            {
               "type": "fixed",
               "area": "planettech",
               "text": "The forest no longer stays black once a storm has passed, or in the morning while a moon is still up."
@@ -125,6 +135,16 @@
               "type": "added",
               "area": "ui",
               "text": "La page Crédits cite Quaternius, à qui l'on doit une partie des animations des personnages."
+            },
+            {
+              "type": "changed",
+              "area": "performance",
+              "text": "Le premier lancement, et celui qui suit une mise à jour, prépare beaucoup plus d'effets : il dure quelques minutes de plus, et le compteur de l'écran de chargement est maintenant exact."
+            },
+            {
+              "type": "fixed",
+              "area": "performance",
+              "text": "Le jeu ne se fige plus plusieurs secondes la première fois que vous croisez une rivière, une jungle ou d'autres décors."
             },
             {
               "type": "fixed",

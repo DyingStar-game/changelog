@@ -11,8 +11,13 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 - **Interface** : La page Crédits cite Quaternius, à qui l'on doit une partie des animations des personnages.
 
+### Changed
+
+- **Performances** : Le premier lancement, et celui qui suit une mise à jour, prépare beaucoup plus d'effets : il dure quelques minutes de plus, et le compteur de l'écran de chargement est maintenant exact.
+
 ### Fixed
 
+- **Performances** : Le jeu ne se fige plus plusieurs secondes la première fois que vous croisez une rivière, une jungle ou d'autres décors.
 - **PlanetTech** : La forêt ne reste plus noire une fois l'orage passé, ni le matin quand une lune est encore levée.
 - **PlanetTech** : Les rochers prennent jusqu'à cinq fois moins de mémoire vidéo, et le jeu ne garde plus les rochers et les plantes de la planète que vous quittez : un coup de pouce pour les cartes de 6 Go.
 

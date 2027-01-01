@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **Download and install**: "Clear cache" clears the game data of the universe on screen again, all of it: shaders, terrain, downloaded tiles and graphics pipelines, never your settings.
+
 ## [1.3.0] - 2026-12-19
 
 ### Added

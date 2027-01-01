@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T17:58:05.947677+00:00",
+  "generated_at": "2027-01-01T05:46:48.971091+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -16711,8 +16711,20 @@
       "unreleased": {
         "url": "https://github.com/DyingStar-game/launcher/compare/v1.3.0...HEAD",
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "fixed",
+              "area": "download",
+              "text": "\"Clear cache\" clears the game data of the universe on screen again, all of it: shaders, terrain, downloaded tiles and graphics pipelines, never your settings."
+            }
+          ],
+          "fr": [
+            {
+              "type": "fixed",
+              "area": "download",
+              "text": "« Vider le cache » vide de nouveau les données du jeu de l'univers affiché, en entier : shaders, terrain, tuiles téléchargées et pipelines graphiques, jamais vos réglages."
+            }
+          ]
         }
       },
       "releases": [

@@ -7,6 +7,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Fixed
+
+- **Téléchargement et installation** : « Vider le cache » vide de nouveau les données du jeu de l'univers affiché, en entier : shaders, terrain, tuiles téléchargées et pipelines graphiques, jamais vos réglages.
+
 ## [1.3.0] - 2026-12-19
 
 ### Added

@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **Interface**: The Credits page names Quaternius, who made part of the characters' animations.
 
+### Fixed
+
+- **PlanetTech**: Rocks take up to five times less video memory, and the game no longer keeps the rocks and plants of the planet you left: a help for cards of 6 GB.
+
 ## [0.2.0-dev.202612311735] - 2026-12-31
 
 ### Added

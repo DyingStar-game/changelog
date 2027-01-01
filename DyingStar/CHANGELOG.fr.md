@@ -11,6 +11,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 - **Interface** : La page Crédits cite Quaternius, à qui l'on doit une partie des animations des personnages.
 
+### Fixed
+
+- **PlanetTech** : Les rochers prennent jusqu'à cinq fois moins de mémoire vidéo, et le jeu ne garde plus les rochers et les plantes de la planète que vous quittez : un coup de pouce pour les cartes de 6 Go.
+
 ## [0.2.0-dev.202612311735] - 2026-12-31
 
 ### Added

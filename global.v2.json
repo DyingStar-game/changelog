@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T06:55:02.657791+00:00",
+  "generated_at": "2027-01-01T13:13:38.280243+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -108,6 +108,11 @@
               "type": "added",
               "area": "ui",
               "text": "The Credits page names Quaternius, who made part of the characters' animations."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Rocks take up to five times less video memory, and the game no longer keeps the rocks and plants of the planet you left: a help for cards of 6 GB."
             }
           ],
           "fr": [
@@ -115,6 +120,11 @@
               "type": "added",
               "area": "ui",
               "text": "La page Crédits cite Quaternius, à qui l'on doit une partie des animations des personnages."
+            },
+            {
+              "type": "fixed",
+              "area": "planettech",
+              "text": "Les rochers prennent jusqu'à cinq fois moins de mémoire vidéo, et le jeu ne garde plus les rochers et les plantes de la planète que vous quittez : un coup de pouce pour les cartes de 6 Go."
             }
           ]
         }

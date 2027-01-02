@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **Storage**: An object picked up or destroyed while the world was being saved no longer comes back after a server restart.
+
 ## [0.1.0] - 2026-12-30
 
 ## [0.1.0-alpha.2] - 2026-12-17

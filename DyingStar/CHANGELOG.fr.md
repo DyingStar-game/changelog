@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.2.0-dev.202701020113] - 2027-01-02
+
 ### Fixed
 
 - **Véhicules** : Quand vous prenez le téléporteur en véhicule vers un endroit géré par un autre serveur, vous et vos passagers arrivez assis à bord, au lieu de voir le véhicule partir sans vous.

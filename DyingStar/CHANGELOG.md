@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0-dev.202701020113] - 2027-01-02
+
 ### Fixed
 
 - **Vehicles**: When you take the teleporter in a vehicle to a place another server runs, you and your passengers arrive seated in it, instead of the vehicle leaving without you.

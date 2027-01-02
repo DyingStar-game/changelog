@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T01:17:35.671515+00:00",
+  "generated_at": "2027-01-02T01:34:49.580253+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,53 +103,64 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "fixed",
-              "area": "vehicles",
-              "text": "When you take the teleporter in a vehicle to a place another server runs, you and your passengers arrive seated in it, instead of the vehicle leaving without you."
-            },
-            {
-              "type": "fixed",
-              "area": "buildings",
-              "text": "The teleporter can take you to a space station that another server runs."
-            },
-            {
-              "type": "fixed",
-              "area": "buildings",
-              "text": "The teleporter always sets you down in front of the village's teleporter, no longer inside its depot when nobody is near the village."
-            },
-            {
-              "type": "fixed",
-              "area": "buildings",
-              "text": "The game no longer crashes when you leave a village and another one appears, after a teleport for example."
-            }
-          ],
-          "fr": [
-            {
-              "type": "fixed",
-              "area": "vehicles",
-              "text": "Quand vous prenez le téléporteur en véhicule vers un endroit géré par un autre serveur, vous et vos passagers arrivez assis à bord, au lieu de voir le véhicule partir sans vous."
-            },
-            {
-              "type": "fixed",
-              "area": "buildings",
-              "text": "Le téléporteur peut vous emmener dans une station spatiale gérée par un autre serveur."
-            },
-            {
-              "type": "fixed",
-              "area": "buildings",
-              "text": "Le téléporteur vous dépose toujours devant celui du village, et non plus dans le dépôt quand personne n'est à proximité du village."
-            },
-            {
-              "type": "fixed",
-              "area": "buildings",
-              "text": "Le jeu ne plante plus quand on quitte un village et qu'un autre apparaît, après une téléportation par exemple."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.2.0-dev.202701020113",
+          "date": "2027-01-02",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "fixed",
+                "area": "vehicles",
+                "text": "When you take the teleporter in a vehicle to a place another server runs, you and your passengers arrive seated in it, instead of the vehicle leaving without you."
+              },
+              {
+                "type": "fixed",
+                "area": "buildings",
+                "text": "The teleporter can take you to a space station that another server runs."
+              },
+              {
+                "type": "fixed",
+                "area": "buildings",
+                "text": "The teleporter always sets you down in front of the village's teleporter, no longer inside its depot when nobody is near the village."
+              },
+              {
+                "type": "fixed",
+                "area": "buildings",
+                "text": "The game no longer crashes when you leave a village and another one appears, after a teleport for example."
+              }
+            ],
+            "fr": [
+              {
+                "type": "fixed",
+                "area": "vehicles",
+                "text": "Quand vous prenez le téléporteur en véhicule vers un endroit géré par un autre serveur, vous et vos passagers arrivez assis à bord, au lieu de voir le véhicule partir sans vous."
+              },
+              {
+                "type": "fixed",
+                "area": "buildings",
+                "text": "Le téléporteur peut vous emmener dans une station spatiale gérée par un autre serveur."
+              },
+              {
+                "type": "fixed",
+                "area": "buildings",
+                "text": "Le téléporteur vous dépose toujours devant celui du village, et non plus dans le dépôt quand personne n'est à proximité du village."
+              },
+              {
+                "type": "fixed",
+                "area": "buildings",
+                "text": "Le jeu ne plante plus quand on quitte un village et qu'un autre apparaît, après une téléportation par exemple."
+              }
+            ]
+          }
+        },
         {
           "version": "0.2.0-dev.202701011321",
           "date": "2027-01-01",

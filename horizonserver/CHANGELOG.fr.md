@@ -7,6 +7,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Changed
+
+- **Performances** : Le monde peut contenir des millions d'objets : le serveur charge ceux qui vous entourent au fil de vos déplacements, au lieu de tout charger à son démarrage.
+
 ## [0.2.0-dev.202701020113] - 2027-01-02
 
 ### Fixed

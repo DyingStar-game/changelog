@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T13:52:54.982872+00:00",
+  "generated_at": "2027-01-02T13:57:29.734518+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -14753,23 +14753,34 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "The world can hold millions of objects: the server loads those around you as you travel, instead of all of them when it starts."
-            }
-          ],
-          "fr": [
-            {
-              "type": "changed",
-              "area": "performance",
-              "text": "Le monde peut contenir des millions d'objets : le serveur charge ceux qui vous entourent au fil de vos déplacements, au lieu de tout charger à son démarrage."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.2.0-dev.202701021353",
+          "date": "2027-01-02",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "The world can hold millions of objects: the server loads those around you as you travel, instead of all of them when it starts."
+              }
+            ],
+            "fr": [
+              {
+                "type": "changed",
+                "area": "performance",
+                "text": "Le monde peut contenir des millions d'objets : le serveur charge ceux qui vous entourent au fil de vos déplacements, au lieu de tout charger à son démarrage."
+              }
+            ]
+          }
+        },
         {
           "version": "0.2.0-dev.202701020113",
           "date": "2027-01-02",

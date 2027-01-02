@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0-dev.202701021353] - 2027-01-02
+
 ### Changed
 
 - **Performance**: The world can hold millions of objects: the server loads those around you as you travel, instead of all of them when it starts.

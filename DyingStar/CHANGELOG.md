@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **PlanetTech**: Tarsis IV takes up to 1 GB less video memory: the ground is stored in a lighter form, and a forest you have left no longer stays in memory.
+
 ## [0.2.0-dev.202701020113] - 2027-01-02
 
 ### Fixed

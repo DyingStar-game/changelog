@@ -7,6 +7,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Changed
+
+- **PlanetTech** : Tarsis IV prend jusqu'à 1 Go de mémoire vidéo en moins : le sol est rangé sous une forme plus légère, et une forêt que vous avez quittée ne reste plus en mémoire.
+
 ## [0.2.0-dev.202701020113] - 2027-01-02
 
 ### Fixed

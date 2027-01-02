@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T01:34:49.580253+00:00",
+  "generated_at": "2027-01-02T13:04:59.280475+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,8 +103,20 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [],
-          "fr": []
+          "en": [
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Tarsis IV takes up to 1 GB less video memory: the ground is stored in a lighter form, and a forest you have left no longer stays in memory."
+            }
+          ],
+          "fr": [
+            {
+              "type": "changed",
+              "area": "planettech",
+              "text": "Tarsis IV prend jusqu'à 1 Go de mémoire vidéo en moins : le sol est rangé sous une forme plus légère, et une forêt que vous avez quittée ne reste plus en mémoire."
+            }
+          ]
         }
       },
       "releases": [

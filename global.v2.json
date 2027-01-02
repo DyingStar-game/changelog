@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T21:39:27.757470+00:00",
+  "generated_at": "2027-01-02T01:17:35.671515+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -14720,23 +14720,34 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "fixed",
-              "area": "mesh",
-              "text": "The teleporter takes you where you asked, even when another server runs that place, instead of bringing you back to where you left from."
-            }
-          ],
-          "fr": [
-            {
-              "type": "fixed",
-              "area": "mesh",
-              "text": "Le téléporteur vous emmène bien à l'endroit choisi, même si un autre serveur s'en occupe, au lieu de vous ramener à votre point de départ."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.2.0-dev.202701020113",
+          "date": "2027-01-02",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "fixed",
+                "area": "mesh",
+                "text": "The teleporter takes you where you asked, even when another server runs that place, instead of bringing you back to where you left from."
+              }
+            ],
+            "fr": [
+              {
+                "type": "fixed",
+                "area": "mesh",
+                "text": "Le téléporteur vous emmène bien à l'endroit choisi, même si un autre serveur s'en occupe, au lieu de vous ramener à votre point de départ."
+              }
+            ]
+          }
+        },
         {
           "version": "0.2.0-dev.202612311736",
           "date": "2026-12-31",

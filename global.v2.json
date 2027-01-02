@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T13:08:07.875139+00:00",
+  "generated_at": "2027-01-02T13:43:50.744996+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -105,12 +105,22 @@
         "entries": {
           "en": [
             {
+              "type": "added",
+              "area": "planettech",
+              "text": "A \"Ray tracing\" graphics option (Off, Low, High), off by default: for graphics cards with ray tracing, what the sun, the lamps and the screens light lights what is around it in its turn, indoors, in the streets and under the trees."
+            },
+            {
               "type": "changed",
               "area": "planettech",
               "text": "Tarsis IV takes up to 1 GB less video memory: the ground is stored in a lighter form, and a forest you have left no longer stays in memory."
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Une option graphique « Ray tracing » (Désactivé, Bas, Élevé), coupée par défaut : pour les cartes graphiques avec ray tracing, ce que le soleil, les lampes et les écrans éclairent éclaire à son tour ce qui est autour, dedans, dans les rues et sous les arbres."
+            },
             {
               "type": "changed",
               "area": "planettech",

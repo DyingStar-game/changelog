@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **PlanetTech**: A "Ray tracing" graphics option (Off, Low, High), off by default: for graphics cards with ray tracing, what the sun, the lamps and the screens light lights what is around it in its turn, indoors, in the streets and under the trees.
+
 ### Changed
 
 - **PlanetTech**: Tarsis IV takes up to 1 GB less video memory: the ground is stored in a lighter form, and a forest you have left no longer stays in memory.

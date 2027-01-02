@@ -7,6 +7,10 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+### Added
+
+- **PlanetTech** : Une option graphique « Ray tracing » (Désactivé, Bas, Élevé), coupée par défaut : pour les cartes graphiques avec ray tracing, ce que le soleil, les lampes et les écrans éclairent éclaire à son tour ce qui est autour, dedans, dans les rues et sous les arbres.
+
 ### Changed
 
 - **PlanetTech** : Tarsis IV prend jusqu'à 1 Go de mémoire vidéo en moins : le sol est rangé sous une forme plus légère, et une forêt que vous avez quittée ne reste plus en mémoire.

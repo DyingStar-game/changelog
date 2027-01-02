@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **PlanetTech**: A ship that flies into a forest breaks the trees it has the strength for, and the bigger ones stop it. The broken trees stay down, for every player.
 - **PlanetTech**: A "Ray tracing" graphics option (Off, Low, High), off by default: for graphics cards with ray tracing, what the sun, the lamps and the screens light lights what is around it in its turn, indoors, in the streets and under the trees.
 
 ### Changed

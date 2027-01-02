@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T13:57:29.734518+00:00",
+  "generated_at": "2027-01-02T14:01:50.148393+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -107,6 +107,11 @@
             {
               "type": "added",
               "area": "planettech",
+              "text": "A ship that flies into a forest breaks the trees it has the strength for, and the bigger ones stop it. The broken trees stay down, for every player."
+            },
+            {
+              "type": "added",
+              "area": "planettech",
               "text": "A \"Ray tracing\" graphics option (Off, Low, High), off by default: for graphics cards with ray tracing, what the sun, the lamps and the screens light lights what is around it in its turn, indoors, in the streets and under the trees."
             },
             {
@@ -116,6 +121,11 @@
             }
           ],
           "fr": [
+            {
+              "type": "added",
+              "area": "planettech",
+              "text": "Un vaisseau qui fonce dans une forêt casse les arbres qu'il a la force de casser, et les plus gros l'arrêtent. Les arbres cassés restent couchés, pour tous les joueurs."
+            },
             {
               "type": "added",
               "area": "planettech",

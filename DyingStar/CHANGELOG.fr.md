@@ -9,6 +9,7 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ### Added
 
+- **PlanetTech** : Un vaisseau qui fonce dans une forêt casse les arbres qu'il a la force de casser, et les plus gros l'arrêtent. Les arbres cassés restent couchés, pour tous les joueurs.
 - **PlanetTech** : Une option graphique « Ray tracing » (Désactivé, Bas, Élevé), coupée par défaut : pour les cartes graphiques avec ray tracing, ce que le soleil, les lampes et les écrans éclairent éclaire à son tour ce qui est autour, dedans, dans les rues et sous les arbres.
 
 ### Changed

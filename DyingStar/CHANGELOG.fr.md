@@ -7,6 +7,8 @@ versionnage [Semantic Versioning](https://semver.org/lang/fr/).
 
 ## [Non publié]
 
+## [0.2.0-dev.202701021402] - 2027-01-02
+
 ### Added
 
 - **PlanetTech** : Un vaisseau qui fonce dans une forêt casse les arbres qu'il a la force de casser, et les plus gros l'arrêtent. Les arbres cassés restent couchés, pour tous les joueurs.

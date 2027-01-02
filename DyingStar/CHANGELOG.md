@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0-dev.202701021402] - 2027-01-02
+
 ### Added
 
 - **PlanetTech**: A ship that flies into a forest breaks the trees it has the strength for, and the bigger ones stop it. The broken trees stay down, for every player.

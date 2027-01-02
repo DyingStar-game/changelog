@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T14:01:50.148393+00:00",
+  "generated_at": "2027-01-02T14:27:04.201716+00:00",
   "types": {
     "added": {
       "en": "Added",
@@ -103,43 +103,54 @@
       "unreleased": {
         "url": null,
         "entries": {
-          "en": [
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "A ship that flies into a forest breaks the trees it has the strength for, and the bigger ones stop it. The broken trees stay down, for every player."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "A \"Ray tracing\" graphics option (Off, Low, High), off by default: for graphics cards with ray tracing, what the sun, the lamps and the screens light lights what is around it in its turn, indoors, in the streets and under the trees."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "Tarsis IV takes up to 1 GB less video memory: the ground is stored in a lighter form, and a forest you have left no longer stays in memory."
-            }
-          ],
-          "fr": [
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Un vaisseau qui fonce dans une forêt casse les arbres qu'il a la force de casser, et les plus gros l'arrêtent. Les arbres cassés restent couchés, pour tous les joueurs."
-            },
-            {
-              "type": "added",
-              "area": "planettech",
-              "text": "Une option graphique « Ray tracing » (Désactivé, Bas, Élevé), coupée par défaut : pour les cartes graphiques avec ray tracing, ce que le soleil, les lampes et les écrans éclairent éclaire à son tour ce qui est autour, dedans, dans les rues et sous les arbres."
-            },
-            {
-              "type": "changed",
-              "area": "planettech",
-              "text": "Tarsis IV prend jusqu'à 1 Go de mémoire vidéo en moins : le sol est rangé sous une forme plus légère, et une forêt que vous avez quittée ne reste plus en mémoire."
-            }
-          ]
+          "en": [],
+          "fr": []
         }
       },
       "releases": [
+        {
+          "version": "0.2.0-dev.202701021402",
+          "date": "2027-01-02",
+          "yanked": false,
+          "dev": true,
+          "url": null,
+          "entries": {
+            "en": [
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "A ship that flies into a forest breaks the trees it has the strength for, and the bigger ones stop it. The broken trees stay down, for every player."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "A \"Ray tracing\" graphics option (Off, Low, High), off by default: for graphics cards with ray tracing, what the sun, the lamps and the screens light lights what is around it in its turn, indoors, in the streets and under the trees."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "Tarsis IV takes up to 1 GB less video memory: the ground is stored in a lighter form, and a forest you have left no longer stays in memory."
+              }
+            ],
+            "fr": [
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Un vaisseau qui fonce dans une forêt casse les arbres qu'il a la force de casser, et les plus gros l'arrêtent. Les arbres cassés restent couchés, pour tous les joueurs."
+              },
+              {
+                "type": "added",
+                "area": "planettech",
+                "text": "Une option graphique « Ray tracing » (Désactivé, Bas, Élevé), coupée par défaut : pour les cartes graphiques avec ray tracing, ce que le soleil, les lampes et les écrans éclairent éclaire à son tour ce qui est autour, dedans, dans les rues et sous les arbres."
+              },
+              {
+                "type": "changed",
+                "area": "planettech",
+                "text": "Tarsis IV prend jusqu'à 1 Go de mémoire vidéo en moins : le sol est rangé sous une forme plus légère, et une forêt que vous avez quittée ne reste plus en mémoire."
+              }
+            ]
+          }
+        },
         {
           "version": "0.2.0-dev.202701020113",
           "date": "2027-01-02",
